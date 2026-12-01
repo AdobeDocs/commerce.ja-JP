@@ -1,8 +1,8 @@
 ---
-source-git-commit: 6df83f027ef780ad13c7310fe4c47638ed072b8d
+source-git-commit: cc890d8ee9715cfa2ce24979d57626eb5504deb3
 workflow-type: tm+mt
-source-wordcount: '2047'
-ht-degree: 0%
+source-wordcount: '1999'
+ht-degree: 1%
 ---
 # 新しいテンプレート
 
@@ -12,6 +12,8 @@ ht-degree: 0%
 
 | 説明 | タイプ | 日付/ソース |
 | --- | --- | --- |
+| REST APIとGraphQL APIの開始リンクを含む[&#x200B; マーチャンダイジング API ガイダンス &#x200B;](https://experienceleague.adobe.com/ja/docs/commerce/cloud-service/merchandising-services)を追加しました。 | テクニカル | [2026年11月25日](https://github.com/AdobeDocs/commerce.en/commit/f35140dc239c7a8682e4aa6533fd952016371b6c) |
+| Adobe Commerce as a Cloud Serviceのサンドボックス [&#x200B; リリースノート &#x200B;](https://experienceleague.adobe.com/ja/docs/commerce/cloud-service/release-notes)を追加しました。 | リリースノート | [2026年11月23日](https://github.com/AdobeDocs/commerce.en/commit/6cc38f7099ab33ba06677e804dc42034995a8935) |
 | 2026年11月18日以降にオンボーディングするプロジェクトが、構成可能なカタログデータモデルでマーチャンダイジングサービスを使用するようにプロビジョニングされたことをお客様に通知するために、_Adobe Commerce as a Cloud Service ガイド_&#x200B;を更新しました。 | テクニカル | [2026年11月23日](https://github.com/AdobeDocs/commerce.en/commit/a3c7e121397281fae0b8e9fd05697d71243eeb9d) |
 | Adobe Commerce as a Cloud Serviceの実稼動[&#x200B; リリースノート &#x200B;](https://experienceleague.adobe.com/ja/docs/commerce/cloud-service/release-notes)を追加しました。 | リリースノート | [2026年11月20日](https://github.com/AdobeDocs/commerce.en/commit/740feb6b01d0acc7c99fcbef5d91029d1a3cb15a) |
 | より明確な設定手順、SKU一致ガイダンス、エンドツーエンドの検証手順を使用して、[AEM Assets統合設定ガイダンス &#x200B;](https://experienceleague.adobe.com/ja/docs/commerce/aem-assets-integration/get-started/setup-synchronization)を更新しました。 オーサーAPI アクセス、API ドリブン型メタデータ統合、サポートされている一括操作とAPI ベースの自動化の違いなど、[製品ビジュアルの使用権限の境界](https://experienceleague.adobe.com/ja/docs/commerce/optimizer/boundaries-limits#product-visuals-limits)を明確にしました。 | メジャーアップデート | [2026年11月20日](https://github.com/AdobeDocs/commerce.en/commit/5e9c42e5c93ac81604aa38bf3e55c5df729650a0) |
@@ -47,5 +49,3 @@ ht-degree: 0%
 | Adobe Commerce Optimizer Connector Guide<br/>B2B用Adobe Commerce Optimizer コネクタのドキュメントを追加しました：<br/>- B2B Commerce用コネクタの設定に関する情報を相互参照するように、[[!DNL Adobe Commerce Optimizer Connector]](https://experienceleague.adobe.com/ja/docs/commerce/aco-optimizer-connector/overview)および[&#128279;](https://experienceleague.adobe.com/ja/docs/commerce/aco-optimizer-connector/manage-sync/catalog-view-sync/catalog-view-sync-status)Adobe Commerce用コネクタを設定しました。<br/>-[B2B Commerce共有カタログの投影](https://experienceleague.adobe.com/ja/docs/commerce/aco-optimizer-connector/b2b-shared-catalog-projection) トピックを追加して、Adobe B2B Commerce用コネクタを[!DNL Adobe Commerce Optimizer]に同期する方法を説明しました。<br/>- <br/> – 新トピックを追加しました。Adobe B2B Commerceのカタログ ビュー同期および[制限付きアクセス キーの管理](https://experienceleague.adobe.com/ja/docs/commerce/aco-optimizer-connector/manage-sync/catalog-view-sync/restricted-access-keys)。<br/>Adobe Commerce Optimizer ユーザーガイド <br/>- [B2B共有カタログの自動キーとカタログ ビューのプロビジョニングを説明するプライベート カタログ ビュー](https://experienceleague.adobe.com/ja/docs/commerce/optimizer/setup/private-catalog-view)および[制限付きアクセス キー](https://experienceleague.adobe.com/ja/docs/commerce/optimizer/setup/restricted-access-keys)を既存の手動フローと共に更新しました。[&#128279;](https://experienceleague.adobe.com/ja/docs/commerce/aco-optimizer-connector/get-started/get-started) [&#128279;](https://experienceleague.adobe.com/ja/docs/commerce/aco-optimizer-connector/get-started/get-started-b2b-shared-catalogs) | メジャーアップデート、新しいトピック | [2026年10月1日](https://github.com/AdobeDocs/commerce.en/commit/479c14c5f7da567510e344364b0b721ad73eba6f) |
 | [&#x200B; カスタム製品タイプ &#x200B;](https://experienceleague.adobe.com/ja/docs/commerce/saas-data-export/data-synchronization/custom-product-types)の書き出し方法に関する情報を追加しました。 | 新しいトピック | [2026年9月30日](https://github.com/AdobeDocs/commerce.en/commit/2564e6acca899868795e73346d66964c59b0a56c) |
 | Adobe Commerce as a Cloud Serviceのサンドボックス [&#x200B; リリースノート &#x200B;](https://experienceleague.adobe.com/ja/docs/commerce/cloud-service/release-notes)を追加しました。 | メジャーアップデート | [2026年9月29日](https://github.com/AdobeDocs/commerce.en/commit/b1524825387c1d5fe061bdadf76f27b2f614879d) |
-| 同期中に[&#x200B; カスタム AEM イメージロール &#x200B;](https://experienceleague.adobe.com/ja/docs/commerce/aem-assets-integration/synchronize/custom-match)を保持する機能を追加しました。 また、Adobe Commerceの機能が[AEM Assets Integration拡張機能の更新を非同期で確認できるようになりました](https://experienceleague.adobe.com/ja/docs/commerce/aem-assets-integration/get-started/check-for-updates)。 | メジャーアップデート | [2026年9月28日](https://github.com/AdobeDocs/commerce.en/commit/44272d96ca697d54cbbfbb9ed5a045da94652d75) |
-| [PaaS](https://experienceleague.adobe.com/ja/docs/commerce/product-recommendations/boundaries-limits)と[Commerce Optimizer](https://experienceleague.adobe.com/ja/docs/commerce/optimizer/merchandising/recommendations/create)の両方について、バンドルされた商品とグループ化された商品がサポートされていないと誤って記載されていた商品レコメンデーションのドキュメントを修正しました。 | フィードバック | [2026年9月25日](https://github.com/AdobeDocs/commerce.en/commit/55b17947196acfa459934e4ee373469b84e16ea1) |
