@@ -28,7 +28,7 @@ ht-degree: 0%
 
 <!-- TBD (SME): The previous draft said "Catalog Agent uses product data available through Adobe Commerce Optimizer." Confirm whether "Catalog Agent" is a user-facing name worth introducing, and whether the data source is Adobe Commerce Optimizer for all catalog sources. -->
 
-提案を確認してデプロイするには、[!DNL Adobe Brand Visibility] ドキュメントの[製品カタログの拡充](https://experienceleague.adobe.com/en/docs/brand-visibility/using/dashboards/opportunities/enrich-product-catalog)を参照してください。 このページでは、デプロイ後にカタログで何が起こるかを説明します。
+提案を確認してデプロイするには、[!DNL Adobe Brand Visibility] ドキュメントの[製品カタログの拡充](https://experienceleague.adobe.com/ja/docs/brand-visibility/using/dashboards/opportunities/enrich-product-catalog)を参照してください。 このページでは、デプロイ後にカタログで何が起こるかを説明します。
 
 ## エンリッチメントの展開場所 {#where-enrichment-goes}
 

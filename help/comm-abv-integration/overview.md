@@ -22,7 +22,7 @@ ht-degree: 1%
 
 >[!NOTE]
 >
->このガイドでは、統合のCommerce側について説明します。 [!DNL Adobe Brand Visibility]に関する一般的な情報については、[[!DNL Adobe Brand Visibility]  ドキュメント &#x200B;](https://experienceleague.adobe.com/en/docs/brand-visibility/using/home)を参照してください。
+>このガイドでは、統合のCommerce側について説明します。 [!DNL Adobe Brand Visibility]に関する一般的な情報については、[[!DNL Adobe Brand Visibility]  ドキュメント &#x200B;](https://experienceleague.adobe.com/ja/docs/brand-visibility/using/home)を参照してください。
 
 ## このガイドの対象 {#who-this-is-for}
 
@@ -38,7 +38,7 @@ ht-degree: 1%
 | --- | --- | --- |
 | 変更点 | 製品名と説明 | 構造化された商品データを使用した商品ページの、AI対応バージョン |
 | 担当者には | 誰もが、自社のカタログを利用するあらゆるチャネルで | AI エージェントのみ。 オーディエンスがページに変更を加えても、 |
-| 配信方法 | カタログに書き込む（以下の表を参照） | [&#x200B; コンテンツ配信ネットワーク （CDN） エッジのEdge](https://experienceleague.adobe.com/en/docs/brand-visibility/using/resources/optimize-at-edge/overview)で最適化 |
+| 配信方法 | カタログに書き込む（以下の表を参照） | [&#x200B; コンテンツ配信ネットワーク （CDN） エッジのEdge](https://experienceleague.adobe.com/ja/docs/brand-visibility/using/resources/optimize-at-edge/overview)で最適化 |
 
 ## サポートされているカタログソース {#supported-sources}
 
