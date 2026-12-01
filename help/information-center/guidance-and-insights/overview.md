@@ -30,9 +30,9 @@ topic_v2:
     internal-label: Security
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 885ac15bc30ac9d9fe9ab416db7fdbfcad0ff026
+source-git-commit: 36290545f5b405f0ab8d0e75da8758a16047348d
 workflow-type: tm+mt
-source-wordcount: '265'
+source-wordcount: '288'
 ht-degree: 0%
 ---
 
@@ -59,6 +59,7 @@ Adobe Commerceを利用している開発者、アーキテクト、テクニカ
 
 - [買い物客とAI エージェント向けのコマースプラットフォームを設計](agentic-commerce/architectural-foundations-agentic-commerce.md)：信頼できる唯一の情報源から、人物とAI エージェントにサービスを提供する方法を説明します。 この記事では、機械推論のために構築されたカタログ、モデルコンテキストプロトコル（MCP）、オープンエージェンティックコマースプロトコル、エージェントがブランドをどのように表しているかを示すテレメトリーについて説明します。
 - [2027年のAgentic commerce：コマースリーダーにとっての5つの優先事項](agentic-commerce/five-priorities-commerce-leaders-2027.md)：商品データ、見つけやすさ、インフラ、測定、実験を優先し、AIを活用したショッピングに備える。
+- [AI サーフェスでの製品発見](agentic-commerce/product-discovery-ai-surfaces.md) - アクセス可能な製品情報と買い物客に焦点を当てたカタログコンテンツが、AI システムによる製品の発見、理解、推奨にどのように役立つかを説明します。
 - [Adobe Commerce ライブサーチで商品の見つけやすさを向上](catalog-management/improve-product-discovery-live-search.md) – 検索パフォーマンスインサイトとセマンティック検索を使用して、買い物客が関連する商品を見つけやすくする方法を説明します。
 
 記事が公開されると、このセクションに記事が追加されます。 エキスパートの視点、導入戦略、推奨事項をすぐに活用できるか確認しましょう。

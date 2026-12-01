@@ -2,7 +2,6 @@
 title: 2027年のエージェンティックCommerce:Commerceの指導者にとって5つの優先事項
 description: AIを活用したショッピングに備えるブランド向けのフォワードガイダンスでは、データの準備状況、見つけやすさ、インフラ、測定、実験などをカバーしています。
 role: Leader
-recommendations: noCatalog
 autotag-review: '2026-11-13T23:51:37.941Z'
 TQID: 'https://experienceleague.adobe.com/CpeVDHdshsRznMyA0kj851-vvNbrPGbgdW2ZFMc8KlA'
 product_v2:
@@ -30,7 +29,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: fce1883288916620e0574412e01d67bad84309f5
+source-git-commit: 0b8e355a8131e5b7e2f2e6b83e825cc06f245e9c
 workflow-type: tm+mt
 source-wordcount: '1165'
 ht-degree: 0%
@@ -38,7 +37,7 @@ ht-degree: 0%
 
 # 2027年のAgentic commerce：コマースリーダーのための5つの優先事項
 
-![&#x200B; データの準備状況、見つけやすさ、インフラ、測定、実験という、垂直タイムラインにおけるコマースリーダーにとっての5つの優先事項](../../assets/guidance-and-insights/agentic-commerce-five-priorities-2027-hero.svg "2027年におけるコマースリーダーにとっての5つの優先事項"){width="800"}
+![ データの準備状況、見つけやすさ、インフラ、測定、実験という、垂直タイムラインにおけるコマースリーダーにとっての5つの優先事項](../../assets/guidance-and-insights/agentic-commerce-five-priorities-2027-hero.svg "2027年におけるコマースリーダーにとっての5つの優先事項"){width="800"}
 
 <table style="table-layout:auto">
 <tr style="border: 0;">
@@ -168,7 +167,7 @@ AdobeのAgentic commerce戦略には、AI対応の商品検索、Shopper MCPに�
 
 **AIを活用したコマースに向けてビジネスを準備する準備ができましたか？**
 
-[Adobe Commerce as a Cloud Service](https://business.adobe.com/jp/products/commerce.html)の詳細と、Adobeがより連続性のあるインテリジェントなショッピング体験の構築にどのように役立つかをご覧ください。
+[Adobe Commerce as a Cloud Service](https://business.adobe.com/products/commerce.html)の詳細と、Adobeがより連続性のあるインテリジェントなショッピング体験の構築にどのように役立つかをご覧ください。
 
 >[!ENDSHADEBOX]
 
