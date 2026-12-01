@@ -34,9 +34,9 @@ feature_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 014ae9bbe0a9bb48e6a5d574af4fc47158ad33dc
+source-git-commit: eaffbfd6845ab15100e2c4a8350c0dfa1f363668
 workflow-type: tm+mt
-source-wordcount: '88'
+source-wordcount: '90'
 ht-degree: 0%
 ---
 
@@ -45,6 +45,7 @@ ht-degree: 0%
 このガイドでは、複数のAdobe Commerce製品およびサービスにまたがる一般的な実装ジャーニーについて説明します。 各ガイドでは、この問題を取り上げ、詳細な手順に関する信頼できる文書を紹介しています。
 
 - [新しいストアフロントの構築](build-new-storefront.md)
+- [[!DNL Adobe Brand Visibility]統合の概要](comm-abv-integration-overview.md)
 - [既存のストアフロントを近代化](modernize-storefront.md)
 - [支払いの設定](configure-payments.md)
 - [Commerce サービスの設定](set-up-commerce-services.md)
