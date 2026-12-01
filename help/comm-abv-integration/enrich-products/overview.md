@@ -10,12 +10,12 @@ ht-degree: 0%
 ---
 # Enrichment overview
 
-コマースカタログ ](../connect-to-abv/overview.md)を[接続すると、[!DNL Adobe Brand Visibility]は2つのCommerceの商談を提供します。
+コマースカタログ [&#128279;](../connect-to-abv/overview.md)を接続すると、[!DNL Adobe Brand Visibility]は2つのCommerceの商談を提供します。
 
 | 機会 | 機能 | 承認済みの変更の保存場所 |
 | --- | --- | --- |
-| [製品カタログの強化](enrich-product-catalog.md) | コピーが薄い、漠然とした、または一貫性のない明確な商品名と説明を提案。 | カタログ。 宛先は、[ カタログ ソース ](../overview.md#supported-sources)によって異なります。 |
-| [製品詳細ページの強化](enrich-product-detail-pages.md) | AI エージェントがストアフロントでアクセスできない製品詳細を識別します。 | Edge](https://experienceleague.adobe.com/en/docs/brand-visibility/using/resources/optimize-at-edge/overview)で[Optimizeを通じて、CDN エッジのAI エージェントにサービスを提供しました。 顧客に接するストアフロントは変わりません。 |
+| [製品カタログの強化](enrich-product-catalog.md) | コピーが薄い、漠然とした、または一貫性のない明確な商品名と説明を提案。 | カタログ。 宛先は、[&#x200B; カタログ ソース &#x200B;](../overview.md#supported-sources)によって異なります。 |
+| [製品詳細ページの強化](enrich-product-detail-pages.md) | AI エージェントがストアフロントでアクセスできない製品詳細を識別します。 | Edge[&#128279;](https://experienceleague.adobe.com/en/docs/brand-visibility/using/resources/optimize-at-edge/overview)でOptimizeを通じて、CDN エッジのAI エージェントにサービスを提供しました。 顧客に接するストアフロントは変わりません。 |
 
 ## Adobe Commerceを活用して {#open-opportunities}
 
@@ -44,8 +44,8 @@ ht-degree: 0%
 | [!UICONTROL Fixed Suggestions] | デプロイまたは解決したアイテム。 製品カタログのエンリッチメントに&#x200B;**[!UICONTROL Applied]** ステータスが表示されます。 製品詳細ページのエンリッチメントには、**[!UICONTROL Optimized]**&#x200B;のステータスと&#x200B;**[!UICONTROL View Live]** アクションが表示されます。 |
 | [!UICONTROL Ignored Suggestions] | 対処しないことを選択した項目。 |
 
-ライブカタログの値が提案と一致しなくなった場合（例えば、管理者での読み込みや手動編集後など）に、デプロイされたカタログの提案が&#x200B;**[!UICONTROL Stale]**&#x200B;とマークされます。 [ カタログの上書きと取り込み](enrich-product-catalog.md#overrides-ingestion)を参照してください。
+ライブカタログの値が提案と一致しなくなった場合（例えば、管理者での読み込みや手動編集後など）に、デプロイされたカタログの提案が&#x200B;**[!UICONTROL Stale]**&#x200B;とマークされます。 [&#x200B; カタログの上書きと取り込み](enrich-product-catalog.md#overrides-ingestion)を参照してください。
 
 <!-- TBD (SME): Confirm which view Stale suggestions appear in, and whether Stale also applies to PDP enrichment. -->
 
-[!DNL Adobe Brand Visibility] インターフェイスでのレビュー、デプロイメント、ロールバックの手順については、[[!DNL Adobe Brand Visibility] 商談ドキュメント ](https://experienceleague.adobe.com/en/docs/brand-visibility/using/dashboards/opportunities/enrich-product-catalog)を参照してください。
+[!DNL Adobe Brand Visibility] インターフェイスでのレビュー、デプロイメント、ロールバックの手順については、[[!DNL Adobe Brand Visibility] 商談ドキュメント &#x200B;](https://experienceleague.adobe.com/en/docs/brand-visibility/using/dashboards/opportunities/enrich-product-catalog)を参照してください。

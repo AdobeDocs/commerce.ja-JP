@@ -10,7 +10,7 @@ ht-degree: 1%
 ---
 # サードパーティコマース統合の仕組み
 
-[!DNL Salesforce B2C Commerce]、[!DNL SAP Commerce]、または自社開発のプラットフォームなどのプラットフォームのマーチャントは、再生せずに[!DNL Adobe Brand Visibility]を使用できます。 コマースプラットフォーム、ストアフロント、カタログシステムを維持し、商品カタログを[!DNL Adobe Commerce Optimizer]に送信します。 [!DNL Adobe Brand Visibility]はそのカタログを使用して[PDPおよびカタログのエンリッチメント ](../../enrich-products/overview.md)を生成し、レビューと承認を行います。
+[!DNL Salesforce B2C Commerce]、[!DNL SAP Commerce]、または自社開発のプラットフォームなどのプラットフォームのマーチャントは、再生せずに[!DNL Adobe Brand Visibility]を使用できます。 コマースプラットフォーム、ストアフロント、カタログシステムを維持し、商品カタログを[!DNL Adobe Commerce Optimizer]に送信します。 [!DNL Adobe Brand Visibility]はそのカタログを使用して[PDPおよびカタログのエンリッチメント &#x200B;](../../enrich-products/overview.md)を生成し、レビューと承認を行います。
 
 >[!NOTE]
 >
@@ -26,7 +26,7 @@ ht-degree: 1%
 
 ## デザイン {#architecture}
 
-![ サードパーティのコマースアーキテクチャ ](../../assets/third-party-commerce-architecture.png){width="100%" zoomable="yes"}
+![&#x200B; サードパーティのコマースアーキテクチャ &#x200B;](../../assets/third-party-commerce-architecture.png){width="100%" zoomable="yes"}
 
 1. **カタログを[!DNL Adobe Commerce Optimizer]様に送信します。** [!DNL Adobe App Builder]で実行される統合は、お使いのプラットフォームから製品データを読み取り、[!DNL Adobe Commerce Optimizer]に送信します。
 1. **提案を[!DNL Adobe Brand Visibility]でレビューします。** [!DNL Adobe Brand Visibility]は、カタログと商品ページを分析し、PDPとカタログの強化の提案を生成します。 コンテンツのレビュー、編集、承認を行います。
@@ -81,13 +81,13 @@ ht-degree: 1%
 
 ## 実装ライフサイクル {#implementation-lifecycle}
 
-![実装ライフサイクル ](../../assets/third-party-commerce-lifecycle.png){width="100%" zoomable="yes"}
+![実装ライフサイクル &#x200B;](../../assets/third-party-commerce-lifecycle.png){width="100%" zoomable="yes"}
 
 | ステップ | 設定するもの | 所有者 | 完了した日時 |
 | --- | --- | --- | --- |
-| 開始する前に：[ カタログデータを準備する](prepare-catalog-data.md) | プラットフォームと[!DNL Adobe Commerce Optimizer]の間のフィールドマッピング | 開発者/マーチャンダイザー | マッピングでは、コアデータ、インテントデータ、関係データをカバーします。 |
+| 開始する前に：[&#x200B; カタログデータを準備する](prepare-catalog-data.md) | プラットフォームと[!DNL Adobe Commerce Optimizer]の間のフィールドマッピング | 開発者/マーチャンダイザー | マッピングでは、コアデータ、インテントデータ、関係データをカバーします。 |
 | [手順1: カタログを取り込む](ingest-catalog.md) | 取り込みアプリケーションとカタログビュー | 開発者 | 製品は[!UICONTROL Data Sync] ページに表示され、カタログビューで読み取ることができます。 |
-| [ ステップ 2：強化されたデータを同期して元に戻す](sync-back.md) | プラットフォームに強化された名前と説明を書き込む同期バックアプリケーション | 開発者 | アプリケーションがデプロイされ、[!DNL Adobe Commerce Optimizer]個のカタログイベントを購読しています。 |
-| [ ステップ 3：接続 [!DNL Adobe Commerce Optimizer]](../optimizer.md) | [!DNL Adobe Brand Visibility]とテナントとの接続 | [!DNL Adobe Brand Visibility]管理者 | [!DNL Adobe Brand Visibility]は接続をアクティブとして表示します。 |
+| [&#x200B; ステップ 2：強化されたデータを同期して元に戻す](sync-back.md) | プラットフォームに強化された名前と説明を書き込む同期バックアプリケーション | 開発者 | アプリケーションがデプロイされ、[!DNL Adobe Commerce Optimizer]個のカタログイベントを購読しています。 |
+| [&#x200B; ステップ 3：接続 [!DNL Adobe Commerce Optimizer]](../optimizer.md) | [!DNL Adobe Brand Visibility]とテナントとの接続 | [!DNL Adobe Brand Visibility]管理者 | [!DNL Adobe Brand Visibility]は接続をアクティブとして表示します。 |
 
 これらの手順を完了すると、[!DNL Adobe Brand Visibility]は[!DNL Adobe Commerce Optimizer]からカタログを読み取り、承認済みのカタログ強化フローが信頼できる唯一の情報源に自動的に戻されます。

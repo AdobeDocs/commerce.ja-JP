@@ -16,7 +16,7 @@ ht-degree: 1%
 
 | カタログソース | Adobe ハンドル名 | あなたのチームが対応します |
 | --- | --- | --- |
-| クラウド インフラストラクチャまたはオンプレミスの[!DNL Adobe Commerce]、または[!DNL Adobe Commerce as a Cloud Service] | 承認済みカタログエンリッチメントを製品フィールドに適用します。 | 他の取り込みプロセスとの競合の解決： [ カタログの上書きと取り込み](enrich-products/enrich-product-catalog.md#overrides-ingestion)を参照してください。 |
+| クラウド インフラストラクチャまたはオンプレミスの[!DNL Adobe Commerce]、または[!DNL Adobe Commerce as a Cloud Service] | 承認済みカタログエンリッチメントを製品フィールドに適用します。 | 他の取り込みプロセスとの競合の解決： [&#x200B; カタログの上書きと取り込み](enrich-products/enrich-product-catalog.md#overrides-ingestion)を参照してください。 |
 | [!DNL Adobe Commerce Optimizer] | 承認済みのカタログエンリッチメントをレイヤーとして保存します。 ベースカタログは変更されません。 | [!DNL Adobe Brand Visibility] レイヤーを含むカタログ ビューを構成しています。 |
 | サードパーティのコマースプラットフォーム | 承認済みのカタログ エンリッチメントを[!DNL Adobe Commerce Optimizer]に保存し、更新イベントを発生させます。 Adobeは、プラットフォームに直接書き込むことはありません。 | カタログを[!DNL Adobe Commerce Optimizer]に取り込み、どのフィールドに何を、いつ、どのフィールドに書き込むかを決定する同期バック統合を構築します。 |
 

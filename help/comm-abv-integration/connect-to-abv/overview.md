@@ -16,8 +16,8 @@ ht-degree: 0%
 
 | カタログがで管理されている場合 | 実行 | 作業の担当者 |
 | --- | --- | --- |
-| クラウド インフラストラクチャまたはオンプレミスの[!DNL Adobe Commerce]、または[!DNL Adobe Commerce as a Cloud Service] | [ カタログ  [!DNL Adobe Commerce] を接続](cloud-on-prem.md) | [!DNL Adobe Brand Visibility]管理者。Commerce管理者の詳細が記載されています |
-| [!DNL Adobe Commerce Optimizer] | [ カタログ  [!DNL Adobe Commerce Optimizer] を接続](optimizer.md) | [!DNL Adobe Brand Visibility]管理者とテクニカルアカウントマネージャー |
-| サードパーティのコマースプラットフォーム | カタログを[!DNL Adobe Commerce Optimizer]に取り込み、同期再統合を構築してから[!DNL Adobe Commerce Optimizer]を接続します。 [ サードパーティ統合の仕組み](third-party/overview.md)から始めます。 | 開発者、その後[!DNL Adobe Brand Visibility]管理者 |
+| クラウド インフラストラクチャまたはオンプレミスの[!DNL Adobe Commerce]、または[!DNL Adobe Commerce as a Cloud Service] | [&#x200B; カタログ  [!DNL Adobe Commerce] を接続](cloud-on-prem.md) | [!DNL Adobe Brand Visibility]管理者。Commerce管理者の詳細が記載されています |
+| [!DNL Adobe Commerce Optimizer] | [&#x200B; カタログ  [!DNL Adobe Commerce Optimizer] を接続](optimizer.md) | [!DNL Adobe Brand Visibility]管理者とテクニカルアカウントマネージャー |
+| サードパーティのコマースプラットフォーム | カタログを[!DNL Adobe Commerce Optimizer]に取り込み、同期再統合を構築してから[!DNL Adobe Commerce Optimizer]を接続します。 [&#x200B; サードパーティ統合の仕組み](third-party/overview.md)から始めます。 | 開発者、その後[!DNL Adobe Brand Visibility]管理者 |
 
-接続したら、[ エンリッチメントの概要](../enrich-products/overview.md)に移動して、商談を確認します。
+接続したら、[&#x200B; エンリッチメントの概要](../enrich-products/overview.md)に移動して、商談を確認します。

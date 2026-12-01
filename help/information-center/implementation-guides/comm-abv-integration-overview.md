@@ -16,4 +16,4 @@ ht-degree: 0%
 
 ## 関連するガイダンス
 
-クラウドインフラストラクチャまたはオンプレミスの[!DNL Adobe Commerce]、[!DNL Adobe Commerce as a Cloud Service]、[!DNL Adobe Commerce Optimizer]、またはサードパーティのコマースカタログを[!DNL Adobe Brand Visibility]に接続し、承認済みの最適化をデプロイする方法については、[ コマースカタログと [!DNL Adobe Brand Visibility]](/help/comm-abv-integration/overview.md)の統合を参照してください。
+クラウドインフラストラクチャまたはオンプレミスの[!DNL Adobe Commerce]、[!DNL Adobe Commerce as a Cloud Service]、[!DNL Adobe Commerce Optimizer]、またはサードパーティのコマースカタログを[!DNL Adobe Brand Visibility]に接続し、承認済みの最適化をデプロイする方法については、[&#x200B; コマースカタログと [!DNL Adobe Brand Visibility]](/help/comm-abv-integration/overview.md)の統合を参照してください。

@@ -14,7 +14,7 @@ ht-degree: 0%
 
 >[!IMPORTANT]
 >
->カタログがサードパーティのコマースプラットフォームから提供されている場合、これは[ サードパーティ設定](third-party/overview.md#implementation-lifecycle)の最後のステップです。 [手順1: カタログを取り込む](third-party/ingest-catalog.md)および[手順2: エンリッチメントされたデータを最初に同期](third-party/sync-back.md)します。
+>カタログがサードパーティのコマースプラットフォームから提供されている場合、これは[&#x200B; サードパーティ設定](third-party/overview.md#implementation-lifecycle)の最後のステップです。 [手順1: カタログを取り込む](third-party/ingest-catalog.md)および[手順2: エンリッチメントされたデータを最初に同期](third-party/sync-back.md)します。
 
 ## 始める前に {#before-you-begin}
 
@@ -29,14 +29,14 @@ ht-degree: 0%
 1. [!DNL Adobe Brand Visibility]の左側のパネルで、**[!UICONTROL Configuration]** > **[!UICONTROL Brands management]**&#x200B;に移動します。
 1. 設定するブランドを見つけて、その鉛筆アイコンをクリックします。
 
-   鉛筆の編集アイコンがハイライト表示されたブランド管理の![ ブランドカード ](../assets/brand-management-edit-icon.png)
+   鉛筆の編集アイコンがハイライト表示されたブランド管理の![&#x200B; ブランドカード &#x200B;](../assets/brand-management-edit-icon.png)
 
 1. **[!UICONTROL Manage connections]**&#x200B;をクリックします。
 1. 「**[!UICONTROL Commerce]**」タブを選択し、「**[!UICONTROL Add Store View]**」をクリックします。
 
-   ![Commerce設定フォーム ](../assets/abv-commerce-config.png)
+   ![Commerce設定フォーム &#x200B;](../assets/abv-commerce-config.png)
 
-1. フィールドに入力します。 [ フィールドの説明](#field-descriptions)を参照してください。
+1. フィールドに入力します。 [&#x200B; フィールドの説明](#field-descriptions)を参照してください。
 1. **[!UICONTROL Save]**&#x200B;をクリックします。
 
 ストアビュー設定を削除するには、そのエントリを開き、**[!UICONTROL Delete]**&#x200B;をクリックします。
@@ -62,4 +62,4 @@ ht-degree: 0%
 
 ## 次のステップ {#next-steps}
 
-[ エンリッチメントの機会を確認](../enrich-products/overview.md)。
+[&#x200B; エンリッチメントの機会を確認](../enrich-products/overview.md)。

@@ -12,7 +12,7 @@ ht-degree: 0%
 
 [!DNL Adobe Brand Visibility]でカタログのエンリッチメントを承認すると、[!DNL Adobe Brand Visibility]という名前のレイヤーの[!DNL Adobe Commerce Optimizer]に書き込まれます。 ベースカタログは変更されません。 同期バックアプリケーション、[!DNL Adobe App Builder]の[!DNL Adobe I/O Runtime] アクション、カタログイベントのリッスン、エンリッチメントされた製品の読み取り、変更されたフィールドのプラットフォームへの書き込み。
 
-![ カタログ同期バックアプリケーション パターン ](../../assets/third-party-commerce-sync-back-app.png){width="100%" zoomable="yes"}
+![&#x200B; カタログ同期バックアプリケーション パターン &#x200B;](../../assets/third-party-commerce-sync-back-app.png){width="100%" zoomable="yes"}
 
 ## 強化されたデータの活用場所を決定 {#decide-destination}
 

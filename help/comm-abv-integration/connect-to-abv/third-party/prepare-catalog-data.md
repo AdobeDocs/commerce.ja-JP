@@ -39,7 +39,7 @@ AI エージェントは3種類の製品情報を検索します。 各項目を
 >
 >属性メタデータ、カテゴリ、商品、価格表、価格の順序でエンティティを送信します。 製品は属性とカテゴリーを参照します。 価格参照価格帳。
 
-詳しくは、[[!DNL Adobe Commerce Optimizer] Data Ingestion API ドキュメント ](https://developer.adobe.com/commerce/services/optimizer/data-ingestion/using-the-api)を参照してください。
+詳しくは、[[!DNL Adobe Commerce Optimizer] Data Ingestion API ドキュメント &#x200B;](https://developer.adobe.com/commerce/services/optimizer/data-ingestion/using-the-api)を参照してください。
 
 ## 次のステップ {#next-step}
 

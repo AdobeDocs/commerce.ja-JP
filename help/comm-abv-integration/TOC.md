@@ -16,8 +16,8 @@ ht-degree: 3%
 - [前提条件](prerequisites.md)
 - カタログの接続 {#connect}
   - [接続パスの選択](connect-to-abv/overview.md)
-  - [ [!DNL Adobe Commerce]  カタログを接続](connect-to-abv/cloud-on-prem.md)
-  - [ [!DNL Adobe Commerce Optimizer]  カタログを接続](connect-to-abv/optimizer.md)
+  - [&#x200B; [!DNL Adobe Commerce]  カタログを接続](connect-to-abv/cloud-on-prem.md)
+  - [&#x200B; [!DNL Adobe Commerce Optimizer]  カタログを接続](connect-to-abv/optimizer.md)
   - サードパーティのコマースカタログに接続する {#third-party}
     - [サードパーティとの連携の仕組み](connect-to-abv/third-party/overview.md)
     - [カタログデータの準備](connect-to-abv/third-party/prepare-catalog-data.md)

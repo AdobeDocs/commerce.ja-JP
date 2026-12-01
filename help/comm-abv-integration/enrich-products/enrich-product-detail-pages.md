@@ -30,7 +30,7 @@ ht-degree: 0%
 
 PDP最適化をデプロイすると、CDN エッジの[Optimize at Edge](https://experienceleague.adobe.com/en/docs/brand-visibility/using/resources/optimize-at-edge/overview)を通じて配信され、AI エージェントにのみ提供されます。 顧客はページを変更することなく閲覧し、カタログ、ストアフロントコード、コマースバックエンドも変更されません。
 
-PDP エンリッチメントは、[個のカタログソース ](../overview.md#supported-sources)ごとに同じように機能します。
+PDP エンリッチメントは、[個のカタログソース &#x200B;](../overview.md#supported-sources)ごとに同じように機能します。
 
 提案を確認して展開するには、[!DNL Adobe Brand Visibility] ドキュメントの[製品詳細ページの強化](https://experienceleague.adobe.com/en/docs/brand-visibility/using/dashboards/opportunities/enrich-product-detail-pages)を参照してください。
 

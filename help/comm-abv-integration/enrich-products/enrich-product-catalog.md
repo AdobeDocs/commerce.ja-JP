@@ -53,19 +53,19 @@ ht-degree: 0%
 
    製品フォームには、強化された製品名が表示されます。
 
-   [!DNL Adobe Brand Visibility]のエンリッチメント ](../assets/abv-admin-name.png)の後の![製品名フィールド
+   [!DNL Adobe Brand Visibility]のエンリッチメント ![&#128279;](../assets/abv-admin-name.png)の後の製品名フィールド
 
 1. **[!UICONTROL Content]**&#x200B;を展開し、説明フィールドを見つけます。
 
    説明が変更された場合、強化された説明が表示されます。
 
-   [!DNL Adobe Brand Visibility]のエンリッチメント ](../assets/abv-admin-description.png)後の![説明フィールド
+   [!DNL Adobe Brand Visibility]のエンリッチメント ![&#128279;](../assets/abv-admin-description.png)後の説明フィールド
 
 エンリッチメントの代わりに手動で入力した値を保持するには、**[!UICONTROL Override [!DNL Adobe Brand Visibility] provided Product Name]**&#x200B;または&#x200B;**[!UICONTROL Override [!DNL Adobe Brand Visibility] provided Description]**&#x200B;を選択します。
 
 ### [!DNL Adobe Commerce Optimizer] {#verify-optimizer}
 
-[!DNL Adobe Brand Visibility] レイヤーを含むカタログビューで製品を読み取ります。 応答は、エンリッチされた名前と説明が結合されたベースカタログを返します。 クエリの例については、[ エンリッチメントされた製品の読み取り](../connect-to-abv/third-party/sync-back.md#build-sync-back-app)を参照してください。
+[!DNL Adobe Brand Visibility] レイヤーを含むカタログビューで製品を読み取ります。 応答は、エンリッチされた名前と説明が結合されたベースカタログを返します。 クエリの例については、[&#x200B; エンリッチメントされた製品の読み取り](../connect-to-abv/third-party/sync-back.md#build-sync-back-app)を参照してください。
 
 <!-- TBD (SME): Add steps for viewing the Adobe Brand Visibility layer in the Adobe Commerce Optimizer user interface. The previous draft had a placeholder copy of the Commerce Admin steps here. -->
 
@@ -82,7 +82,7 @@ ht-degree: 0%
 
 [!DNL Adobe Brand Visibility]でエンリッチメントをロールバックします。
 
-- **[!DNL Adobe Commerce Optimizer]とサードパーティ：** [!DNL Adobe Commerce Optimizer]はレイヤー値を削除するので、カタログ ビューは元のベース値を返します。 サードパーティプラットフォームの場合、同期バック統合は元の値を書き戻します。 [ ハンドルロールバック ](../connect-to-abv/third-party/sync-back.md#handle-rollback)を参照してください。
+- **[!DNL Adobe Commerce Optimizer]とサードパーティ：** [!DNL Adobe Commerce Optimizer]はレイヤー値を削除するので、カタログ ビューは元のベース値を返します。 サードパーティプラットフォームの場合、同期バック統合は元の値を書き戻します。 [&#x200B; ハンドルロールバック &#x200B;](../connect-to-abv/third-party/sync-back.md#handle-rollback)を参照してください。
 - クラウド インフラストラクチャまたはオンプレミスの&#x200B;**[!DNL Adobe Commerce]、または[!DNL Adobe Commerce as a Cloud Service]:** <!-- TBD (SME): Describe what happens to the product fields in the Commerce catalog on rollback. -->
 
 ## カタログの上書きおよび取り込み {#overrides-ingestion}

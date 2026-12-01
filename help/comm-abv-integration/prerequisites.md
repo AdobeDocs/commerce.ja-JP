@@ -26,7 +26,7 @@ ht-degree: 0%
 | --- | --- |
 | クラウド インフラストラクチャまたはオンプレミスの[!DNL Adobe Commerce]、または[!DNL Adobe Commerce as a Cloud Service] | 必要なCommerce サービスとカタログ接続が有効になり、正常に動作します。 Commerce管理者は、環境ID、web サイト、ストアビューおよびストアビューのコードとAPI キーを指定できます。 |
 | [!DNL Adobe Commerce Optimizer] | カタログは使用可能で、[!DNL Adobe Commerce Optimizer]に同期されています。 テナント接続を完了するには、テクニカルアカウントマネージャーを使用できます。 |
-| サードパーティのコマースプラットフォーム | [!DNL Adobe Commerce Optimizer] テナント、プロジェクト [!DNL Adobe Developer Console]、必要なAPI サービス。 [ サードパーティの前提条件](connect-to-abv/third-party/overview.md#prerequisites)を参照してください。 |
+| サードパーティのコマースプラットフォーム | [!DNL Adobe Commerce Optimizer] テナント、プロジェクト [!DNL Adobe Developer Console]、必要なAPI サービス。 [&#x200B; サードパーティの前提条件](connect-to-abv/third-party/overview.md#prerequisites)を参照してください。 |
 
 ## 次のステップ {#next-step}
 

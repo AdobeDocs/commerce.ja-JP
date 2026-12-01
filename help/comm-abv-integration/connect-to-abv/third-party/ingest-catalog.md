@@ -12,9 +12,9 @@ ht-degree: 0%
 
 プラットフォームから製品データを読み取り、[!DNL Adobe Commerce Optimizer]に送信する取り込みアプリケーションを[!DNL Adobe App Builder]でビルドまたはデプロイします。 次に、[!DNL Adobe Brand Visibility]と同期バックアプリケーションがカタログの読み取りに使用するカタログビューを作成します。
 
-開始する前に、[ カタログデータを準備](prepare-catalog-data.md)してください。
+開始する前に、[&#x200B; カタログデータを準備](prepare-catalog-data.md)してください。
 
-![ カタログ取り込みアプリケーションパターン ](../../assets/third-party-commerce-ingestion-app.png){width="100%" zoomable="yes"}
+![&#x200B; カタログ取り込みアプリケーションパターン &#x200B;](../../assets/third-party-commerce-ingestion-app.png){width="100%" zoomable="yes"}
 
 ## アプローチの選択 {#choose-approach}
 

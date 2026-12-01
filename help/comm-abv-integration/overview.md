@@ -22,7 +22,7 @@ ht-degree: 1%
 
 >[!NOTE]
 >
->このガイドでは、統合のCommerce側について説明します。 [!DNL Adobe Brand Visibility]に関する一般的な情報については、[[!DNL Adobe Brand Visibility]  ドキュメント ](https://experienceleague.adobe.com/en/docs/brand-visibility/using/home)を参照してください。
+>このガイドでは、統合のCommerce側について説明します。 [!DNL Adobe Brand Visibility]に関する一般的な情報については、[[!DNL Adobe Brand Visibility]  ドキュメント &#x200B;](https://experienceleague.adobe.com/en/docs/brand-visibility/using/home)を参照してください。
 
 ## このガイドの対象 {#who-this-is-for}
 
@@ -32,13 +32,13 @@ ht-degree: 1%
 
 ## エンリッチメントタイプ {#enrichment-types}
 
-統合では、2種類の最適化が可能です。 詳しくは、[ エンリッチメントの概要](enrich-products/overview.md)を参照してください。
+統合では、2種類の最適化が可能です。 詳しくは、[&#x200B; エンリッチメントの概要](enrich-products/overview.md)を参照してください。
 
 | | 製品カタログの強化 | 商品詳細ページ（PDP）の強化 |
 | --- | --- | --- |
 | 変更点 | 製品名と説明 | 構造化された商品データを使用した商品ページの、AI対応バージョン |
 | 担当者には | 誰もが、自社のカタログを利用するあらゆるチャネルで | AI エージェントのみ。 オーディエンスがページに変更を加えても、 |
-| 配信方法 | カタログに書き込む（以下の表を参照） | [ コンテンツ配信ネットワーク （CDN） エッジのEdge](https://experienceleague.adobe.com/en/docs/brand-visibility/using/resources/optimize-at-edge/overview)で最適化 |
+| 配信方法 | カタログに書き込む（以下の表を参照） | [&#x200B; コンテンツ配信ネットワーク （CDN） エッジのEdge](https://experienceleague.adobe.com/en/docs/brand-visibility/using/resources/optimize-at-edge/overview)で最適化 |
 
 ## サポートされているカタログソース {#supported-sources}
 
@@ -46,9 +46,9 @@ ht-degree: 1%
 
 | カタログソース | 承認済みカタログのエンリッチメントが必要な場所 | 接続ガイド |
 | --- | --- | --- |
-| クラウド インフラストラクチャまたはオンプレミスの[!DNL Adobe Commerce]、または[!DNL Adobe Commerce as a Cloud Service] | [!DNL Adobe Commerce] カタログの製品フィールドに適用されます。 管理者ユーザーは、エンリッチされた値を上書きできます。 | [ カタログ  [!DNL Adobe Commerce] を接続](connect-to-abv/cloud-on-prem.md) |
-| [!DNL Adobe Commerce Optimizer] （ヘッドレスを含む） | [!DNL Adobe Brand Visibility]という名前のカタログレイヤーとして[!DNL Adobe Commerce Optimizer]に保存されます。 ベースカタログは変更されません。 | [ カタログ  [!DNL Adobe Commerce Optimizer] を接続](connect-to-abv/optimizer.md) |
-| [!DNL Salesforce B2C Commerce]や[!DNL SAP Commerce]などのサードパーティのコマースプラットフォーム | [!DNL Adobe Commerce Optimizer]にレイヤーとして保存されます。 同期バック統合では、値を取得し、プラットフォームに書き込みます。 | [ サードパーティ統合の仕組み](connect-to-abv/third-party/overview.md) |
+| クラウド インフラストラクチャまたはオンプレミスの[!DNL Adobe Commerce]、または[!DNL Adobe Commerce as a Cloud Service] | [!DNL Adobe Commerce] カタログの製品フィールドに適用されます。 管理者ユーザーは、エンリッチされた値を上書きできます。 | [&#x200B; カタログ  [!DNL Adobe Commerce] を接続](connect-to-abv/cloud-on-prem.md) |
+| [!DNL Adobe Commerce Optimizer] （ヘッドレスを含む） | [!DNL Adobe Brand Visibility]という名前のカタログレイヤーとして[!DNL Adobe Commerce Optimizer]に保存されます。 ベースカタログは変更されません。 | [&#x200B; カタログ  [!DNL Adobe Commerce Optimizer] を接続](connect-to-abv/optimizer.md) |
+| [!DNL Salesforce B2C Commerce]や[!DNL SAP Commerce]などのサードパーティのコマースプラットフォーム | [!DNL Adobe Commerce Optimizer]にレイヤーとして保存されます。 同期バック統合では、値を取得し、プラットフォームに書き込みます。 | [&#x200B; サードパーティ統合の仕組み](connect-to-abv/third-party/overview.md) |
 
 ## データの流れ {#data-flow}
 
@@ -57,13 +57,13 @@ ht-degree: 1%
 | 方向 | 何が動くか |
 | --- | --- |
 | **外部カタログから[!DNL Adobe Brand Visibility]**&#x200B;へ | 接続されたカタログは、[!DNL Adobe Brand Visibility]が商談と提案の生成に使用する製品およびURL データを提供します。 |
-| カタログとストアフロントへの&#x200B;**[!DNL Adobe Brand Visibility]** | 承認されたカタログのエンリッチメントは、[ サポートされているカタログソース ](#supported-sources)の説明に従って記述されます。 承認されたPDPのエンリッチメントは、EdgeのOptimizeを通じて、ストアフロントのAI担当者に配信されます。 |
+| カタログとストアフロントへの&#x200B;**[!DNL Adobe Brand Visibility]** | 承認されたカタログのエンリッチメントは、[&#x200B; サポートされているカタログソース &#x200B;](#supported-sources)の説明に従って記述されます。 承認されたPDPのエンリッチメントは、EdgeのOptimizeを通じて、ストアフロントのAI担当者に配信されます。 |
 
 ## 基本を学ぶ {#get-started}
 
 1. [の前提条件](prerequisites.md)を確認します。
-1. [接続パス ](connect-to-abv/overview.md)を選択し、カタログを接続します。
-1. [ エンリッチメントの機会のレビューとデプロイ ](enrich-products/overview.md)。
+1. [接続パス &#x200B;](connect-to-abv/overview.md)を選択し、カタログを接続します。
+1. [&#x200B; エンリッチメントの機会のレビューとデプロイ &#x200B;](enrich-products/overview.md)。
 
 ## 関連トピック {#related-topics}
 
