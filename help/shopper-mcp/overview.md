@@ -60,7 +60,7 @@ MCP クライアントは、HTTP経由でJSON-RPC 2.0 リクエストをター�
 
 次のビデオでは、Shopper MCP Serverを使用して、商品検索、カート管理、チェックアウトを1つの会話にまとめるデモショッピングアシスタントを示しています。
 
->[!VIDEO](https://video.tv.adobe.com/v/3492285)
+>[!VIDEO](https://video.tv.adobe.com/v/3492315?captions=jpn)
 
 ## デプロイメント別の可用性 {#availability}
 
