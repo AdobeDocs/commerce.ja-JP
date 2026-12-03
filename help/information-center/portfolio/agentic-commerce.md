@@ -28,7 +28,7 @@ Commerce[&#128279;](../../comm-bc-integration/overview.md)との[!DNL Brand Conc
 
 ## ブランドの可視性を改善
 
-[!DNL AI Product Discovery]は、AIの検出のために製品情報を強化するネイティブ [!DNL Adobe Commerce]機能です。 商品詳細ページ（PDP）のエンリッチメントは、AIweb クローラー用に、属性、バリエーション、オプション、カテゴリ関係、価格設定、在庫状況などの構造化された商品情報を準備します。 買い物客向けのストアフロントを変更することなく[!DNL Optimize at Edge]を使用します。 カタログのエンリッチメントは、買い物客の意図に沿って、商品名と説明を改善します。 販売者は、[!DNL Adobe Commerce] カタログに提案を適用する前に、提案を確認および承認でき、ブランドガバナンスルールは、提案されたコピーを導くことができます。 [[!DNL AI Product Discovery]](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/guide-overview)の詳細をご覧ください。
+[!DNL AI Product Discovery]は、AIの検出のために製品情報を強化するネイティブ [!DNL Adobe Commerce]機能です。 商品詳細ページ（PDP）のエンリッチメントは、AIweb クローラー用に、属性、バリエーション、オプション、カテゴリ関係、価格設定、在庫状況などの構造化された商品情報を準備します。 買い物客向けのストアフロントを変更することなく[!DNL Optimize at Edge]を使用します。 カタログのエンリッチメントは、買い物客の意図に沿って、商品名と説明を改善します。 販売者は、[!DNL Adobe Commerce] カタログに提案を適用する前に、提案を確認および承認でき、ブランドガバナンスルールは、提案されたコピーを導くことができます。 [[!DNL AI Product Discovery]](https://experienceleague.adobe.com/ja/docs/commerce-admin/ai-product-discovery/guide-overview)の詳細をご覧ください。
 
 [!DNL Adobe Brand Visibility]は[!DNL Adobe Commerce]との統合であり、AIの検出エクスペリエンス全体でブランドと製品の可視性の機会をマーチャントがレビューするのに役立ちます。 統合はカタログアーキテクチャによって異なります。 マーチャントは[!DNL Adobe Commerce] カタログを直接接続するか、サードパーティ カタログの仲介者として[!DNL Adobe Commerce Optimizer]を使用できます。 Commerce[&#128279;](../../comm-abv-integration/overview.md)との[!DNL Adobe Brand Visibility] 統合について詳しく説明します。
 
