@@ -18,9 +18,9 @@ feature_v2:
   - id: f08fa0de-a550-4acd-b570-f81cf1d03aaf
     internal-label: Commerce ecosystem
 nudge: true
-source-git-commit: 572624a9d5d86c93dd4ccca846df6f204d5e482d
+source-git-commit: 312036f70c4caea47bcdaf89339a2ee3998aa6d3
 workflow-type: tm+mt
-source-wordcount: '140'
+source-wordcount: '142'
 ht-degree: 2%
 ---
 
@@ -30,6 +30,7 @@ ht-degree: 2%
 - Commerceのプラットフォームとサービスについて詳しく見る {#explore-platforms-and-services}
   - [プラットフォームとサービス](portfolio/platform-and-services.md)
   - [Commerce オプションの選択](portfolio/choose-commerce-option.md)
+  - [エージェント型Commerce](portfolio/agentic-commerce.md)
   - [管理運営](portfolio/managed-operations.md)
   - [ストアフロント](storefronts/overview.md)
   - [Commerce向けAEM Assets統合](aem-assets/aem-assets-integration.md)
