@@ -20,7 +20,7 @@ ht-degree: 0%
 
 ## 前提条件 {#prerequisites}
 
-- 組織は[!DNL Adobe Brand Concierge]用にプロビジョニングされています。 アクセスするには、Adobeのアカウントチームにお問い合わせください。 [[!DNL Adobe Brand Concierge]  ドキュメント &#x200B;](https://experienceleague.adobe.com/en/docs/brand-concierge/content/home){target="_blank"}を参照してください。
+- 組織は[!DNL Adobe Brand Concierge]用にプロビジョニングされています。 アクセスするには、Adobeのアカウントチームにお問い合わせください。 [[!DNL Adobe Brand Concierge]  ドキュメント &#x200B;](https://experienceleague.adobe.com/ja/docs/brand-concierge/content/home){target="_blank"}を参照してください。
 - Commerceのデプロイメントには、[!DNL Catalog Service]と[!DNL Live Search]の両方が設定されており、残りの[Shopper MCP Serverの前提条件](/help/shopper-mcp/prerequisites.md)を満たしています。
 - 接続するCommerce環境の環境IDとパブリック Commerce サービス コネクタ API キーがあります。 Commerce管理者は、両方を提供できます。 [環境の特定](/help/shopper-mcp/connect.md#identify-environment)を参照してください。
 
@@ -99,4 +99,4 @@ ht-degree: 0%
 
 - [[!DNL Adobe Brand Concierge]統合の概要](overview.md)
 - [買い物客MCP サーバーの概要](/help/shopper-mcp/overview.md)
-- [[!DNL Adobe Brand Concierge]件のドキュメント](https://experienceleague.adobe.com/en/docs/brand-concierge/content/home)
+- [[!DNL Adobe Brand Concierge]件のドキュメント](https://experienceleague.adobe.com/ja/docs/brand-concierge/content/home)

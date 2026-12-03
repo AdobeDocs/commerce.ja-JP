@@ -12,7 +12,7 @@ ht-degree: 0%
 
 # Shopper MCP認証イネーブルメントモジュールのインストール
 
-[!BADGE PaaSのみ]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce on Cloud プロジェクト（Adobeで管理されるPaaS インフラストラクチャ）とオンプレミス プロジェクトにのみ適用されます。"}
+[!BADGE PaaSのみ]{type=Informative url="https://experienceleague.adobe.com/ja/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce on Cloud プロジェクト（Adobeで管理されるPaaS インフラストラクチャ）とオンプレミス プロジェクトにのみ適用されます。"}
 
 買い物客MCP認証有効化モジュールは、買い物客がAI エージェントからサインインできる[!DNL Adobe Commerce] OAuth 2.0 サーバーを追加し、買い物客MCP サーバーにストアを登録できるようにします。 これは、[買い物客の認証の設定](../authentication.md)の最初の手順です。
 
@@ -33,7 +33,7 @@ ht-degree: 0%
 ## 始める前に {#before-you-begin}
 
 - [前提条件](../prerequisites.md)を完了します。
-- 接続する実稼動環境またはサンドボックス環境のCommerce Services Connector API キーを設定します。 [Commerce Services Connector](https://experienceleague.adobe.com/en/docs/commerce/user-guides/integration-services/saas)を参照してください。
+- 接続する実稼動環境またはサンドボックス環境のCommerce Services Connector API キーを設定します。 [Commerce Services Connector](https://experienceleague.adobe.com/ja/docs/commerce/user-guides/integration-services/saas)を参照してください。
 
 ## モジュールのインストール {#install}
 

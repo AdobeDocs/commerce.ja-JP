@@ -32,7 +32,7 @@ ht-degree: 0%
 
 - デプロイメントが[前提条件](prerequisites.md)を満たしていることを確認します。
 - ストアフロントと[!DNL Adobe Commerce] インスタンスがHTTPS経由で提供されていることを確認します。
-- [!BADGE PaaSのみ]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce on Cloud プロジェクト（Adobeで管理されるPaaS インフラストラクチャ）とオンプレミス プロジェクトにのみ適用されます。"} [買い物客MCP認証有効化モジュールをインストール &#x200B;](authentication/install-module.md)。
+- [!BADGE PaaSのみ]{type=Informative url="https://experienceleague.adobe.com/ja/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce on Cloud プロジェクト（Adobeで管理されるPaaS インフラストラクチャ）とオンプレミス プロジェクトにのみ適用されます。"} [買い物客MCP認証有効化モジュールをインストール &#x200B;](authentication/install-module.md)。
 
 ## 手順1:OAuth 2.0 クライアントの登録 {#register-client}
 
@@ -94,7 +94,7 @@ OAuth 2.0 クライアントは、買い物客のアクセスを要求するア�
    | フィールド | 説明 |
    | --- | --- |
    | **[!UICONTROL Storefront URL]** | 買い物客がカートを継続するストアフロントのホームページ。 |
-   | **[!UICONTROL Sign-in URL]** | 顧客がログインしてAI エージェントにアカウントをリンクさせるストアフロントページ。 [手順3](#sign-in-page)を参照してください。 [!BADGE PaaSのみ]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce on Cloud プロジェクト（Adobeで管理されるPaaS インフラストラクチャ）とオンプレミス プロジェクトにのみ適用されます。"} [!DNL Fastly] CDN モジュールがサービス IDとAPI トークンで設定され、[!DNL Fastly] サービスが[!DNL Edge Delivery Services]にルーティングされている場合、推奨値はネイティブログインページ （`customer/account/login`）または`customer/login`です。 |
+   | **[!UICONTROL Sign-in URL]** | 顧客がログインしてAI エージェントにアカウントをリンクさせるストアフロントページ。 [手順3](#sign-in-page)を参照してください。 [!BADGE PaaSのみ]{type=Informative url="https://experienceleague.adobe.com/ja/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce on Cloud プロジェクト（Adobeで管理されるPaaS インフラストラクチャ）とオンプレミス プロジェクトにのみ適用されます。"} [!DNL Fastly] CDN モジュールがサービス IDとAPI トークンで設定され、[!DNL Fastly] サービスが[!DNL Edge Delivery Services]にルーティングされている場合、推奨値はネイティブログインページ （`customer/account/login`）または`customer/login`です。 |
    | **[!UICONTROL Privacy Policy URL]** | ストアフロントのプライバシーポリシーのページ。 |
    | **[!UICONTROL Terms of Service URL]** | ストアフロントの利用規約ページ。 |
 
@@ -116,11 +116,11 @@ OAuth 2.0 クライアントは、買い物客のアクセスを要求するア�
 | --- | --- |
 | [!DNL Edge Delivery Services]を活用したCommerce Storefront | [Commerce Storefront ログインページの準備](authentication/eds-storefront.md) |
 | その他のヘッドレスストアフロント | [&#x200B; ヘッドレスストアフロントのログインページを準備](authentication/headless-storefront.md) |
-| Luma ストアフロント [!BADGE PaaSのみ]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce on Cloud プロジェクト（Adobeで管理されるPaaS インフラストラクチャ）とオンプレミス プロジェクトにのみ適用されます。"} | [Luma ストアフロントのサインインページを準備](authentication/luma-storefront.md) |
+| Luma ストアフロント [!BADGE PaaSのみ]{type=Informative url="https://experienceleague.adobe.com/ja/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce on Cloud プロジェクト（Adobeで管理されるPaaS インフラストラクチャ）とオンプレミス プロジェクトにのみ適用されます。"} | [Luma ストアフロントのサインインページを準備](authentication/luma-storefront.md) |
 
 ### [!DNL Fastly]でOAuth 2.0 パスをルーティングする {#fastly}
 
-[!BADGE PaaSのみ]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce on Cloud プロジェクト（Adobeで管理されるPaaS インフラストラクチャ）とオンプレミス プロジェクトにのみ適用されます。"}
+[!BADGE PaaSのみ]{type=Informative url="https://experienceleague.adobe.com/ja/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce on Cloud プロジェクト（Adobeで管理されるPaaS インフラストラクチャ）とオンプレミス プロジェクトにのみ適用されます。"}
 
 認証サーバーの発行者は、**[!UICONTROL Stores]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL OAuth2]** > **[!UICONTROL Issuer]**&#x200B;に設定できます。 このフィールドを空白のままにすると、サーバーはストアビューのセキュアベース URLを使用します。
 
@@ -159,8 +159,8 @@ Commerce Services Connector環境は、実稼動キーを実稼動に公開し�
 
    | 展開 | メタデータ URL |
    | --- | --- |
-   | クラウド インフラストラクチャまたはオンプレミス [!BADGE PaaSのみ]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce on Cloud プロジェクト（Adobeで管理されるPaaS インフラストラクチャ）とオンプレミス プロジェクトにのみ適用されます。"}の[!DNL Adobe Commerce] | `https://<store-domain>/.well-known/oauth-authorization-server` |
-   | [!DNL Adobe Commerce as a Cloud Service] [!BADGE SaaSのみ]{type=Positive url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce as a Cloud Service プロジェクト（Adobeで管理されるSaaS インフラストラクチャ）にのみ適用されます。"} | `https://<tenant-base-url>/public/oauth2ac/metadata` |
+   | クラウド インフラストラクチャまたはオンプレミス [!BADGE PaaSのみ]{type=Informative url="https://experienceleague.adobe.com/ja/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce on Cloud プロジェクト（Adobeで管理されるPaaS インフラストラクチャ）とオンプレミス プロジェクトにのみ適用されます。"}の[!DNL Adobe Commerce] | `https://<store-domain>/.well-known/oauth-authorization-server` |
+   | [!DNL Adobe Commerce as a Cloud Service] [!BADGE SaaSのみ]{type=Positive url="https://experienceleague.adobe.com/ja/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce as a Cloud Service プロジェクト（Adobeで管理されるSaaS インフラストラクチャ）にのみ適用されます。"} | `https://<tenant-base-url>/public/oauth2ac/metadata` |
 
    <!-- TBD (SME): Confirm the production public endpoint pattern for Adobe Commerce as a Cloud Service. -->
 

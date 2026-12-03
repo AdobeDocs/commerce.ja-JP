@@ -135,4 +135,4 @@ Adobeなら、LLMにおいて商品がどのように表示されるかを可視
 * [COMMERCE API](../../apis/commerce-apis.md)
 * [買い物客MCP サーバーへの接続](/help/shopper-mcp/connect.md)
 * [[!DNL Adobe Brand Concierge]統合の概要](/help/comm-bc-integration/overview.md)
-* [Commerce Developer Agent Playlist](https://experienceleague.adobe.com/en/playlists/commerce-developer-agent) - Commerce Developer Agentの設定と使用に関する技術ビデオを視聴します。
+* [Commerce Developer Agent Playlist](https://experienceleague.adobe.com/ja/playlists/commerce-developer-agent) - Commerce Developer Agentの設定と使用に関する技術ビデオを視聴します。
