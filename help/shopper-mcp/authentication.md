@@ -32,7 +32,7 @@ ht-degree: 0%
 
 - デプロイメントが[前提条件](prerequisites.md)を満たしていることを確認します。
 - ストアフロントと[!DNL Adobe Commerce] インスタンスがHTTPS経由で提供されていることを確認します。
-- [!BADGE PaaSのみ]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce on Cloud プロジェクト（Adobeで管理されるPaaS インフラストラクチャ）とオンプレミス プロジェクトにのみ適用されます。"} [買い物客MCP認証有効化モジュールをインストール ](authentication/install-module.md)。
+- [!BADGE PaaSのみ]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce on Cloud プロジェクト（Adobeで管理されるPaaS インフラストラクチャ）とオンプレミス プロジェクトにのみ適用されます。"} [買い物客MCP認証有効化モジュールをインストール &#x200B;](authentication/install-module.md)。
 
 ## 手順1:OAuth 2.0 クライアントの登録 {#register-client}
 
@@ -52,7 +52,7 @@ OAuth 2.0 クライアントは、買い物客のアクセスを要求するア�
 
 1. **[!UICONTROL Save Client]**&#x200B;をクリックします。
 
-   ![OAuth 2.0 クライアントフォーム ](assets/oauth2-client-form.png){width="500" zoomable="yes"}
+   ![OAuth 2.0 クライアントフォーム &#x200B;](assets/oauth2-client-form.png){width="500" zoomable="yes"}
 
 1. 確認メッセージから&#x200B;**[!UICONTROL Client ID]**&#x200B;とクライアントの秘密鍵をコピーします。
 
@@ -115,7 +115,7 @@ OAuth 2.0 クライアントは、買い物客のアクセスを要求するア�
 | ストアフロント | ガイド |
 | --- | --- |
 | [!DNL Edge Delivery Services]を活用したCommerce Storefront | [Commerce Storefront ログインページの準備](authentication/eds-storefront.md) |
-| その他のヘッドレスストアフロント | [ ヘッドレスストアフロントのログインページを準備](authentication/headless-storefront.md) |
+| その他のヘッドレスストアフロント | [&#x200B; ヘッドレスストアフロントのログインページを準備](authentication/headless-storefront.md) |
 | Luma ストアフロント [!BADGE PaaSのみ]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce on Cloud プロジェクト（Adobeで管理されるPaaS インフラストラクチャ）とオンプレミス プロジェクトにのみ適用されます。"} | [Luma ストアフロントのサインインページを準備](authentication/luma-storefront.md) |
 
 ### [!DNL Fastly]でOAuth 2.0 パスをルーティングする {#fastly}
@@ -145,7 +145,7 @@ OAuth 2.0 クライアントは、買い物客のアクセスを要求するア�
 
    **[!UICONTROL Status]**&#x200B;が&#x200B;**[!UICONTROL Active]**&#x200B;に変更され、**[!UICONTROL Last published]**&#x200B;にはアクティベーションの日時が表示されます。 **[!UICONTROL Registry entry]**&#x200B;には、公開されたエンドポイントとストアビューが一覧表示されます。
 
-   ![買い物客MCP ページ ](assets/shopper-mcp-activate.png){width="500" zoomable="yes"}
+   ![買い物客MCP ページ &#x200B;](assets/shopper-mcp-activate.png){width="500" zoomable="yes"}
 
 ストアビューを追加または変更したり、ストアフロント設定を変更したりした後に更新を適用するには、**[!UICONTROL Republish]**&#x200B;をクリックします。
 

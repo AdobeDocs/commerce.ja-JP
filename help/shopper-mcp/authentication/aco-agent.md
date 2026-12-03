@@ -23,7 +23,7 @@ ht-degree: 0%
 - シークレット マネージャーなどのシークレット（エージェント API キー）を保存する場所があります。
 - マーチャントには、テナント ID （`X-Environment-Id`）とビューID （`X-View-Id`）があります。
 
-買い物客のMCP サーバーとMCP レジストリ URLについては、[環境ごとのエンドポイント ](aco-merchant.md#endpoints)を参照してください。
+買い物客のMCP サーバーとMCP レジストリ URLについては、[環境ごとのエンドポイント &#x200B;](aco-merchant.md#endpoints)を参照してください。
 
 ## 手順1：担当者の登録 {#register-agent}
 
@@ -97,7 +97,7 @@ curl -X POST 'https://commerce-storefront-sandbox.adobe.io/mcp' \
 
 | `error` | いつ | 今後の施策 |
 | --- | --- | --- |
-| `auth_required` | 買い物客はまだログインしていないか、再度ログインする必要があります。 | 買い物客に`authorizationUrl`を表示します。 10分後、`expiresAt`に有効期限が切れます。 この会話の`state`を記憶し、Webhookを待ちます（[ ステップ 4](#webhook)）。 |
+| `auth_required` | 買い物客はまだログインしていないか、再度ログインする必要があります。 | 買い物客に`authorizationUrl`を表示します。 10分後、`expiresAt`に有効期限が切れます。 この会話の`state`を記憶し、Webhookを待ちます（[&#x200B; ステップ 4](#webhook)）。 |
 | `session_id_required` | `X-Session-Id`がないか、形式が正しくありません。 | 有効な`X-Session-Id`を送信して、再試行してください。 |
 | `auth_unavailable` | ログインが一時的に利用できないか、マーチャントのランタイムが買い物客のトークンを拒否しました。 | 後で再試行してください。 それでもエラーが解決しない場合は、加盟店にお問い合わせください。 |
 
@@ -167,7 +167,7 @@ curl -X POST 'https://na1-sandbox.api.commerce.adobe.com/mcp-registry/api/graphq
 | エージェントはHTTP `401` `Invalid agent credentials.`を取得します | `X-Agent-ID`と`X-Agent-Key`の両方を確認し、キーが回転しておらず、エージェントが削除されていないことを確認します。 |
 | `onboardAgent`または`rotateAgentApiKey`が`Agent key generation is temporarily unavailable`で失敗しました。 | エージェントまたはキーが作成または変更されませんでした。 後で呼び出しを再試行してください。 |
 | 販売者のカスタムツールが`tools/list`にありません。 | `X-Mcp-Registry: true`を送信します。 カスタムツールは、MCP レジストリからのみ読み込まれます。 |
-| エージェントは、サインインリンクの代わりに`auth_unavailable`を取得します。 | `X-Mcp-Registry: true`が送信されていることを確認してください。 この操作を行うと、マーチャントの登録またはランタイムが誤って設定されます。 [加盟店のトラブルシューティング ](aco-merchant.md#troubleshooting)を参照してください。 |
+| エージェントは、サインインリンクの代わりに`auth_unavailable`を取得します。 | `X-Mcp-Registry: true`が送信されていることを確認してください。 この操作を行うと、マーチャントの登録またはランタイムが誤って設定されます。 [加盟店のトラブルシューティング &#x200B;](aco-merchant.md#troubleshooting)を参照してください。 |
 | Webhookが届きません。 | Webhook URLがパブリック `https://` URLであり、5秒以内に`2xx`に回答し、リダイレクトしないことを確認してください。 配信は最善の努力です。それでもツール呼び出しを再試行してください。 |
 
 ## 制限 {#limits}

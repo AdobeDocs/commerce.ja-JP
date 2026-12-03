@@ -31,7 +31,7 @@ Shopper MCP Serverは、商品の検索、カート管理、チェックアウ�
 
 サインインした買い物客のカートに対応するカートツールには、買い物客の認証が必要です。 ゲストカートのフローには認証は必要ありません。
 
-MCP レジストリにOAuth 2.0 クライアントを持つテナントの場合は、代わりに`X-Agent-ID`、`X-Agent-Key`および`X-Session-Id`を送信し、MCPはトークンを取得します。 必要なヘッダーの[完全リスト ](./authentication/aco-agent.md#headers)を参照してください。 MCPは次のように返されます。
+MCP レジストリにOAuth 2.0 クライアントを持つテナントの場合は、代わりに`X-Agent-ID`、`X-Agent-Key`および`X-Session-Id`を送信し、MCPはトークンを取得します。 必要なヘッダーの[完全リスト &#x200B;](./authentication/aco-agent.md#headers)を参照してください。 MCPは次のように返されます。
 
 - `auth_required`: `authorizationUrl`を開き、webhookがログインを確認した後に再試行します
 - `session_id_required`
@@ -48,7 +48,7 @@ MCP レジストリにOAuth 2.0 クライアントを持つテナントの場合
 
 ## チェックアウトと決済 {#checkout}
 
-チェックアウトおよび支払いツールは[早期アクセス ](early-access.md)にあります。
+チェックアウトおよび支払いツールは[早期アクセス &#x200B;](early-access.md)にあります。
 
 | ツール | 目的 | 依存関係またはメモ |
 | --- | --- | --- |
@@ -87,7 +87,7 @@ MCP レジストリにOAuth 2.0 クライアントを持つテナントの場合
 
 ### [!DNL Payment Services] ウォレット支払いの通話注文 {#wallet-payments}
 
-[!DNL Google Pay]、[!DNL Apple Pay]、および[!DNL PayPal]個のスマートボタンの場合、[ ゲストチェックアウトの通話順序](#guest-checkout)の手順5を次の手順に置き換えます。
+[!DNL Google Pay]、[!DNL Apple Pay]、および[!DNL PayPal]個のスマートボタンの場合、[&#x200B; ゲストチェックアウトの通話順序](#guest-checkout)の手順5を次の手順に置き換えます。
 
 1. ウォレット メソッドが`get_payment_configuration`で有効になっていることを確認してください。
 1. `create_payment_order`で[!DNL Payment Services]件の注文を作成し、返された`id`と`mp_order_id`を保存します。
@@ -97,10 +97,10 @@ MCP レジストリにOAuth 2.0 クライアントを持つテナントの場合
 
 次に、買い物客でカートを確認し、`place_order`で注文を送信します。
 
-アプリケーションが実行する[!DNL PayPal]呼び出しとサンプルコードを含む完全な[!DNL Google Pay] フローについては、[ セットアップ  [!DNL Google Pay]](payments-integration.md)を参照してください。
+アプリケーションが実行する[!DNL PayPal]呼び出しとサンプルコードを含む完全な[!DNL Google Pay] フローについては、[&#x200B; セットアップ  [!DNL Google Pay]](payments-integration.md)を参照してください。
 
 <!-- TBD (SME): Confirm whether the shopper confirms the payment in the wallet before or after set_payment_method. -->
 
 ## カスタムツール {#custom-tools}
 
-登録したカスタムツールは、デフォルトツールと共に`tools/list`に表示されます。 [ カスタムツールサーバーの作成](custom-tools/create-server.md)を参照してください。
+登録したカスタムツールは、デフォルトツールと共に`tools/list`に表示されます。 [&#x200B; カスタムツールサーバーの作成](custom-tools/create-server.md)を参照してください。

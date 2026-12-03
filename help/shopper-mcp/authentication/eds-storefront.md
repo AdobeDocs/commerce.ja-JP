@@ -14,7 +14,7 @@ ht-degree: 0%
 
 ログインページでは、エージェントが買い物客を送信します。 ページは、クエリ文字列でOAuth 2.0 リクエストパラメーター（`response_type`、`client_id`、`redirect_uri`、`scope`、`state`、`code_challenge`、`code_challenge_method`）を受け取ります。
 
-[!DNL Edge Delivery Services]を利用したCommerce Storefrontでは、OAuth 2.0のハンドオフが`commerce-login`および`commerce-create-account` ブロックで実行されます。 ストアフロントが[Commerce ボイラープレート ](https://github.com/hlxsites/aem-boilerplate-commerce/tree/agentcom-2491)上に構築されている場合は、[ ログインするか、OAuth 2.0](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/sign-in-or-create-account-for-ai-agents/)でAI エージェントのアカウントを作成して、これらのブロックを更新します。
+[!DNL Edge Delivery Services]を利用したCommerce Storefrontでは、OAuth 2.0のハンドオフが`commerce-login`および`commerce-create-account` ブロックで実行されます。 ストアフロントが[Commerce ボイラープレート &#x200B;](https://github.com/hlxsites/aem-boilerplate-commerce/tree/agentcom-2491)上に構築されている場合は、[&#x200B; ログインするか、OAuth 2.0](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/sign-in-or-create-account-for-ai-agents/)でAI エージェントのアカウントを作成して、これらのブロックを更新します。
 
 ## 次のステップ {#next-step}
 

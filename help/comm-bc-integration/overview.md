@@ -12,7 +12,7 @@ ht-degree: 1%
 
 # [!DNL Adobe Brand Concierge]統合の概要
 
-[!DNL Adobe Brand Concierge]は、Web サイトでブランドに即した会話体験を構築するためのAdobe アプリケーションです。 買い物客は自然言語で質問し、企業のコンテンツや商品について[!DNL Adobe Brand Concierge]件の質問に回答します。 詳しくは、[[!DNL Adobe Brand Concierge]  ドキュメント ](https://experienceleague.adobe.com/en/docs/brand-concierge/content/home)を参照してください。
+[!DNL Adobe Brand Concierge]は、Web サイトでブランドに即した会話体験を構築するためのAdobe アプリケーションです。 買い物客は自然言語で質問し、企業のコンテンツや商品について[!DNL Adobe Brand Concierge]件の質問に回答します。 詳しくは、[[!DNL Adobe Brand Concierge]  ドキュメント &#x200B;](https://experienceleague.adobe.com/en/docs/brand-concierge/content/home)を参照してください。
 
 [!DNL Adobe Commerce]は[!DNL Adobe Brand Concierge]と統合して次の操作を行います：
 

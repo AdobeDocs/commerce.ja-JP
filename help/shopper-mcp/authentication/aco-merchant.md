@@ -49,10 +49,10 @@ ht-degree: 0%
 
 ## 始める前に {#before-you-begin}
 
-- お客様の[!DNL Adobe Commerce Optimizer] インスタンスはShopper MCP Serverにオンボーディングされます。 [早期アクセス ](../early-access.md)を参照してください。
+- お客様の[!DNL Adobe Commerce Optimizer] インスタンスはShopper MCP Serverにオンボーディングされます。 [早期アクセス &#x200B;](../early-access.md)を参照してください。
 - PKCE （`S256`）および機密クライアント （HTTP Basic クライアント認証）での認証コード付与をサポートする買い物客用のOAuth 2.0認証サーバーがあります。
 - リダイレクトページをホストできるパブリック HTTPS web サイトがあります。
-- カスタムツールのランタイムがデプロイされています。 [ カスタムツールサーバーの作成](../custom-tools/create-server.md)を参照してください。
+- カスタムツールのランタイムがデプロイされています。 [&#x200B; カスタムツールサーバーの作成](../custom-tools/create-server.md)を参照してください。
 - IMS サービストークンを取得するためにAdobeが提供するOAuth サーバー間の資格情報があります。 このトークンをMCP レジストリとMCP Auth Server コールバックに送信します。
 
 ### 必要な情報 {#required-information}
@@ -136,7 +136,7 @@ Shopper MCP Server用の&#x200B;**機密クライアント**&#x200B;を認証サ
 | 要件 | 詳細 |
 | --- | --- |
 | 認証エンドポイント | PKCE `S256`で`response_type=code`をサポートする絶対`https://` URL。 MCP認証サーバーが追加するパラメーター（`response_type`、`client_id`、`redirect_uri`、`state`、`code_challenge`、`code_challenge_method`、`scope`）をまだ含めず、フラグメント（`#`）を含めることはできません。 |
-| リダイレクト URI | リダイレクトページ （[ ステップ 6](#redirect-page)）は、[ ステップ 5](#register-client)で登録した通りです。 |
+| リダイレクト URI | リダイレクトページ （[&#x200B; ステップ 6](#redirect-page)）は、[&#x200B; ステップ 5](#register-client)で登録した通りです。 |
 | トークン エンドポイント | パブリック ホストの絶対`https://` URL。 プライベート、ループバック、リンクローカル、またはその他の予約済みアドレスに解決するホストは拒否されます。 `grant_type=authorization_code` （`code`、`redirect_uri`、`code_verifier`）および`grant_type=refresh_token`のフォーム本文でHTTP Basic クライアント認証（`client_secret_basic`）を受け入れます。 5秒以内の回答。 |
 | トークン応答 | 空でない`access_token`と`token_type` `Bearer`が含まれています。 トークンは有効期限が5分前に更新されるため、`expires_in`は5分以上である必要があります。 `expires_in`がなければ、30分と見なされます。 `refresh_token`はオプションですが、お勧めします。このオプションを使用しない場合、アクセストークンの有効期限が切れたときに買い物客が再度ログインします。 `scope`はオプションで、存在する場合はスペース区切りの文字列にする必要があります。 付与されたスコープは、そのスコープから読み取られるか、またはアクセストークン （JWT）の`scope`要求から読み取られます。 サーバーが許可するスコープ数が要求された数より少ない場合でも、許可されたスコープでのみサインインが成功します。 |
 | スコープ （オプション） | `scopes_supported`を含む`https://<storefront-host>/.well-known/oauth-authorization-server`に認証サーバーのメタデータ （RFC 8414）を公開します。 スコープを登録すると、レジストリが読み取られます（[手順5](#register-client)）。 認証サーバーがストアフロントとは異なるドメインで実行されている場合は、ストアフロント CDNから認証サーバーに`/.well-known/oauth-authorization-server`をルーティングします。 |
@@ -201,9 +201,9 @@ curl -X POST 'https://na1-sandbox.api.commerce.adobe.com/mcp-registry/api/graphq
   }'
 ```
 
-- `redirectUri`は&#x200B;**あなたの** リダイレクトページ （[ ステップ 6](#redirect-page)）です。Adobe URLではありません。 認証サーバー上のクライアントに設定されたリダイレクト URIと一致する必要があります。
+- `redirectUri`は&#x200B;**あなたの** リダイレクトページ （[&#x200B; ステップ 6](#redirect-page)）です。Adobe URLではありません。 認証サーバー上のクライアントに設定されたリダイレクト URIと一致する必要があります。
 - クライアントの秘密鍵は保存される前に暗号化され、返されたりログに記録されたりすることはありません。
-- `scopes`はオプションです。 各スコープは、スペース、`"`および`\`を除き、1 ～ 256の印刷可能なASCII文字です。 最大50個の異なるスコープを登録できます。 重複は削除され、スコープでは大文字と小文字が区別されます。 ストアフロント `websiteUrl`でサーバーを最初に登録（[ ステップ 4](#register-server)）：すべてのスコープを`https://<websiteUrl-host>/.well-known/oauth-authorization-server`の`scopes_supported`に一覧表示する必要があります。このスコープは、5秒のタイムアウトで読み取られ、次のリダイレクトは行われません。
+- `scopes`はオプションです。 各スコープは、スペース、`"`および`\`を除き、1 ～ 256の印刷可能なASCII文字です。 最大50個の異なるスコープを登録できます。 重複は削除され、スコープでは大文字と小文字が区別されます。 ストアフロント `websiteUrl`でサーバーを最初に登録（[&#x200B; ステップ 4](#register-server)）：すべてのスコープを`https://<websiteUrl-host>/.well-known/oauth-authorization-server`の`scopes_supported`に一覧表示する必要があります。このスコープは、5秒のタイムアウトで読み取られ、次のリダイレクトは行われません。
 - スコープはクライアント IDごとに固定されます。 変更するには、認証サーバーに新しいクライアントを作成し、そのクライアント IDと秘密鍵を登録します。
 
 ### レジストリエラー {#registry-errors}
@@ -218,7 +218,7 @@ curl -X POST 'https://na1-sandbox.api.commerce.adobe.com/mcp-registry/api/graphq
 ログイン後、認証サーバーは買い物客のブラウザーを`code`と`state`、または`error`と`state`で`redirect_uri`にリダイレクトします。 **お使いのサーバー**&#x200B;で、ページは次の必要があります。
 
 1. クエリ文字列&#x200B;**unchanged**&#x200B;を`Authorization: Bearer <ims-service-token>`を含むMCP Auth Server コールバック `GET https://<mcp-auth-server-host>/oauth2/callback?<original-query-string>`に転送します。
-1. ブラウザー（`302`）を、URLが&#x200B;**no** `code`または`state`の結果ページにリダイレクトし、結果に基づくメッセージを表示します。 買い物客の[ メッセージ ](#shopper-messages)を参照してください。 買い物客が結果ページを更新しても、コールバックは再送信されません。
+1. ブラウザー（`302`）を、URLが&#x200B;**no** `code`または`state`の結果ページにリダイレクトし、結果に基づくメッセージを表示します。 買い物客の[&#x200B; メッセージ &#x200B;](#shopper-messages)を参照してください。 買い物客が結果ページを更新しても、コールバックは再送信されません。
 
 リダイレクトハンドラーの例（Node.jsおよびExpress）:
 
@@ -247,11 +247,11 @@ app.get("/oauth/smcp-callback", async (req, res) => {
 | --- | --- | --- | --- |
 | ログインしました | `200` | `{"status":"AUTHORIZED"}` | トークンが保存され、エージェントに通知されます。 |
 | 買い物客または認証サーバーがリクエストを拒否しました | `200` | `{"status":"DENIED","error":"access_denied"}` （例） | 何も保存されず、エージェントに通知されます。 `error`は、サーバーが返したOAuth 2.0 エラーコードです。 コードが標準のOAuth 2.0 エラーではない場合は省略されます。 |
-| サーバーが付与するスコープは要求された範囲より少なくなります | `200` | `{"status":"AUTHORIZED"}` | トークンは、許可されたスコープでのみ保存され、エージェントに通知されます。 カスタムツールは、スコープが不足している必要がある呼び出しを処理します（[ ステップ 7](#custom-tool-responses)）。 サーバーがこのクライアントに付与するスコープを確認します。 |
+| サーバーが付与するスコープは要求された範囲より少なくなります | `200` | `{"status":"AUTHORIZED"}` | トークンは、許可されたスコープでのみ保存され、エージェントに通知されます。 カスタムツールは、スコープが不足している必要がある呼び出しを処理します（[&#x200B; ステップ 7](#custom-tool-responses)）。 サーバーがこのクライアントに付与するスコープを確認します。 |
 | `code`または`error`が見つからないか、繰り返されているか、追加されています | `400` | `invalid_request` | 元のクエリ文字列を変更せずに転送します。 |
 | 不明、期限切れ、または使用済みの状態 | `400` | `invalid_state` | サインインリンクは10分間有効で、1回使用できます。 新しいログインを開始します。 |
 | トークンエンドポイントがコードを拒否しました | `400` | `invalid_grant` | 新しいログインを開始します。 |
-| クライアントの設定が正しくない | `502` | `server_error` | 登録または認証サーバーを修正してから、新しいサインインを開始します。 「[ トラブルシューティング ](#troubleshooting)」を参照してください。 |
+| クライアントの設定が正しくない | `502` | `server_error` | 登録または認証サーバーを修正してから、新しいサインインを開始します。 「[&#x200B; トラブルシューティング &#x200B;](#troubleshooting)」を参照してください。 |
 | 依存関係を使用できません | `503` | `temporarily_unavailable` | 新しいログインを開始します。 再試行で`invalid_state`が返された場合、その試行は既に使用されています。 |
 
 エラー応答（`4xx`および`5xx`）はJSON、`{"error": "<code>", "error_description": "..."}`です。 テーブルに`error` コードが表示されます。
@@ -358,7 +358,7 @@ curl -X POST 'https://na1-sandbox.api.commerce.adobe.com/mcp-registry/api/graphq
 | --- | --- |
 | スコープの登録が`BAD_REQUEST`で失敗します。 | `websiteUrl`を持つストアフロントを使用して、サーバーを最初に登録します。 `https://<websiteUrl-host>/.well-known/oauth-authorization-server`は、リダイレクトなしで5秒以内に回答し、`scopes_supported`のすべての範囲を一覧表示する必要があります。 同じクライアント IDを異なるスコープで登録することは拒否されます。 新しいクライアントを使う： |
 | コールバックは`502` `server_error`を返します。 | クライアント登録または認証サーバーが正しく設定されていません。 クライアント IDとシークレットが認証サーバーと一致し、トークンエンドポイントがパブリックであり、`access_token`、`token_type`、`Bearer`、および5分を超える`expires_in`と回答していることを確認してください。 |
-| エージェントは、サインインリンクの代わりに`auth_unavailable`を取得します。 | 認証サーバー（[ ステップ 4](#register-server)）とクライアント（[ ステップ 5](#register-client)）の両方がこのテナントに登録されていること、および認証エンドポイントにフラグメント （`#`）がなく、`client_id`や`scope`などのOAuth 2.0 パラメーターがまだ含まれていないことを確認してください。 また、ランタイムが再試行時に買い物客トークンを受け入れることを確認します。 |
+| エージェントは、サインインリンクの代わりに`auth_unavailable`を取得します。 | 認証サーバー（[&#x200B; ステップ 4](#register-server)）とクライアント（[&#x200B; ステップ 5](#register-client)）の両方がこのテナントに登録されていること、および認証エンドポイントにフラグメント （`#`）がなく、`client_id`や`scope`などのOAuth 2.0 パラメーターがまだ含まれていないことを確認してください。 また、ランタイムが再試行時に買い物客トークンを受け入れることを確認します。 |
 | コールバックは`invalid_state`を返します。 | リンクが期限切れになっているか（10分）、すでに使用されているか、リクエストが2回転送されています。 担当者がツールに再度電話して、新しいリンクを取得します。 |
 
 ### FAQ {#faq}

@@ -20,7 +20,7 @@ ht-degree: 0%
 
 ## 前提条件 {#prerequisites}
 
-- 組織は[!DNL Adobe Brand Concierge]用にプロビジョニングされています。 アクセスするには、Adobeのアカウントチームにお問い合わせください。 [[!DNL Adobe Brand Concierge]  ドキュメント ](https://experienceleague.adobe.com/en/docs/brand-concierge/content/home){target="_blank"}を参照してください。
+- 組織は[!DNL Adobe Brand Concierge]用にプロビジョニングされています。 アクセスするには、Adobeのアカウントチームにお問い合わせください。 [[!DNL Adobe Brand Concierge]  ドキュメント &#x200B;](https://experienceleague.adobe.com/en/docs/brand-concierge/content/home){target="_blank"}を参照してください。
 - Commerceのデプロイメントには、[!DNL Catalog Service]と[!DNL Live Search]の両方が設定されており、残りの[Shopper MCP Serverの前提条件](/help/shopper-mcp/prerequisites.md)を満たしています。
 - 接続するCommerce環境の環境IDとパブリック Commerce サービス コネクタ API キーがあります。 Commerce管理者は、両方を提供できます。 [環境の特定](/help/shopper-mcp/connect.md#identify-environment)を参照してください。
 
@@ -41,11 +41,11 @@ ht-degree: 0%
 
    **[!UICONTROL Commerce MCP]**&#x200B;設定パネルが開きます。
 
-   コンポーザーUI](assets/cfg-comm-bc.png){width="600" zoomable="yes"}の「統合を参照」ページの![Commerce MCP設定パネル
+   コンポーザーUI![&#128279;](assets/cfg-comm-bc.png){width="600" zoomable="yes"}の「統合を参照」ページのCommerce MCP設定パネル
 
    <!-- TBD: Replace this screenshot with a sharper capture from the demo environment (Poornima). -->
 
-1. フィールドに入力し、**[!UICONTROL Done]**&#x200B;をクリックします。 [接続フィールド ](#fields)を参照してください。
+1. フィールドに入力し、**[!UICONTROL Done]**&#x200B;をクリックします。 [接続フィールド &#x200B;](#fields)を参照してください。
 
 ### 接続フィールド {#fields}
 
@@ -65,7 +65,7 @@ ht-degree: 0%
 
 接続した後、[!DNL Adobe Brand Concierge]は2つのCommerce スキルを追加します。 どちらもテンプレートで事前設定されているため、多くの場合、各スキルを確認して承認するだけで済みます。
 
-![参照スキルページのAdobe Commerce カタログの検索とAdobe Commerce製品比較のスキルカード ](assets/commerce-skills.png){width="600" zoomable="yes"}
+![参照スキルページのAdobe Commerce カタログの検索とAdobe Commerce製品比較のスキルカード &#x200B;](assets/commerce-skills.png){width="600" zoomable="yes"}
 
 <!-- TBD: Replace this screenshot with sharper captures of the two skill cards from the demo environment (Poornima). -->
 
@@ -93,7 +93,7 @@ ht-degree: 0%
 
 <!-- TBD (SME, Codrina): Confirm the preview workflow and labels, and add screenshots when the demo environment is ready. -->
 
-検索結果が返されない場合は、[!DNL Live Search]が有効になっており、カタログデータが使用可能であることを確認します。 結果に間違った製品またはストアデータが表示される場合は、環境IDとweb サイト、ストア、ストアビューコードを確認します。 詳細については、[接続とツール ](/help/shopper-mcp/troubleshooting.md#connection)を参照してください。
+検索結果が返されない場合は、[!DNL Live Search]が有効になっており、カタログデータが使用可能であることを確認します。 結果に間違った製品またはストアデータが表示される場合は、環境IDとweb サイト、ストア、ストアビューコードを確認します。 詳細については、[接続とツール &#x200B;](/help/shopper-mcp/troubleshooting.md#connection)を参照してください。
 
 ## 関連トピック {#related}
 

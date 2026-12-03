@@ -12,7 +12,7 @@ ht-degree: 2%
 
 # カスタムツールの登録
 
-カスタムツールサーバー](create-server.md#deploy)を[ デプロイしたら、そのMCP エンドポイントをShopper MCP Serverに登録します。 登録により、エンドポイントが[!DNL Adobe Commerce] インスタンスのCommerce Shopper MCP Server Registryに追加されます。 次に、買い物客のMCP サーバーは、デフォルトのツールとともにツールをリストし、エージェントがカスタムツールを使用するとエンドポイントを呼び出します。
+カスタムツールサーバー[&#128279;](create-server.md#deploy)を デプロイしたら、そのMCP エンドポイントをShopper MCP Serverに登録します。 登録により、エンドポイントが[!DNL Adobe Commerce] インスタンスのCommerce Shopper MCP Server Registryに追加されます。 次に、買い物客のMCP サーバーは、デフォルトのツールとともにツールをリストし、エージェントがカスタムツールを使用するとエンドポイントを呼び出します。
 
 エンドポイントは、Commerce インスタンスから実行するAdobeが提供する`bin/onboard-custom-tools` スクリプトに登録します。
 

@@ -12,11 +12,11 @@ ht-degree: 0%
 
 # カスタムツールサーバーの作成
 
-カスタムツールは、ニーズが[ デフォルトツール ](../tools-reference.md)を超える場合に、Shopper MCP Serverにビジネス固有の機能を追加します。 [!DNL Adobe App Builder]上の独自のMCP サーバーでそれらを構築し、[!DNL Adobe I/O Runtime]にデプロイしてから[登録](register.md)すると、Shopper MCP Serverは独自のツールと一緒に自分のツールを一覧表示します。
+カスタムツールは、ニーズが[&#x200B; デフォルトツール &#x200B;](../tools-reference.md)を超える場合に、Shopper MCP Serverにビジネス固有の機能を追加します。 [!DNL Adobe App Builder]上の独自のMCP サーバーでそれらを構築し、[!DNL Adobe I/O Runtime]にデプロイしてから[登録](register.md)すると、Shopper MCP Serverは独自のツールと一緒に自分のツールを一覧表示します。
 
-このページでは、[!DNL Adobe App Builder] テンプレートからのサーバーの生成、認証の設定、およびサンプル ツールを使用したサーバーのデプロイについて説明します。 独自のツールを追加するには、[ カスタムツールの定義](define-tools.md)を参照してください。
+このページでは、[!DNL Adobe App Builder] テンプレートからのサーバーの生成、認証の設定、およびサンプル ツールを使用したサーバーのデプロイについて説明します。 独自のツールを追加するには、[&#x200B; カスタムツールの定義](define-tools.md)を参照してください。
 
-カスタムツールのサポートは、クラウドインフラストラクチャおよびオンプレミス上の[!DNL Adobe Commerce]と[!DNL Adobe Commerce as a Cloud Service]の[早期アクセス ](../early-access.md)にあります。 [!DNL Adobe Commerce Optimizer]のサポートが予定されています。
+カスタムツールのサポートは、クラウドインフラストラクチャおよびオンプレミス上の[!DNL Adobe Commerce]と[!DNL Adobe Commerce as a Cloud Service]の[早期アクセス &#x200B;](../early-access.md)にあります。 [!DNL Adobe Commerce Optimizer]のサポートが予定されています。
 
 <!-- TBD (SME): Confirm current Adobe Commerce Optimizer support for custom tools with Codrina. The previous draft said "planned for the first half of 2027," which might come from an outdated wiki page. -->
 
@@ -31,13 +31,13 @@ ht-degree: 0%
 
 ## 前提条件 {#prerequisites}
 
-- 組織は買い物客MCP サーバーに接続しており、カスタムツールに早期アクセスできます。 カスタムツールは、既存の接続を拡張し、 買い物客のMCP サーバーへのアクセスを提供しません。 [早期アクセス ](../early-access.md#request)を参照してください。
-- カタログデータは、[!DNL Catalog Service]または[買い物客MCP カタログイネーブルメントモジュール ](../install-enablement-module.md)を通じて利用できます。
+- 組織は買い物客MCP サーバーに接続しており、カスタムツールに早期アクセスできます。 カスタムツールは、既存の接続を拡張し、 買い物客のMCP サーバーへのアクセスを提供しません。 [早期アクセス &#x200B;](../early-access.md#request)を参照してください。
+- カタログデータは、[!DNL Catalog Service]または[買い物客MCP カタログイネーブルメントモジュール &#x200B;](../install-enablement-module.md)を通じて利用できます。
 - [!DNL Node.js] 22以降がインストールされています。
 - [!DNL Adobe I/O CLI] （`aio`）、[!DNL Adobe App Builder] アクセスを持つ[!DNL Adobe Developer Console] プロジェクト、およびランタイムワークスペース （ステージまたは実稼動）があります。
 - オプション：cURL、[!DNL MCP Inspector]、[!DNL Cursor]、[!DNL Claude Desktop]など、テスト用のMCP対応クライアント。
 
-一般的な情報については、[[!DNL Adobe App Builder] 概要](https://developer.adobe.com/app-builder/docs/intro_and_overview/)および[入門ガイド ](https://developer.adobe.com/app-builder/docs/get_started/app_builder_get_started/app-builder-intro)を参照してください。
+一般的な情報については、[[!DNL Adobe App Builder] 概要](https://developer.adobe.com/app-builder/docs/intro_and_overview/)および[入門ガイド &#x200B;](https://developer.adobe.com/app-builder/docs/get_started/app_builder_get_started/app-builder-intro)を参照してください。
 
 ## プロジェクトの作成 {#create-project}
 
@@ -149,7 +149,7 @@ npm run lint
 aio app dev
 ```
 
-`aio app dev`では、アクションはデフォルトで`localhost:9080`にローカルで実行されます。 `aio app run`では、UIがローカルで実行されている間、アクションがデプロイされ、[!DNL Adobe I/O Runtime]から提供されます。 詳しくは、[aio アプリ開発とaio アプリ実行](https://developer.adobe.com/app-builder/docs/guides/development/#aio-app-dev-vs-aio-app-run)および[ デバッグ  [!DNL Visual Studio Code]](https://developer.adobe.com/app-builder/docs/guides/development/#debugging)を参照してください。
+`aio app dev`では、アクションはデフォルトで`localhost:9080`にローカルで実行されます。 `aio app run`では、UIがローカルで実行されている間、アクションがデプロイされ、[!DNL Adobe I/O Runtime]から提供されます。 詳しくは、[aio アプリ開発とaio アプリ実行](https://developer.adobe.com/app-builder/docs/guides/development/#aio-app-dev-vs-aio-app-run)および[&#x200B; デバッグ  [!DNL Visual Studio Code]](https://developer.adobe.com/app-builder/docs/guides/development/#debugging)を参照してください。
 
 ## デプロイ {#deploy}
 

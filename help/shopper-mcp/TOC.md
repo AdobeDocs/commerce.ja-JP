@@ -25,7 +25,7 @@ ht-degree: 1%
     - [Adobe Commerce Optimizerの買い物客認証の設定](authentication/aco-merchant.md)
     - [買い物客の認証用にAI エージェントを設定する](authentication/aco-agent.md)
   - [買い物客MCP サーバーへの接続](connect.md)
-  - [ [!DNL Google Pay]を設定](payments-integration.md)
+  - [&#x200B; [!DNL Google Pay]を設定](payments-integration.md)
 - [ツールリファレンス](tools-reference.md)
 - カスタムツール {#custom-tools}
   - [カスタムツールサーバーの作成](custom-tools/create-server.md)

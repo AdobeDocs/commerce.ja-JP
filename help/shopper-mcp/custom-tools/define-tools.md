@@ -12,7 +12,7 @@ ht-degree: 0%
 
 # カスタムツールの定義
 
-スキーマとハンドラーを使用して`actions/mcp-tool/tools.js`の各カスタムツールを定義し、`TOOLS`配列に追加します。 開始する前に、[ カスタムツールサーバー](create-server.md)を作成してください。
+スキーマとハンドラーを使用して`actions/mcp-tool/tools.js`の各カスタムツールを定義し、`TOOLS`配列に追加します。 開始する前に、[&#x200B; カスタムツールサーバー](create-server.md)を作成してください。
 
 ## ツール定義フィールド {#fields}
 
@@ -22,7 +22,7 @@ ht-degree: 0%
 | `title`, `description` | 文字列 | いいえ | AI モデルとクライアントに表示されます。 わかりやすい説明は、モデルがツールを選択するのに役立ちます。 |
 | `inputSchema` | Zod Raw シェイプ | いいえ | ツール引数。 SDKはそれらを検証し、スキーマをJSON スキーマとして公開します。 |
 | `annotations` | オブジェクト | いいえ | `readOnlyHint`などの標準MCP ヒント。 |
-| `authenticated` | ブーリアン | いいえ（デフォルトは`false`） | `true`の場合、ハンドラーは呼び出し元の`{ token, clientId, scopes }`を`auth`として受信します。 [認証されたフラグ ](#authenticated)を参照してください。 |
+| `authenticated` | ブーリアン | いいえ（デフォルトは`false`） | `true`の場合、ハンドラーは呼び出し元の`{ token, clientId, scopes }`を`auth`として受信します。 [認証されたフラグ &#x200B;](#authenticated)を参照してください。 |
 | `handler` | 関数 | はい | `({ args, auth, logger }) => CallToolResult` |
 
 ## 例：カスタムバックエンドの呼び出し {#example}

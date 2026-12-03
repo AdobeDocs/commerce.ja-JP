@@ -16,7 +16,7 @@ ht-degree: 0%
 
 Luma ストアフロントでは、買い物客は[!DNL Adobe Commerce] ページでサインインするため、サインインでは[!DNL Adobe Commerce]顧客セッションを使用します。
 
-1. [ ストアフロント設定](../authentication.md#storefront-settings)で、提案された&#x200B;**[!UICONTROL Sign-in URL]**、ネイティブログインページ（`customer/account/login`）を保持するか、Luma ストアフロントの別のサインインページを入力します。 ページは、買い物客を[!DNL Adobe Commerce]顧客セッションにサインインする必要があります。
+1. [&#x200B; ストアフロント設定](../authentication.md#storefront-settings)で、提案された&#x200B;**[!UICONTROL Sign-in URL]**、ネイティブログインページ（`customer/account/login`）を保持するか、Luma ストアフロントの別のサインインページを入力します。 ページは、買い物客を[!DNL Adobe Commerce]顧客セッションにサインインする必要があります。
 
 1. ログイン後、買い物客は承認要求に戻り、同意画面で要求されたアクセスを承認します。 買い物客がクライアントに対して既に承認されている範囲については、同意画面は再度表示されません。
 

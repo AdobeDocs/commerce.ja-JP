@@ -17,7 +17,7 @@ MCP クライアントを、環境に割り当てられたShopper MCP Server エ
 ## 始める前に {#before-you-begin}
 
 - デプロイメントが[前提条件](prerequisites.md)を満たしていることを確認します。
-- 買い物かご、注文、アカウントのツールの場合は、[買い物客の認証を設定します](authentication.md)。 [!DNL Adobe Commerce Optimizer]に、[ カスタムツールに買い物客の認証を設定](authentication/aco-merchant.md)。
+- 買い物かご、注文、アカウントのツールの場合は、[買い物客の認証を設定します](authentication.md)。 [!DNL Adobe Commerce Optimizer]に、[&#x200B; カスタムツールに買い物客の認証を設定](authentication/aco-merchant.md)。
 - HTTP POSTおよびJSON-RPC 2.0をサポートするMCP クライアントを使用します。
 - 非実稼動環境で開始します。
 
@@ -111,7 +111,7 @@ X-Store-View-Code: <store-view-code>
 - [!DNL Product Recommendations]が有効になっている場合、`product_recommendations`は結果を返します。
 - カートツールとチェックアウトツールは、実稼動以外の環境でのみテストされます。
 
-チェックが失敗した場合は、[ トラブルシューティング ](troubleshooting.md)を参照してください。
+チェックが失敗した場合は、[&#x200B; トラブルシューティング &#x200B;](troubleshooting.md)を参照してください。
 
 ## オプション：カスタムドメインを経由する {#custom-domain}
 
@@ -121,5 +121,5 @@ CDN プロバイダーおよび[!DNL Adobe Commerce]担当者とセットアッ�
 
 ## 次のステップ {#next-steps}
 
-- [ ツール参照](tools-reference.md)を確認してください。
-- ビジネス固有の機能に対応する[ カスタムツール ](custom-tools/create-server.md)を作成します。
+- [&#x200B; ツール参照](tools-reference.md)を確認してください。
+- ビジネス固有の機能に対応する[&#x200B; カスタムツール &#x200B;](custom-tools/create-server.md)を作成します。
