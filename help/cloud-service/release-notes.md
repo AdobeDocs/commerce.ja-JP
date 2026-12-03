@@ -61,9 +61,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: c1bd52e33427ed9222ef72aadf791d424fff20bb
+source-git-commit: 986d8fdf946b57e2dddef3d11cde569e7c57beb2
 workflow-type: tm+mt
-source-wordcount: '10913'
+source-wordcount: '10925'
 ht-degree: 0%
 ---
 # リリースノート
@@ -84,11 +84,11 @@ ht-degree: 0%
 
 ## 2026年12月 – リリース #1 {#latest}
 
-[!BADGE &#x200B; サンドボックス &#x200B;]{type=Caution tooltip="リストされている項目は、現在サンドボックス環境でのみ使用できます。 Adobeでは、サンドボックス環境で新しいリリースを最初に使用できるようになりました。これにより、本番環境でリリースを利用できるようになる前に、今後の変更をテストする時間を確保できます。"}
+<!-- [!BADGE Sandbox]{type=Caution tooltip="The items listed are currently only available in Sandbox environments. Adobe makes new releases available in Sandbox environments first to provide time to test upcoming changes before the release is available on Production environments."} -->
 
-<!-- [!BADGE Production]{type=Neutral tooltip="The items listed are currently available in Production environments."} -->
+[!BADGE 本番]{type=Neutral tooltip="リストされている項目は、現在、実稼動環境で使用できます。"}
 
-以下の項目は、2026年12月2日に実稼動環境にリリースされます。
+2026年12月2日に実稼動環境に対して以下の項目がリリースされました。
 
 >[!BEGINSHADEBOX]
 
@@ -98,7 +98,7 @@ ht-degree: 0%
 
 ### RESTを通じて在庫ソースを指名する
 
-次の新しい管理者REST エンドポイントは、ソースの指名と可用性機能を提供します：<!-- ACCS-1884 -->
+次の新しい管理者REST エンドポイントは、[&#x200B; ソースの指名](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/inventory-source-nomination)と可用性の機能を提供します：<!-- ACCS-1884 -->
 
 * `GET /V1/carts/:cartId/nominated-sources`と`PUT /V1/carts/:cartId/nominated-sources`は、カートの各項目に対して指定された在庫ソースを読み取って設定します。
 * `GET /V1/inventory/source-availability`は、ストアのソースごとの可用性を返します。
@@ -126,7 +126,7 @@ ht-degree: 0%
 
 ### 顧客ウィッシュリストの取得
 
-次の新しいREST エンドポイントを使用して、お客様の要望リストを取得できます：<!-- ACCS-2330 -->
+次の新しいREST エンドポイントを使用すると、[顧客ウィッシュリスト &#x200B;](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/customer-wishlists)を取得できます：<!-- ACCS-2330 -->
 
 * `GET /V1/customers/:customerId/wishlists`は、お客様のウィッシュリストを返します。
 * `GET /V1/customers/:customerId/wishlists/:wishlistId/items`は、保存された製品オプションを含むウィッシュリスト内のアイテムを返します。
@@ -139,9 +139,9 @@ ht-degree: 0%
 
 [!DNL Commerce Admin]の&#x200B;**[!UICONTROL Events List]** （[!UICONTROL System] > [!UICONTROL Events] > [!UICONTROL Events List]）および&#x200B;**[!UICONTROL Webhooks List]** （[!UICONTROL System] > [!UICONTROL Webhooks] > [!UICONTROL Webhooks List]）ページには、再設計された検索可能なレイアウトがあります。 モジュール、イベント、またはWebhook名で検索し、項目を選択して、リストの横にあるペイロードスキーマ（フィールド名とタイプ）を表示し、スキーマをJSONとしてコピーできます。<!-- CEXT-6999 -->
 
-### ストアフロント登録時に会社設定を適用する
+### ストアフロント登録時に会社のアドレス帳の設定を適用する
 
-`createCompany` GraphQLの突然変異は、会社の作成時に会社のアドレス帳の設定（`address_book_enabled`と`custom_shipping_address_enabled`）を適用するオプションの`config`入力を受け入れるようになりました。<!-- USF-4527 -->
+[`createCompany` GraphQLの突然変異](https://developer.adobe.com/commerce/webapi/graphql/schema/b2b/company/mutations/create#create-a-company-with-address-book-settings)は、会社の作成時に会社のアドレス帳の設定（`address_book_enabled`と`custom_shipping_address_enabled`）を適用するオプションの`config`入力を受け入れるようになりました。<!-- USF-4527 -->
 
 このオプションはデフォルトでは無効です。 これを有効にするには、[!UICONTROL Stores] > [!UICONTROL Settings] > [!UICONTROL Configuration] > [!UICONTROL Customers] > [!UICONTROL Company Configuration] > [!UICONTROL General]に移動し、**[!UICONTROL Allow Company Configuration on Storefront Registration]**&#x200B;を&#x200B;**はい**&#x200B;に設定します。 このフィールドは、**[!UICONTROL Allow Company Registration from the Storefront]**&#x200B;が&#x200B;**はい**&#x200B;に設定されている場合にのみ表示されます。
 
