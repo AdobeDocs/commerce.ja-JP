@@ -38,9 +38,9 @@ topic_v2:
     internal-label: Reporting
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 4f45ba5b177dfb826c49ae3ddc41cb453c6bb93b
+source-git-commit: d5196ad9e89d07f203b04e5a376c57ba7b18ce77
 workflow-type: tm+mt
-source-wordcount: '647'
+source-wordcount: '672'
 ht-degree: 0%
 ---
 # Adobe Commerce Optimizer Connector リリースノート
@@ -52,6 +52,12 @@ ht-degree: 0%
 ![既知の問題](../assets/bug.svg)既知の問題
 
 ## 2026 リリース
+
+### 1.2.2 リリース
+
+_2026年12月4日_
+
+![修正](../assets/fix.svg) **API リクエストのURL検証を改善しました。** この修正により、資格情報が意図しない宛先に公開されるリスクが軽減されます。<!--MDEE-1495-->
 
 ### 1.2.1 リリース
 
