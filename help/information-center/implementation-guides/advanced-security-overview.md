@@ -75,7 +75,7 @@ Adobeでプロジェクトの高度なセキュリティを有効にすると、
 
 >[!NOTE]
 >
->**現在の設定の仕組みと予定されている内容。** 現在、[Adobe Commerce サポートチケット ](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#submit-ticket)を通じて設定の変更をリクエストし、サポートチームが実装します。 2027年初頭、AdobeはAdobe Commerce用のFastly モジュールにセルフサービスインターフェイスをリリースする予定であり、独自のボットルールを管理できます。
+>**現在の設定の仕組みと予定されている内容。** 現在、[Adobe Commerce サポートチケット &#x200B;](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#submit-ticket)を通じて設定の変更をリクエストし、サポートチームが実装します。 2027年初頭、AdobeはAdobe Commerce用のFastly モジュールにセルフサービスインターフェイスをリリースする予定であり、独自のボットルールを管理できます。
 
 ## 高度なセキュリティの操作
 
@@ -87,7 +87,7 @@ Adobeでプロジェクトの高度なセキュリティを有効にすると、
 
 1. **ユースケースの設定をリクエストします。** 表示されている内容と保護する内容について説明したサポートチケット（影響を受けるページまたはAPI、アクティビティの種類、および処理方法）を送信します。 サポートがルールを設定します。
 
-1. **監視して調整します。** セキュリティイベントは、[New Relic アカウント ](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/monitor/new-relic/log-management)に転送されたCDN ログに表示されます。 定期的に検証し、ルールを調整する必要があるときはいつでもチケットを送信できます。 セルフサービスのインターフェイスが利用可能になったら、自分で変更を加えることができます。
+1. **監視して調整します。** セキュリティイベントは、[New Relic アカウント &#x200B;](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/monitor/new-relic/log-management)に転送されたCDN ログに表示されます。 定期的に検証し、ルールを調整する必要があるときはいつでもチケットを送信できます。 セルフサービスのインターフェイスが利用可能になったら、自分で変更を加えることができます。
 
 >[!TIP]
 >
@@ -125,7 +125,7 @@ Adobeでプロジェクトの高度なセキュリティを有効にすると、
 
 >[!NOTE]
 >
->あらゆる脅威に対応できるセキュリティ製品はありません。 高度なセキュリティは、自動化された大量のトラフィックがストアフロントに与える影響を軽減するように設計されています。 完全なセキュリティプログラムの代わりにはなりません。 Adobeとお客様のそれぞれの責任について詳しくは、[共有責任モデル ](https://experienceleague.adobe.com/en/docs/commerce-operations/security-and-compliance/shared-responsibility)を参照してください。
+>あらゆる脅威に対応できるセキュリティ製品はありません。 高度なセキュリティは、自動化された大量のトラフィックがストアフロントに与える影響を軽減するように設計されています。 完全なセキュリティプログラムの代わりにはなりません。 Adobeとお客様のそれぞれの責任について詳しくは、[共有責任モデル &#x200B;](https://experienceleague.adobe.com/en/docs/commerce-operations/security-and-compliance/shared-responsibility)を参照してください。
 
 ## ボットトラフィックとチューニングオプションの例
 
@@ -133,10 +133,10 @@ Adobeでプロジェクトの高度なセキュリティを有効にすると、
 
 | トラフィックパターン | 確認すべきこと | 使用できる機能 | 参照 |
 |---|---|---|---|
-| 単一のIP、または多数のリクエストを送信する識別可能なIPのセット | 1つのIPの場合は、スキャンが行われているかどうかを確認します。 正当でない場合は、国コードブロックまたは通常のVCLを含むIP ブロックを使用します。 | VCL update<br>国コードブロック <br>特定の信号ブロックルール | [ ルール条件の定義](https://www.fastly.com/documentation/guides/next-gen-waf/rules/defining-rule-conditions/)<br>[ システムシグナルの使用](https://www.fastly.com/documentation/guides/next-gen-waf/signals/using-system-signals/) |
+| 単一のIP、または多数のリクエストを送信する識別可能なIPのセット | 1つのIPの場合は、スキャンが行われているかどうかを確認します。 正当でない場合は、国コードブロックまたは通常のVCLを含むIP ブロックを使用します。 | VCL update<br>国コードブロック <br>特定の信号ブロックルール | [&#x200B; ルール条件の定義](https://www.fastly.com/documentation/guides/next-gen-waf/rules/defining-rule-conditions/)<br>[&#x200B; システムシグナルの使用](https://www.fastly.com/documentation/guides/next-gen-waf/signals/using-system-signals/) |
 | 適切な認証なしにREST API エンドポイントに対する自動攻撃 | API エンドポイントと特定のパスエンドポイントを確認します。 | 次に基づくレート制限：<br>IP<br> ユーザーエージェント <br>地域<br> パス | [高度なレート制限ルールの操作](https://www.fastly.com/documentation/guides/next-gen-waf/rules/working-with-advanced-rate-limiting-rules/) |
-| 操作されたクエリパラメーターを使用したキャッシュバスティング攻撃 | キャッシュの破棄が、フィルターされたナビゲーションまたはクエリ パラメーターの変更（例：`?size=9&color=red`）が原因かどうかを確認します。 | ブラウザーチャレンジまたはダイナミックチャレンジ | [ チャレンジの種類](https://www.fastly.com/documentation/guides/security/client-challenges/how-client-challenges-work/#challenge-types) |
-| 不要なAIweb クローラーやフェッチャーによるコンテンツへのアクセス | トラフィックがAI web クローラー、検証済みボットなどのタグ付けされているかどうかを確認します。 | `sigsci_tags`でタグ付けされた信号に基づいてブロック | [ システム シグナルの使用](https://www.fastly.com/documentation/guides/next-gen-waf/signals/using-system-signals/) |
+| 操作されたクエリパラメーターを使用したキャッシュバスティング攻撃 | キャッシュの破棄が、フィルターされたナビゲーションまたはクエリ パラメーターの変更（例：`?size=9&color=red`）が原因かどうかを確認します。 | ブラウザーチャレンジまたはダイナミックチャレンジ | [&#x200B; チャレンジの種類](https://www.fastly.com/documentation/guides/security/client-challenges/how-client-challenges-work/#challenge-types) |
+| 不要なAIweb クローラーやフェッチャーによるコンテンツへのアクセス | トラフィックがAI web クローラー、検証済みボットなどのタグ付けされているかどうかを確認します。 | `sigsci_tags`でタグ付けされた信号に基づいてブロック | [&#x200B; システム シグナルの使用](https://www.fastly.com/documentation/guides/next-gen-waf/signals/using-system-signals/) |
 
 >[!NOTE]
 >
