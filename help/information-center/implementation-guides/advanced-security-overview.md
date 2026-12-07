@@ -4,7 +4,7 @@ description: Adobe Commerce on Cloud Infrastructureの高度なセキュリテ�
 role: Leader, Admin
 feature: Cloud, Security
 recommendations: noCatalog
-badgePaas: label="PaaSのみ" type="Informative" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce on Cloud プロジェクト（Adobeで管理されるPaaS インフラストラクチャ）にのみ適用されます。"
+badgePaas: label="PaaSのみ" type="Informative" url="https://experienceleague.adobe.com/ja/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce on Cloud プロジェクト（Adobeで管理されるPaaS インフラストラクチャ）にのみ適用されます。"
 product_v2:
   - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
     internal-label: Commerce on Cloud
@@ -31,7 +31,7 @@ ht-degree: 0%
 
 Adobe Commerce Advanced Securityは、Cloud Infrastructure上のAdobe Commerce ストアフロントを、自動および大量のトラフィックから保護するためのオプションのアドオンです。 このようなトラフィックは、売上の混乱、サイトの遅延、顧客とそのデータのリスクにつながる可能性があります。 Advanced Securityは、トラフィックがストアに到達する前に、ボット管理、高度なレート制限、レイヤ 7 （アプリケーション層） DDoS保護機能の3つの保護をネットワークエッジに追加します。 アドバンスドセキュリティは、Commerce on Cloudのストアフロントで既にサービスを提供しているコンテンツ配信ネットワーク（CDN）のFastlyを活用しています。
 
-このページでは、ビジネスレベルで、アドバンスドセキュリティとは何か、何をしないか、そしてそれを最大限に活用するために何をする必要があるかを説明します。 技術的な詳細については、[Adobe Commerce Advanced Security](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/cdn/advanced-security) ガイドを参照してください。
+このページでは、ビジネスレベルで、アドバンスドセキュリティとは何か、何をしないか、そしてそれを最大限に活用するために何をする必要があるかを説明します。 技術的な詳細については、[Adobe Commerce Advanced Security](https://experienceleague.adobe.com/ja/docs/commerce-on-cloud/user-guide/cdn/advanced-security) ガイドを参照してください。
 
 >[!BEGINSHADEBOX]
 
@@ -75,11 +75,11 @@ Adobeでプロジェクトの高度なセキュリティを有効にすると、
 
 >[!NOTE]
 >
->**現在の設定の仕組みと予定されている内容。** 現在、[Adobe Commerce サポートチケット &#x200B;](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#submit-ticket)を通じて設定の変更をリクエストし、サポートチームが実装します。 2027年初頭、AdobeはAdobe Commerce用のFastly モジュールにセルフサービスインターフェイスをリリースする予定であり、独自のボットルールを管理できます。
+>**現在の設定の仕組みと予定されている内容。** 現在、[Adobe Commerce サポートチケット &#x200B;](https://experienceleague.adobe.com/ja/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#submit-ticket)を通じて設定の変更をリクエストし、サポートチームが実装します。 2027年初頭、AdobeはAdobe Commerce用のFastly モジュールにセルフサービスインターフェイスをリリースする予定であり、独自のボットルールを管理できます。
 
 ## 高度なセキュリティの操作
 
-1. **ニーズを評価します。** New Relicの[Adobe Commerce Traffic Insights](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/monitor/new-relic/traffic-insights/overview) アプリを使用して、トラフィックとボットのパターンを確認し、高度なセキュリティが適しているかどうかをAdobe アカウント チームと相談します。
+1. **ニーズを評価します。** New Relicの[Adobe Commerce Traffic Insights](https://experienceleague.adobe.com/ja/docs/commerce-on-cloud/user-guide/monitor/new-relic/traffic-insights/overview) アプリを使用して、トラフィックとボットのパターンを確認し、高度なセキュリティが適しているかどうかをAdobe アカウント チームと相談します。
 
 1. **購入。** AdobeのアカウントチームまたはAdobeの営業担当者にお問い合わせください。
 
@@ -87,7 +87,7 @@ Adobeでプロジェクトの高度なセキュリティを有効にすると、
 
 1. **ユースケースの設定をリクエストします。** 表示されている内容と保護する内容について説明したサポートチケット（影響を受けるページまたはAPI、アクティビティの種類、および処理方法）を送信します。 サポートがルールを設定します。
 
-1. **監視して調整します。** セキュリティイベントは、[New Relic アカウント &#x200B;](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/monitor/new-relic/log-management)に転送されたCDN ログに表示されます。 定期的に検証し、ルールを調整する必要があるときはいつでもチケットを送信できます。 セルフサービスのインターフェイスが利用可能になったら、自分で変更を加えることができます。
+1. **監視して調整します。** セキュリティイベントは、[New Relic アカウント &#x200B;](https://experienceleague.adobe.com/ja/docs/commerce-on-cloud/user-guide/monitor/new-relic/log-management)に転送されたCDN ログに表示されます。 定期的に検証し、ルールを調整する必要があるときはいつでもチケットを送信できます。 セルフサービスのインターフェイスが利用可能になったら、自分で変更を加えることができます。
 
 >[!TIP]
 >
@@ -125,7 +125,7 @@ Adobeでプロジェクトの高度なセキュリティを有効にすると、
 
 >[!NOTE]
 >
->あらゆる脅威に対応できるセキュリティ製品はありません。 高度なセキュリティは、自動化された大量のトラフィックがストアフロントに与える影響を軽減するように設計されています。 完全なセキュリティプログラムの代わりにはなりません。 Adobeとお客様のそれぞれの責任について詳しくは、[共有責任モデル &#x200B;](https://experienceleague.adobe.com/en/docs/commerce-operations/security-and-compliance/shared-responsibility)を参照してください。
+>あらゆる脅威に対応できるセキュリティ製品はありません。 高度なセキュリティは、自動化された大量のトラフィックがストアフロントに与える影響を軽減するように設計されています。 完全なセキュリティプログラムの代わりにはなりません。 Adobeとお客様のそれぞれの責任について詳しくは、[共有責任モデル &#x200B;](https://experienceleague.adobe.com/ja/docs/commerce-operations/security-and-compliance/shared-responsibility)を参照してください。
 
 ## ボットトラフィックとチューニングオプションの例
 
@@ -174,16 +174,16 @@ Adobeでプロジェクトの高度なセキュリティを有効にすると、
 
 ### 高度なセキュリティ
 
-- [Adobe Commerceの高度なセキュリティ](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/cdn/advanced-security)
-- [高度なセキュリティをリクエスト](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/cdn/advanced-security#request-advanced-security)
-- [Adobe Commerceのトラフィックインサイト](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/monitor/new-relic/traffic-insights/overview)
+- [Adobe Commerceの高度なセキュリティ](https://experienceleague.adobe.com/ja/docs/commerce-on-cloud/user-guide/cdn/advanced-security)
+- [高度なセキュリティをリクエスト](https://experienceleague.adobe.com/ja/docs/commerce-on-cloud/user-guide/cdn/advanced-security#request-advanced-security)
+- [Adobe Commerceのトラフィックインサイト](https://experienceleague.adobe.com/ja/docs/commerce-on-cloud/user-guide/monitor/new-relic/traffic-insights/overview)
 
 ### 関連するセキュリティガイダンス
 
-- [Web Application Firewall （WAF） サービス](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/cdn/fastly-waf-service)
-- [レイヤ 3および4のDDoS保護対策](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/cdn/fastly#ddos-protection)
-- [共有責任モデル](https://experienceleague.adobe.com/en/docs/commerce-operations/security-and-compliance/shared-responsibility)
+- [Web Application Firewall （WAF） サービス](https://experienceleague.adobe.com/ja/docs/commerce-on-cloud/user-guide/cdn/fastly-waf-service)
+- [レイヤ 3および4のDDoS保護対策](https://experienceleague.adobe.com/ja/docs/commerce-on-cloud/user-guide/cdn/fastly#ddos-protection)
+- [共有責任モデル](https://experienceleague.adobe.com/ja/docs/commerce-operations/security-and-compliance/shared-responsibility)
 
 ### サポート
 
-- [Adobe Commerce サポートチケットを送信](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#submit-ticket)
+- [Adobe Commerce サポートチケットを送信](https://experienceleague.adobe.com/ja/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#submit-ticket)
