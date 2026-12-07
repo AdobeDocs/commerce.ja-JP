@@ -4,9 +4,9 @@ description: Shopper MCP Serverの一般的な接続、ツール、カスタム�
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: ce5dee21a44fa9ef4c40256b3b60f0bbbfe24743
+source-git-commit: 8327f2d45cd404f4421e66a48fa8b05d74e328d4
 workflow-type: tm+mt
-source-wordcount: '301'
+source-wordcount: '324'
 ht-degree: 0%
 ---
 
@@ -24,7 +24,8 @@ ht-degree: 0%
 | Recommendations ツールがありません | テナントに対して[!DNL Product Recommendations]が有効になっていることを確認してください。 |
 | 間違った商品やストアデータ | 環境IDと、web サイト、ストア、ストアビューコードを確認します。 |
 | カートまたはチェックアウトの呼び出しが失敗する | デプロイメントがツールをサポートしていること、必須カートまたはアドレス値が存在すること、および該当する場合は`X-Magento-Admin-Endpoint`が設定されていることを確認します。 |
-| `tools/list`にカスタムツールがありません | `php bin/onboard-custom-tools get`を実行して登録を確認し、ツールの変更をデプロイした後に`refresh`を実行します。 [&#x200B; カスタムツールの登録](custom-tools/register.md)を参照してください。 |
+| 管理者メニューに&#x200B;**[!UICONTROL OAuth 2.0 Clients]**&#x200B;または&#x200B;**[!UICONTROL Shopper MCP]**&#x200B;が見つかりません | ユーザーの役割に&#x200B;**[!UICONTROL Agentic Commerce]** リソースを付与します。 カスタムロールは自動的に受け取りません。 [管理者権限](authentication.md#admin-permissions)を参照してください。 |
+| `tools/list`にカスタムツールがありません | `php bin/onboard-custom-tools get`を実行して登録を確認し、ツールの変更をデプロイした後に`refresh`を実行します。 [ カスタムツールの登録](custom-tools/register.md)を参照してください。 |
 
 ヘッダーの完全なリストについては、[買い物客MCP サーバーへの接続](connect.md#headers)を参照してください。
 
