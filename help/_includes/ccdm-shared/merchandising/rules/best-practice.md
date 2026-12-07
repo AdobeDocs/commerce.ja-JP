@@ -16,11 +16,11 @@ This includes related images in help/assets/ccdm-shared/.
 
 # マーチャンダイジングルールのベストプラクティス
 
-コンバージョンと収益を最適化するには、効果的な&#x200B;**検索ルール**、強力な&#x200B;**既定の検索ルール**、**既定のカテゴリルール**、ターゲット設定の&#x200B;**[カテゴリルール ](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#rule-types)**&#x200B;を実装します。 販売データ、在庫、プロモーション、[ インテリジェントランキング ](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking)を使用してランキングを調整します。
+コンバージョンと収益を最適化するには、効果的な&#x200B;**検索ルール**、強力な&#x200B;**既定の検索ルール**、**既定のカテゴリルール**、ターゲット設定の&#x200B;**[カテゴリルール &#x200B;](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#rule-types)**&#x200B;を実装します。 販売データ、在庫、プロモーション、[&#x200B; インテリジェントランキング &#x200B;](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking)を使用してランキングを調整します。
 
-買い物客のクエリに一致する場合にのみ[検索抑制ルール ](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/overview#search-suppression-rules)を使用します。商品が異なるランキングを必要とする場合ではなく、商品を0個返す必要があります。
+買い物客のクエリに一致する場合にのみ[検索抑制ルール &#x200B;](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/overview#search-suppression-rules)を使用します。商品が異なるランキングを必要とする場合ではなく、商品を0個返す必要があります。
 
-十分に考えられたデフォルトを確立することが重要です。 [既定の検索ルール ](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/overview#default-rule)は、特定の検索ルールが適用されない場合に、検索結果の最初の並べ替え方法を決定します。 [既定のカテゴリ ルール ](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/overview#default-category-rule)では、特定のルールを持たないカテゴリに対してランキングとマーチャンダイジングが提供されます。 買い物客のニーズや施策に対応できるように、両方を定期的に見直しましょう。
+十分に考えられたデフォルトを確立することが重要です。 [既定の検索ルール &#x200B;](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/overview#default-rule)は、特定の検索ルールが適用されない場合に、検索結果の最初の並べ替え方法を決定します。 [既定のカテゴリ ルール &#x200B;](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/overview#default-category-rule)では、特定のルールを持たないカテゴリに対してランキングとマーチャンダイジングが提供されます。 買い物客のニーズや施策に対応できるように、両方を定期的に見直しましょう。
 
 ## 検索ルールを最適化するためのヒント
 
@@ -30,21 +30,21 @@ This includes related images in help/assets/ccdm-shared/.
 - 関連性を損なうことなく、利益率の高い商品をわずかに優先する。
 - セール中の商品や特別プロモーションの一部をハイライト表示します。
 - プロモーション期間中の日付範囲を使用して、プロモーション期間中または販売期間中に検索ルールを自動的に設定できます。
-- 「おすすめ」や「最も閲覧されたもの」など、[ インテリジェントなランキング ](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking)を使用して、個々の買い物客の行動に基づいて検索結果をカスタマイズします。
+- 「おすすめ」や「最も閲覧されたもの」など、[&#x200B; インテリジェントなランキング &#x200B;](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking)を使用して、個々の買い物客の行動に基づいて検索結果をカスタマイズします。
 - **None**&#x200B;以外のインテリジェントな戦略が選択されている場合は、ルールごとに&#x200B;**[インテリジェントランキングの向上](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking-boost)**&#x200B;を調整し、公開前に&#x200B;**ルールをテスト**&#x200B;します。
 - インテリジェントランキング戦略が異なるクエリの実際の検索結果にどのような影響を与えるかをプレビューするには、常に「ルールをテスト」パネルを使用します。
 
 ## カテゴリルールのヒント
 
 - 共有戦略の&#x200B;**デフォルトのカテゴリルール**&#x200B;から始め、カテゴリごとに異なるマーチャンダイジングが必要な場合にのみ、カテゴリ固有のルールを作成します。 特定のルールは、そのカテゴリのデフォルトに置き換わります。追加されません。
-- 季節的なコレクションやおすすめの部門など、厳選された注文が検索と同じくらい重要な高トラフィックまたはマージンの&#x200B;**カテゴリページ**&#x200B;で[ カテゴリルール ](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#rule-types)を使用します。
-- **インテリジェントランキング** （例：トレンド、最も閲覧されたカテゴリ）を、買い物客がそのカテゴリを閲覧する方法に合わせます。カテゴリーページでは、検索ルールと同じように検索クエリテキストが使用されません。 [ インテリジェントランキング ](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking)を参照してください。 **None**&#x200B;以外のインテリジェントメソッドの場合、**[インテリジェントランキングの向上](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking-boost)**&#x200B;とカテゴリプレビューを使用して、そのカテゴリルールの行動強度を調整します。
-- **ピン**、**ブースト**、**ベリー**&#x200B;をキャンペーンプランと一貫して適用します。通常、手動配置は、買い物客がリストに&#x200B;**デフォルトの並べ替え**&#x200B;を使用している場合にのみ適用されます。 [手動ランキング ](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#manual-ranking)を参照してください。
+- 季節的なコレクションやおすすめの部門など、厳選された注文が検索と同じくらい重要な高トラフィックまたはマージンの&#x200B;**カテゴリページ**&#x200B;で[&#x200B; カテゴリルール &#x200B;](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#rule-types)を使用します。
+- **インテリジェントランキング** （例：トレンド、最も閲覧されたカテゴリ）を、買い物客がそのカテゴリを閲覧する方法に合わせます。カテゴリーページでは、検索ルールと同じように検索クエリテキストが使用されません。 [&#x200B; インテリジェントランキング &#x200B;](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking)を参照してください。 **None**&#x200B;以外のインテリジェントメソッドの場合、**[インテリジェントランキングの向上](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking-boost)**&#x200B;とカテゴリプレビューを使用して、そのカテゴリルールの行動強度を調整します。
+- **ピン**、**ブースト**、**ベリー**&#x200B;をキャンペーンプランと一貫して適用します。通常、手動配置は、買い物客がリストに&#x200B;**デフォルトの並べ替え**&#x200B;を使用している場合にのみ適用されます。 [手動ランキング &#x200B;](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#manual-ranking)を参照してください。
 - エディターの&#x200B;**カテゴリ** ルールフローでプレビューし、公開後にストアフロントで検証します。これは、検索時の「ルールをテスト」パネルで使用するのと同じ規律です。
 
 ## 既定のカテゴリ ルールのベスト プラクティス {#default-category-rule-best-practices}
 
-- 各カテゴリに同じルールを作成する代わりに、カテゴリ間でプロモーションされた製品を強化するなど、幅広いマーチャンダイジング目標に対して&#x200B;**[デフォルトのカテゴリルール ](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#default-category-rule)**&#x200B;を使用します。
+- 各カテゴリに同じルールを作成する代わりに、カテゴリ間でプロモーションされた製品を強化するなど、幅広いマーチャンダイジング目標に対して&#x200B;**[デフォルトのカテゴリルール &#x200B;](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#default-category-rule)**&#x200B;を使用します。
 - さまざまなカテゴリ分類に対応できるランキング戦略を選択します。 例えば、**最も閲覧された**&#x200B;をベースラインとして使用し、キュレーションされた順序が必要な季節限定コレクションにカテゴリ固有のルールを使用します。
 - 各カテゴリ固有のルールに、必要なすべてのアクションを含めます。 デフォルトのアクションは継承されません。デフォルトがプロモートされた製品をブーストするが、カテゴリに独自のルールがある場合、そのブーストはカテゴリ固有のルールで設定しない限り、適用されません。
 - ルートカテゴリの選択をキャッチオールとして使用しないでください。 デフォルトのカテゴリルールにはカテゴリセレクターは必要なく、Adobe Commerce ルートカテゴリの書き出しには依存しません。
