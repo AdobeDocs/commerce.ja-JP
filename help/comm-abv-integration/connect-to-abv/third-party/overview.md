@@ -3,18 +3,33 @@ title: サードパーティ製Commerceとの連携の仕組み
 description: サードパーティのコマースカタログが、取り込みから同期バックまで、[!DNL Adobe Brand Visibility]から[!DNL Adobe Commerce Optimizer]までにどのように接続されるかを説明します。
 role: Admin, User, Developer
 recommendations: noCatalog
-source-git-commit: 512a368e915faf181ec6d40fecc43a8564d6cde3
+source-git-commit: 0eda6a850438207767f280787a4295806f946405
 workflow-type: tm+mt
-source-wordcount: '877'
+source-wordcount: '969'
 ht-degree: 1%
 ---
 # サードパーティコマース統合の仕組み
 
-[!DNL Salesforce B2C Commerce]、[!DNL SAP Commerce]、または自社開発のプラットフォームなどのプラットフォームのマーチャントは、再生せずに[!DNL Adobe Brand Visibility]を使用できます。 コマースプラットフォーム、ストアフロント、カタログシステムを維持し、商品カタログを[!DNL Adobe Commerce Optimizer]に送信します。 [!DNL Adobe Brand Visibility]はそのカタログを使用して[PDPおよびカタログのエンリッチメント &#x200B;](../../enrich-products/overview.md)を生成し、レビューと承認を行います。
+[!DNL Salesforce B2C Commerce]、[!DNL SAP Commerce]、または自社開発のプラットフォームなどのプラットフォームのマーチャントは、再生せずに[!DNL Adobe Brand Visibility]を使用できます。 コマースプラットフォーム、ストアフロント、カタログシステムを維持し、商品カタログを[!DNL Adobe Commerce Optimizer]に送信します。 [!DNL Adobe Brand Visibility]はそのカタログを使用して[PDPおよびカタログのエンリッチメント ](../../enrich-products/overview.md)を生成し、レビューと承認を行います。
 
 >[!NOTE]
 >
 >この機能は、[!DNL Adobe Commerce Optimizer]とヘッドレス [!DNL Adobe Commerce Optimizer]の両方で利用できます。 このガイドでは、[!DNL Adobe Commerce Optimizer]を使用して両方を参照します。
+
+## データの流れ {#data-flow}
+
+次の画像は、サードパーティのコマースカタログが[!DNL Adobe Brand Visibility]から[!DNL Adobe Commerce Optimizer]に送信される方法を示しています。
+
+![ サードパーティ統合の概要](../../assets/abv-integration-overview.png)
+
+| 方向 | 何が動くか |
+| --- | --- |
+| **外部カタログから[!DNL Adobe Brand Visibility]**&#x200B;へ | 接続されたカタログは、[!DNL Adobe Brand Visibility]が商談と提案の生成に使用する製品およびURL データを提供します。 |
+| カタログとストアフロントへの&#x200B;**[!DNL Adobe Brand Visibility]** | 承認されたカタログのエンリッチメントは、[ サポートされているカタログソース ](../../overview.md#supported-catalog-sources)の説明に従って記述されます。 承認されたPDPのエンリッチメントは、EdgeのOptimizeを通じて、ストアフロントのAI担当者に配信されます。 |
+
+次のビデオでは、Salesforce Commerce Cloud ストアフロントを使用したAdobe Brand VisibilityとAdobe Commerce Optimizerの統合を示します。
+
+>[!VIDEO](https://video.tv.adobe.com/v/3509183)
 
 ## Adobe Workfrontの利点 {#benefits}
 
@@ -26,7 +41,7 @@ ht-degree: 1%
 
 ## デザイン {#architecture}
 
-![&#x200B; サードパーティのコマースアーキテクチャ &#x200B;](../../assets/third-party-commerce-architecture.png){width="100%" zoomable="yes"}
+![ サードパーティのコマースアーキテクチャ ](../../assets/third-party-commerce-architecture.png){width="100%" zoomable="yes"}
 
 1. **カタログを[!DNL Adobe Commerce Optimizer]様に送信します。** [!DNL Adobe App Builder]で実行される統合は、お使いのプラットフォームから製品データを読み取り、[!DNL Adobe Commerce Optimizer]に送信します。
 1. **提案を[!DNL Adobe Brand Visibility]でレビューします。** [!DNL Adobe Brand Visibility]は、カタログと商品ページを分析し、PDPとカタログの強化の提案を生成します。 コンテンツのレビュー、編集、承認を行います。
@@ -81,13 +96,13 @@ ht-degree: 1%
 
 ## 実装ライフサイクル {#implementation-lifecycle}
 
-![実装ライフサイクル &#x200B;](../../assets/third-party-commerce-lifecycle.png){width="100%" zoomable="yes"}
+![実装ライフサイクル ](../../assets/third-party-commerce-lifecycle.png){width="100%" zoomable="yes"}
 
 | ステップ | 設定するもの | 所有者 | 完了した日時 |
 | --- | --- | --- | --- |
-| 開始する前に：[&#x200B; カタログデータを準備する](prepare-catalog-data.md) | プラットフォームと[!DNL Adobe Commerce Optimizer]の間のフィールドマッピング | 開発者/マーチャンダイザー | マッピングでは、コアデータ、インテントデータ、関係データをカバーします。 |
+| 開始する前に：[ カタログデータを準備する](prepare-catalog-data.md) | プラットフォームと[!DNL Adobe Commerce Optimizer]の間のフィールドマッピング | 開発者/マーチャンダイザー | マッピングでは、コアデータ、インテントデータ、関係データをカバーします。 |
 | [手順1: カタログを取り込む](ingest-catalog.md) | 取り込みアプリケーションとカタログビュー | 開発者 | 製品は[!UICONTROL Data Sync] ページに表示され、カタログビューで読み取ることができます。 |
-| [&#x200B; ステップ 2：強化されたデータを同期して元に戻す](sync-back.md) | プラットフォームに強化された名前と説明を書き込む同期バックアプリケーション | 開発者 | アプリケーションがデプロイされ、[!DNL Adobe Commerce Optimizer]個のカタログイベントを購読しています。 |
-| [&#x200B; ステップ 3：接続 [!DNL Adobe Commerce Optimizer]](../optimizer.md) | [!DNL Adobe Brand Visibility]とテナントとの接続 | [!DNL Adobe Brand Visibility]管理者 | [!DNL Adobe Brand Visibility]は接続をアクティブとして表示します。 |
+| [ ステップ 2：強化されたデータを同期して元に戻す](sync-back.md) | プラットフォームに強化された名前と説明を書き込む同期バックアプリケーション | 開発者 | アプリケーションがデプロイされ、[!DNL Adobe Commerce Optimizer]個のカタログイベントを購読しています。 |
+| [ ステップ 3：接続 [!DNL Adobe Commerce Optimizer]](../optimizer.md) | [!DNL Adobe Brand Visibility]とテナントとの接続 | [!DNL Adobe Brand Visibility]管理者 | [!DNL Adobe Brand Visibility]は接続をアクティブとして表示します。 |
 
 これらの手順を完了すると、[!DNL Adobe Brand Visibility]は[!DNL Adobe Commerce Optimizer]からカタログを読み取り、承認済みのカタログ強化フローが信頼できる唯一の情報源に自動的に戻されます。
