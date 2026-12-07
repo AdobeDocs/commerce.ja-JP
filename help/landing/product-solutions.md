@@ -26,14 +26,14 @@ role_v2:
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 0361b1e5a37dc34cedd49d78c3efe196d6b0d3ca
 workflow-type: tm+mt
-source-wordcount: '576'
+source-wordcount: '621'
 ht-degree: 0%
 ---
 # Adobe Commerce製品ソリューション
 
-Adobeは、コマースビジネスの要件を満たすソリューションをいくつかご提供しています。 [Experience League](https://experienceleague.adobe.com/ja/docs/commerce)および[Adobe Developer](https://developer.adobe.com/commerce/docs/) サイトのAdobe Commerce ドキュメントでは、すべてのソリューションをサポートするセルフサービス リソースをお客様に提供しています。 しかし、こうした膨大なコンテンツを適切に管理することは、容易なことではありません。
+Adobeは、コマースビジネスの要件を満たすソリューションをいくつかご提供しています。 [Experience League](https://experienceleague.adobe.com/en/docs/commerce)および[Adobe Developer](https://developer.adobe.com/commerce/docs/) サイトのAdobe Commerce ドキュメントでは、すべてのソリューションをサポートするセルフサービス リソースをお客様に提供しています。 しかし、こうした膨大なコンテンツを適切に管理することは、容易なことではありません。
 
 >[!NOTE]
 >
@@ -41,11 +41,11 @@ Adobeは、コマースビジネスの要件を満たすソリューションを
 
 ## バッジ
 
-バッジは、従来のサイトナビゲーションやインターネット検索を通じて見つかったCommerce ドキュメントが、使用するCommerce製品ソリューションに関連しているかどうかを素早く特定するのに役立ちます。 これは、コンテンツがひとつのソリューションにのみ適用される場合に、特に重要になります。
+バッジを使用すると、Commerce ドキュメントの関連性を特定の製品ソリューションにすばやく特定できます。 このバッジシステムは、コンテンツが1つのソリューションにのみ適用される場合に特に役立ちます。
 
 バッジが表示されている場合、コンテンツは指定されたソリューションにのみ適用されます。 バッジが表示されない場合は、その内容がすべてのAdobe Commerce ソリューションに適用されます。
 
-例えば、Adobe Commerce as a Cloud Serviceを使用している場合、Product Recommendations拡張機能を[&#x200B; インストール &#x200B;](../product-recommendations/install-configure.md#install-product-recommendations)し、Commerce Services Connectorを[設定](../product-recommendations/install-configure.md#configure-product-recommendations)するといった内容は無視する必要があります。 Adobeは、インスタンスを作成すると、これらの手順を自動的に実行します。
+例えば、Adobe Commerce as a Cloud Serviceを使用している場合、Product Recommendations拡張機能を[ インストール ](../product-recommendations/install-configure.md#install-product-recommendations)し、Commerce Services Connectorを[設定](../product-recommendations/install-configure.md#configure-product-recommendations)するといった内容は無視する必要があります。 Adobeは、インスタンスを作成すると、これらの手順を自動的に実行します。
 
 ### 定義
 
@@ -59,25 +59,29 @@ Adobeは、コマースビジネスの要件を満たすソリューションを
 
 #### [!BADGE SaaSのみ]{type=Positive tooltip="Adobe Commerce as a Cloud ServiceおよびAdobe Commerce Optimizer プロジェクト（Adobeが管理するSaaS インフラストラクチャ）にのみ適用されます。"}
 
-このバッジは、[Adobe Commerce as a Cloud Service](../cloud-service/overview.md)および[Adobe Commerce Optimizer](../optimizer/overview.md) プロジェクトのドキュメントのみを識別します。 これらのプロジェクトは、クラウドネイティブのフルマネージド型のSaaS （Software-as-a-Service）ソリューションでホストされます。Adobeは、継続的なアップデート、セキュリティモニタリング、スケーラビリティなど、ほとんどの運用面を担当するため、インフラストラクチャではなくコマースに集中できます。
+このバッジは、[Adobe Commerce as a Cloud Service](../cloud-service/overview.md)および[Adobe Commerce Optimizer](../optimizer/overview.md) プロジェクトのドキュメントのみを識別します。 これらのプロジェクトは、フルマネージド型のSaaS プラットフォーム上で運営され、Adobeがアップデート、セキュリティ、スケーラビリティを処理するので、お客様はビジネスに集中することができます。
 
 #### [!BADGE PaaSのみ]{type=Informative tooltip="Adobe Commerce on Cloud プロジェクト（Adobeで管理されるPaaS インフラストラクチャ）とオンプレミス プロジェクトにのみ適用されます。"}
 
-このバッジは、[Adobe Commerce on Cloud](https://experienceleague.adobe.com/ja/docs/commerce-on-cloud/user-guide/overview)およびオンプレミス プロジェクトに関連するドキュメントのみを識別します。 Adobe Commerce on Cloud プロジェクトは、Adobe Commerceのすべてのコア機能を備えた、クラウドネイティブでフルマネージドのPaaS （Platform-as-a-Service）ソリューション上で事前プロビジョニングされた環境でホストされます。 オンプレミスのプロジェクトは、顧客が管理するインフラストラクチャ上でホストされます。
+このバッジは、[Adobe Commerce on Cloud](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/overview)およびオンプレミス プロジェクトに関連するドキュメントのみを識別します。 Adobe Commerce on Cloud プロジェクトは、Adobe Commerceのすべてのコア機能を備えた、クラウドネイティブでフルマネージドのPaaS （Platform-as-a-Service）ソリューション上で事前プロビジョニングされた環境でホストされます。 オンプレミスのプロジェクトは、顧客が管理するインフラストラクチャ上でホストされます。
 
 >[!NOTE]
 >
->特に記載がない限り、これには、Magento Open Source コードベースに基づくセルフホストプロジェクトも含まれます。
+>特に記載がない限り、この定義には、Magento Open Source コードベースに基づくセルフホスティング型プロジェクトも含まれます。
+
+#### [!BADGE  ロードマップ ]{type=Neutral tooltip="近日リリース予定"}
+
+このバッジは、今後リリースされる予定の機能に関するドキュメントを示します。 これらの機能は現在、開発段階または計画段階にあり、一般的な使用にはまだ利用できません。 製品ロードマップのバッジは、顧客がどのような機能を利用するのかを理解し、今後の実装に応じて計画するのに役立ちます。
 
 ### ルール
 
 次のルールを使用して、Adobe Commerceの各ソリューションに適用されるコンテンツを把握します。
 
-- **ページレベルのバッジ**: ページの上部（ページタイトルの上）に表示されます。 ページ上の&#x200B;_all_ コンテンツが、指定されたソリューションにのみ適用されることを示します。
+- **ページレベルのバッジ**：これらのバッジは、ページの上部（ページタイトルの上）に表示されます。 これらは、ページ上の&#x200B;_all_&#x200B;のコンテンツが、指定されたソリューションにのみ適用されることを示しています。
 
-- **セクションレベルのバッジ**: ページ上の他のすべての見出しの直後に表示されます（ページタイトルを除く）。 このセクションの内容が、指定されたソリューションにのみ適用されることを示します。
+- **セクションレベルのバッジ**：これらのバッジは、ページ上の他のすべての見出しの直下に表示されます（ページタイトルを除く）。 このセクションの内容は、指定されたソリューションにのみ適用されることを示しています。
 
-- **インラインバッジ**：表、段落、リストなど、見出し以外のすべてのページエレメント内に表示されます。 そのエレメント内のコンテンツが、指定されたソリューションにのみ適用されることを示します。
+- **インラインバッジ**：これらのバッジは、表、段落、リストなど、見出し以外のすべてのページ要素に表示されます。 これは、そのエレメント内のコンテンツが、指定されたソリューションにのみ適用されることを示します。
 
 >[!NOTE]
 >
