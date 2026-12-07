@@ -25,7 +25,7 @@ ht-degree: 0%
 | 間違った商品やストアデータ | 環境IDと、web サイト、ストア、ストアビューコードを確認します。 |
 | カートまたはチェックアウトの呼び出しが失敗する | デプロイメントがツールをサポートしていること、必須カートまたはアドレス値が存在すること、および該当する場合は`X-Magento-Admin-Endpoint`が設定されていることを確認します。 |
 | 管理者メニューに&#x200B;**[!UICONTROL OAuth 2.0 Clients]**&#x200B;または&#x200B;**[!UICONTROL Shopper MCP]**&#x200B;が見つかりません | ユーザーの役割に&#x200B;**[!UICONTROL Agentic Commerce]** リソースを付与します。 カスタムロールは自動的に受け取りません。 [管理者権限](authentication.md#admin-permissions)を参照してください。 |
-| `tools/list`にカスタムツールがありません | `php bin/onboard-custom-tools get`を実行して登録を確認し、ツールの変更をデプロイした後に`refresh`を実行します。 [ カスタムツールの登録](custom-tools/register.md)を参照してください。 |
+| `tools/list`にカスタムツールがありません | `php bin/onboard-custom-tools get`を実行して登録を確認し、ツールの変更をデプロイした後に`refresh`を実行します。 [&#x200B; カスタムツールの登録](custom-tools/register.md)を参照してください。 |
 
 ヘッダーの完全なリストについては、[買い物客MCP サーバーへの接続](connect.md#headers)を参照してください。
 
