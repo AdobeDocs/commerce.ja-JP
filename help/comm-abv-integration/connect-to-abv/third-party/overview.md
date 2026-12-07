@@ -3,9 +3,9 @@ title: サードパーティ製Commerceとの連携の仕組み
 description: サードパーティのコマースカタログが、取り込みから同期バックまで、[!DNL Adobe Brand Visibility]から[!DNL Adobe Commerce Optimizer]までにどのように接続されるかを説明します。
 role: Admin, User, Developer
 recommendations: noCatalog
-source-git-commit: 512a368e915faf181ec6d40fecc43a8564d6cde3
+source-git-commit: 0eda6a850438207767f280787a4295806f946405
 workflow-type: tm+mt
-source-wordcount: '877'
+source-wordcount: '969'
 ht-degree: 1%
 ---
 # サードパーティコマース統合の仕組み
@@ -15,6 +15,21 @@ ht-degree: 1%
 >[!NOTE]
 >
 >この機能は、[!DNL Adobe Commerce Optimizer]とヘッドレス [!DNL Adobe Commerce Optimizer]の両方で利用できます。 このガイドでは、[!DNL Adobe Commerce Optimizer]を使用して両方を参照します。
+
+## データの流れ {#data-flow}
+
+次の画像は、サードパーティのコマースカタログが[!DNL Adobe Brand Visibility]から[!DNL Adobe Commerce Optimizer]に送信される方法を示しています。
+
+![&#x200B; サードパーティ統合の概要](../../assets/abv-integration-overview.png)
+
+| 方向 | 何が動くか |
+| --- | --- |
+| **外部カタログから[!DNL Adobe Brand Visibility]**&#x200B;へ | 接続されたカタログは、[!DNL Adobe Brand Visibility]が商談と提案の生成に使用する製品およびURL データを提供します。 |
+| カタログとストアフロントへの&#x200B;**[!DNL Adobe Brand Visibility]** | 承認されたカタログのエンリッチメントは、[&#x200B; サポートされているカタログソース &#x200B;](../../overview.md#supported-catalog-sources)の説明に従って記述されます。 承認されたPDPのエンリッチメントは、EdgeのOptimizeを通じて、ストアフロントのAI担当者に配信されます。 |
+
+次のビデオでは、Salesforce Commerce Cloud ストアフロントを使用したAdobe Brand VisibilityとAdobe Commerce Optimizerの統合を示します。
+
+>[!VIDEO](https://video.tv.adobe.com/v/3509184?captions=jpn)
 
 ## Adobe Workfrontの利点 {#benefits}
 

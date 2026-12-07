@@ -3,9 +3,9 @@ title: Commerce カタログを[!DNL Adobe Brand Visibility]と統合
 description: Adobe Commerce、Adobe Commerce Optimizer、またはサードパーティのコマースカタログを[!DNL Adobe Brand Visibility]に接続することで、AI アシスタントが商品を検索、理解、推奨する方法について説明します。
 role: Admin, User, Leader, Developer
 recommendations: noCatalog
-source-git-commit: 804a514d75227867c7f7b25fda62e8b67a35e732
+source-git-commit: 4f9e1817ded5ba83f55510996f1c05cfe5d2f3bd
 workflow-type: tm+mt
-source-wordcount: '536'
+source-wordcount: '482'
 ht-degree: 1%
 ---
 # コマースカタログを[!DNL Adobe Brand Visibility]と統合
@@ -23,6 +23,9 @@ ht-degree: 1%
 >[!NOTE]
 >
 >このガイドでは、統合のCommerce側について説明します。 [!DNL Adobe Brand Visibility]に関する一般的な情報については、[[!DNL Adobe Brand Visibility]  ドキュメント &#x200B;](https://experienceleague.adobe.com/ja/docs/brand-visibility/using/home)を参照してください。
+
+
+![統合の概要](./assets/data-flow-overview.png)
 
 ## このガイドの対象 {#who-this-is-for}
 
@@ -49,15 +52,6 @@ ht-degree: 1%
 | クラウド インフラストラクチャまたはオンプレミスの[!DNL Adobe Commerce]、または[!DNL Adobe Commerce as a Cloud Service] | [!DNL Adobe Commerce] カタログの製品フィールドに適用されます。 管理者ユーザーは、エンリッチされた値を上書きできます。 | [&#x200B; カタログ  [!DNL Adobe Commerce] を接続](connect-to-abv/cloud-on-prem.md) |
 | [!DNL Adobe Commerce Optimizer] （ヘッドレスを含む） | [!DNL Adobe Brand Visibility]という名前のカタログレイヤーとして[!DNL Adobe Commerce Optimizer]に保存されます。 ベースカタログは変更されません。 | [&#x200B; カタログ  [!DNL Adobe Commerce Optimizer] を接続](connect-to-abv/optimizer.md) |
 | [!DNL Salesforce B2C Commerce]や[!DNL SAP Commerce]などのサードパーティのコマースプラットフォーム | [!DNL Adobe Commerce Optimizer]にレイヤーとして保存されます。 同期バック統合では、値を取得し、プラットフォームに書き込みます。 | [&#x200B; サードパーティ統合の仕組み](connect-to-abv/third-party/overview.md) |
-
-## データの流れ {#data-flow}
-
-![統合の概要](./assets/abv-integration-overview.png)
-
-| 方向 | 何が動くか |
-| --- | --- |
-| **外部カタログから[!DNL Adobe Brand Visibility]**&#x200B;へ | 接続されたカタログは、[!DNL Adobe Brand Visibility]が商談と提案の生成に使用する製品およびURL データを提供します。 |
-| カタログとストアフロントへの&#x200B;**[!DNL Adobe Brand Visibility]** | 承認されたカタログのエンリッチメントは、[&#x200B; サポートされているカタログソース &#x200B;](#supported-sources)の説明に従って記述されます。 承認されたPDPのエンリッチメントは、EdgeのOptimizeを通じて、ストアフロントのAI担当者に配信されます。 |
 
 ## 基本を学ぶ {#get-started}
 

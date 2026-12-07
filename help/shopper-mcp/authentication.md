@@ -4,9 +4,9 @@ description: 買い物客がAI エージェントから[!DNL Adobe Commerce] ア
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: 101782635db0c8b041b212ff5d6ad561b5a8e932
+source-git-commit: 0a91b6c66de4d395b5fcda90166e63c2570c9304
 workflow-type: tm+mt
-source-wordcount: '1527'
+source-wordcount: '1581'
 ht-degree: 3%
 ---
 
@@ -46,10 +46,12 @@ ht-degree: 3%
 | リソース | へのアクセス権を付与 | リソース ID |
 | --- | --- | --- |
 | **[!UICONTROL Agentic Commerce]** > **[!UICONTROL OAuth 2.0 Clients]** | **[!UICONTROL OAuth 2.0 Clients]** ページ | `AdobeCommerce_Oauth2Server::clients` |
-| **[!UICONTROL Agentic Commerce]** > **[!UICONTROL Shopper MCP]** | **[!UICONTROL Shopper MCP]** ページと&#x200B;**[!UICONTROL Stores]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL Shopper MCP]** | `AdobeCommerce_ShopperMcpEnablement::shopper_mcp` |
-| **[!UICONTROL Agentic Commerce]** > **[!UICONTROL Configuration]** | **[!UICONTROL Stores]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL OAuth2]** | `AdobeCommerce_Oauth2Server::config` |
+| **[!UICONTROL Agentic Commerce]** > **[!UICONTROL Shopper MCP]** | **[!UICONTROL Shopper MCP]** ページと&#x200B;**[!UICONTROL Stores]** > **[!UICONTROL Settings]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL Shopper MCP]** | `AdobeCommerce_ShopperMcpEnablement::shopper_mcp` |
+| **[!UICONTROL Agentic Commerce]** > **[!UICONTROL Configuration]** | **[!UICONTROL Stores]** > **[!UICONTROL Settings]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL OAuth2]** | `AdobeCommerce_Oauth2Server::config` |
 
-設定ページを開くには、役割に&#x200B;**[!UICONTROL Stores]** > **[!UICONTROL Settings]** > **[!UICONTROL Configuration]**&#x200B;も必要です。 役割を変更した後、そのユーザーはログアウトして再度ログインする必要があります。
+**[!UICONTROL Agentic Commerce]** > **[!UICONTROL Shopper MCP]**&#x200B;および&#x200B;**[!UICONTROL Agentic Commerce]** > **[!UICONTROL Configuration]**&#x200B;のリソースには、Commerce設定ページの「買い物客MCP」および「OAuth2」セクションが表示されますが、ページ自体へのアクセス権は付与されません。 設定ページ （**[!UICONTROL Stores]** > **[!UICONTROL Settings]** > **[!UICONTROL Configuration]**）を開くには、役割に同じ名前のコアリソースも必要です。 ロールリソースツリーの両方でSelectを使用します。
+
+役割の変更は、ユーザーが次回ログインしたときに有効になります。 役割を変更したら、その役割を持つユーザーにログアウトして再度ログインするように依頼します。
 
 ページは、管理者UIに応じて異なるメニューに表示されます。
 
@@ -146,7 +148,7 @@ OAuth 2.0 クライアントは、買い物客のアクセスを要求するア�
 
 [!BADGE PaaSのみ]{type=Informative url="https://experienceleague.adobe.com/ja/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce on Cloud プロジェクト（Adobeで管理されるPaaS インフラストラクチャ）とオンプレミス プロジェクトにのみ適用されます。"}
 
-認証サーバーの発行者は、**[!UICONTROL Stores]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL OAuth2]** > **[!UICONTROL Issuer]**&#x200B;に設定できます。 このフィールドを空白のままにすると、サーバーはストアビューのセキュアベース URLを使用します。
+認証サーバーの発行者は、**[!UICONTROL Stores]** > **[!UICONTROL Settings]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL OAuth2]** > **[!UICONTROL Issuer]**&#x200B;に設定できます。 このフィールドを空白のままにすると、サーバーはストアビューのセキュアベース URLを使用します。
 
 [!DNL Fastly]が同じドメイン上の[!DNL Edge Delivery Services] ストアフロントと[!DNL Adobe Commerce]の両方を提供している場合は、次のパスのリクエストを[!DNL Adobe Commerce]にルーティングするようにFastlyを設定します。
 
