@@ -1,12 +1,12 @@
 ---
-source-git-commit: e3be9274ca8db80d3559b24a5c8be36f5d61b2ba
+source-git-commit: ff83b664230fa36678279aca122f82b2dbbc7f2d
 workflow-type: tm+mt
-source-wordcount: '1154'
+source-wordcount: '1388'
 ht-degree: 0%
 ---
 <!--
 SOURCE OF TRUTH: Edit this file in the commerce.en repo:
-https://github.com/Adobe-Enterprise-Docs/commerce.ja-JP/blob/main/help/_includes/ccdm-shared/merchandising/rules/workspace.md
+https://github.com/Adobe-Enterprise-Docs/commerce.en/blob/main/help/_includes/ccdm-shared/merchandising/rules/workspace.md
 
 This content is shared by the Adobe Commerce Optimizer Guide (commerce.en) and the
 Merchandising Services with CCDM Guide (commerce-admin.en). Changes made in commerce.en
@@ -16,7 +16,7 @@ This includes related images in help/assets/ccdm-shared/.
 
 # Workspaceのマーチャンダイジングルール
 
-*マーチャンダイジングルール* ワークスペースには、現在のルールの選択とそのステータスが一覧表示され、ルールの作成と管理に必要なツールへのアクセス権が提供されます。 ルールは、すべての[&#x200B; カタログビュー](https://experienceleague.adobe.com/ja/docs/commerce/optimizer/setup/catalog-view) （グローバル）または単一のカタログビューにスコープできます。 カタログビュー別にフィルタリングし、カタログビューごとにルールを作成する方法については、[&#x200B; カタログビューを選択](#select-catalog-view)を参照してください。 ワークスペースから次の操作を実行できます。
+*マーチャンダイジングルール* ワークスペースには、現在のルールの選択とそのステータスが一覧表示され、ルールの作成と管理に必要なツールへのアクセス権が提供されます。 ルールは、すべての[ カタログビュー](https://experienceleague.adobe.com/en/docs/commerce/optimizer/setup/catalog-view) （グローバル）または単一のカタログビューにスコープできます。 カタログビュー別にフィルタリングし、カタログビューごとにルールを作成する方法については、[Select カタログビュー](#select-catalog-view)を参照してください。 ワークスペースから次の操作を実行できます。
 
 - ルールの検索
 - ルールの詳細の表示
@@ -24,9 +24,21 @@ This includes related images in help/assets/ccdm-shared/.
 - ルールの削除
 - ルールエディターへのアクセス
 
-ワークスペースには、**[検索抑制ルール &#x200B;](https://experienceleague.adobe.com/ja/docs/commerce/optimizer/merchandising/rules/overview#search-suppression-rules)**&#x200B;も含まれています。 同じルール管理コントロールを使用して、これらのルールを編集、スケジュール、有効または無効にします。 クエリ条件を設定して変更を公開するには、[検索抑制ルールの作成と管理](https://experienceleague.adobe.com/ja/docs/commerce/optimizer/merchandising/rules/add#search-suppression-rules)を参照してください。 検索抑制ルールのプレビューは表示されません。
+ワークスペースには、**[検索抑制ルール ](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/overview#search-suppression-rules)**&#x200B;も含まれています。 同じルール管理コントロールを使用して、これらのルールを編集、スケジュール、有効または無効にします。 クエリ条件を設定して変更を公開するには、[検索抑制ルールの作成と管理](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#search-suppression-rules)を参照してください。 検索抑制ルールのプレビューは表示されません。
 
-![&#x200B; マーチャンダイジングルール Workspace](/help/assets/ccdm-shared/rules/rules-workspace.png)
+![ マーチャンダイジングルール Workspace](/help/assets/ccdm-shared/rules/rules-workspace.png)
+
+## 既定のカテゴリ ルールの管理 {#default-category-rule}
+
+**既定のカテゴリ ルール**&#x200B;は、**カテゴリ ルール**&#x200B;および&#x200B;**既定の検索ルール**&#x200B;とは別のルール タイプです。 特定のカテゴリルールを使用せずに、すべてのカテゴリに対してランキングとマーチャンダイジングロジックを提供します。 1つのデフォルトのカテゴリルールを定義できます。カテゴリまたはAdobe Commerceのルートカテゴリを選択する必要はありません。
+
+ワークスペースで、**条件**&#x200B;列の&#x200B;**既定のカテゴリ**&#x200B;を探して、既定のカテゴリ ルールを特定します。 カテゴリー固有のルールは&#x200B;**カテゴリー**&#x200B;と表示され、デフォルトの検索ルールは&#x200B;**デフォルト**&#x200B;と表示されます。
+
+1. ルールを作成するには、**[!UICONTROL Create rule]**&#x200B;をクリックし、**[!UICONTROL Rule type & conditions]**&#x200B;の下の&#x200B;**既定のカテゴリルール**&#x200B;を選択します。 [ デフォルトのカテゴリルールを作成して管理します](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#default-category-rule)。
+1. 既存の既定値を更新するには、**Default category**&#x200B;とマークされた行を見つけ、**More** （。..）を選択します > **編集**。 ランキング、マーチャンダイジングアクション、詳細を確認し、**保存して公開**&#x200B;をクリックします。
+1. 公開後、特定のルールを使用せずにカテゴリーページを確認し、デフォルトの動作を確認します。 独自のルールを持つカテゴリをチェックして、既存のマーチャンダイジングが変更されないことを確認します。
+
+カテゴリ固有のルールは、デフォルトのカテゴリルールよりも優先されます。 各カテゴリには1つのルールのみが適用されます。ルールはスタックされません。 フォールバック動作については、[既定のカテゴリ ルール ](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/overview#default-category-rule)を参照してください。
 
 ## 列の表示/非表示
 
@@ -76,6 +88,7 @@ This includes related images in help/assets/ccdm-shared/.
 | 列 | 説明 |
 |--- |--- |
 | 名前 | ルールの名前。 |
+| 条件 | ルールの種類を識別します：**既定のカテゴリ**、**カテゴリ**、**検索**、**既定の** （既定の検索ルール）、または&#x200B;**抑制** （検索抑制ルール）。 |
 | 最終更新日 | ルールが最後に更新された日付。 |
 | 開始日 | スケジュール済みルールの開始日。 |
 | 終了日 | スケジュールされたルールの終了日。 |
@@ -85,8 +98,8 @@ This includes related images in help/assets/ccdm-shared/.
 
 | 制御 | 説明 |
 |--- |--- |
-| ルールを追加 | [&#x200B; ルールエディター](add.md)を開きます。 |
-| カタログビュー | 選択したカタログ ビューに適用されるルールにテーブルをフィルタリングします。 また、[&#x200B; ルールを作成](add.md)する際にもスコープを設定します。 オプション：*すべてのビュー*&#x200B;または特定の[&#x200B; カタログビュー](https://experienceleague.adobe.com/ja/docs/commerce/optimizer/setup/catalog-view)。 [&#x200B; カタログ ビューの選択](#select-catalog-view)を参照してください。 |
+| ルールを追加 | [ ルールエディター](add.md)を開きます。 |
+| カタログビュー | 選択したカタログ ビューに適用されるルールにテーブルをフィルタリングします。 また、[ ルールを作成](add.md)する際にもスコープを設定します。 オプション：*すべてのビュー*&#x200B;または特定の[ カタログビュー](https://experienceleague.adobe.com/en/docs/commerce/optimizer/setup/catalog-view)。 [Select カタログ ビュー](#select-catalog-view)を参照してください。 |
 | ステータス | ルールのリストをステータス別にフィルタリングします。 オプション：すべて、アクティブ、非アクティブ、スケジュール |
 | ![列セレクター](/help/assets/ccdm-shared/rules/btn-show-hide-columns.png) | グリッドに表示される列を指定します。 オプション：最終更新日、開始日、終了日、ステータス |
 | 検索 | フルネームまたは部分一致でルールを検索します。 |
@@ -104,17 +117,17 @@ This includes related images in help/assets/ccdm-shared/.
 | 最終更新日 | ルールが最後に更新された日時。 |
 | 有効 | ルールのステータスを変更するコントロール。 オプション：有効/無効 |
 
-## カタログ ビューを選択
+## Select カタログビュー
 
 マーチャンダイジングルールページの&#x200B;**[!UICONTROL Catalog view]** セレクターには、次の2つの機能があります。
 
 1. **テーブルをフィルター** – 選択したカタログ ビューに適用されるルール （およびその詳細）のみを表示します。
-1. **新しいルールの範囲を設定** - ルールを[作成](add.md)すると、選択したカタログ ビューがルールの範囲として使用されます。 オプションは&#x200B;*すべてのビュー*&#x200B;または特定の[&#x200B; カタログビュー](https://experienceleague.adobe.com/ja/docs/commerce/optimizer/setup/catalog-view)です。
+1. **新しいルールの範囲を設定** - ルールを[作成](add.md)すると、選択したカタログ ビューがルールの範囲として使用されます。 オプションは&#x200B;*すべてのビュー*&#x200B;または特定の[ カタログビュー](https://experienceleague.adobe.com/en/docs/commerce/optimizer/setup/catalog-view)です。
 
    - **すべてのビュー** - ルールはすべてのカタログ ビューに適用されます。 カタログを使用するすべてのストアフロントで、検索とランキングの動作は同じです。
    - **カタログ ビュー** – このルールは、選択したカタログ ビュー（1つのストアフロント、地域、ディーラー、ブランドなど）にのみ適用されます。 これは、異なるカタログビューで異なるマーチャンダイジングロジックが必要な場合に使用します。
 
-ルールの作成とスコープの設定について詳しくは、[&#x200B; ルールの作成と管理](add.md)を参照してください。
+ルールの作成とスコープの設定について詳しくは、[ ルールの作成と管理](add.md)を参照してください。
 
 ### カタログビューごとにルールを作成する理由
 
@@ -124,7 +137,7 @@ This includes related images in help/assets/ccdm-shared/.
 - **複数地域** - EU、米国、または地域固有のマーチャンダイジングルールを持つ他の地域向けに、個別のカタログビューを提供します。
 - **マルチブランド** – 各ブランドには独自のカタログビューがあり、ブランド固有のルール（ブランドごとに異なるデフォルトのランキングやプロモーション済み製品など）が必要です。
 
-[&#x200B; インテリジェントランキング &#x200B;](add.md#intelligent-ranking)を強化する行動データ（最も閲覧されたデータ、最も購入されたデータ、トレンドなど）は、デフォルトではカタログビューごとに計算されます。 そのため、インテリジェントなランキングを使用するルールは、そのカタログビューの買い物客の行動を反映しています。 アカウントに多数のカタログビューがある場合、システムはパフォーマンスを維持するためにグローバルに行動データを集計する場合があります。その場合、トラフィックの多いカタログビューがランキングに影響を与える可能性があり、トラフィックの少ないビューの関連性が低下する可能性があります。 現在の制限については、[制限と境界](https://experienceleague.adobe.com/ja/docs/commerce/optimizer/boundaries-limits)を参照してください。
+[ インテリジェントランキング ](add.md#intelligent-ranking)を強化する行動データ（最も閲覧されたデータ、最も購入されたデータ、トレンドなど）は、デフォルトではカタログビューごとに計算されます。 そのため、インテリジェントなランキングを使用するルールは、そのカタログビューの買い物客の行動を反映しています。 アカウントに多数のカタログビューがある場合、システムはパフォーマンスを維持するためにグローバルに行動データを集計する場合があります。その場合、トラフィックの多いカタログビューがランキングに影響を与える可能性があり、トラフィックの少ないビューの関連性が低下する可能性があります。 現在の制限については、[制限と境界](https://experienceleague.adobe.com/en/docs/commerce/optimizer/boundaries-limits)を参照してください。
 
 ### カタログビューごとにルールを設定する方法
 
@@ -132,7 +145,7 @@ This includes related images in help/assets/ccdm-shared/.
 1. **[!UICONTROL Create rule]**&#x200B;をクリックします。
 
    作成するルールは、選択したカタログ ビューに対してスコープが設定されます。
-1. [&#x200B; ルールエディター](add.md)でルールを作成します。
+1. [ ルールエディター](add.md)でルールを作成します。
 
    エディターで、ルールタイプに適用される条件、イベント、詳細を定義します。 検索抑制ルールでは、クエリ条件を使用して、選択したカタログビュー内の結果のみをブロックします。 カテゴリーナビゲーション、マーチャンダイジングページ、レコメンデーション、製品のURLを通じて、製品の可視性を変更することはありません。
 
