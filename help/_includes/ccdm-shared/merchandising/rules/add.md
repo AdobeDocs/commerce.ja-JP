@@ -100,7 +100,7 @@ ht-degree: 0%
 
 1. [&#x200B; スケジュールと公開手順](#schedule-publish-search-suppression)を完了します。
 
-範囲と他のルールとのインタラクションについては、[抑制ルールの検索](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/overview#search-suppression-rules)を参照してください。
+範囲と他のルールとのインタラクションについては、[抑制ルールの検索](https://experienceleague.adobe.com/ja/docs/commerce/optimizer/merchandising/rules/overview#search-suppression-rules)を参照してください。
 
 >[!TAB  カテゴリルール ]
 
@@ -199,7 +199,7 @@ ht-degree: 0%
 1. Select **ルール**&#x200B;を無効にして検索制限の適用を停止するか、**ルール**&#x200B;を有効にして、設定された日付に従って適用します。
 1. ワークスペースでのルールのステータスを確認します。
 
-ルールを無効にすると、ルールの設定が保持されます。 条件またはスケジュールを変更するには、ルールを編集して公開します。 詳しくは、[&#x200B; マーチャンダイジングルール Workspace](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/workspace)を参照してください。
+ルールを無効にすると、ルールの設定が保持されます。 条件またはスケジュールを変更するには、ルールを編集して公開します。 詳しくは、[&#x200B; マーチャンダイジングルール Workspace](https://experienceleague.adobe.com/ja/docs/commerce/optimizer/merchandising/rules/workspace)を参照してください。
 
 ### インテリジェントなランキング {#intelligent-ranking}
 
@@ -298,7 +298,7 @@ Selectをルールの戦略に使用します。 **[!UICONTROL Test your rule]**
 
 検索ウェイトの設定について詳しくは、次を参照してください。
 
-- すべてのAdobe Commerceのデプロイメントについては、_カタログ管理ガイド_&#x200B;の[検索結果](https://experienceleague.adobe.com/en/docs/commerce-admin/catalog/catalog/search/search-results)を参照してください。
+- すべてのAdobe Commerceのデプロイメントについては、_カタログ管理ガイド_&#x200B;の[検索結果](https://experienceleague.adobe.com/ja/docs/commerce-admin/catalog/catalog/search/search-results)を参照してください。
 - スタンドアロンのAdobe Commerce Optimizer デプロイメントについては、_マーチャンダイジングサービス開発者ガイド_&#x200B;の[Metadata REST API](https://developer.adobe.com/commerce/services/reference/rest/#operation/createProductMetadata)を参照してください。
 
 ### 手動ランキング {#manual-ranking}
@@ -336,7 +336,7 @@ Selectをルールの戦略に使用します。 **[!UICONTROL Test your rule]**
 
 >[!AVAILABILITY]
 >
->この機能は[&#x200B; ベータ版](https://experienceleague.adobe.com/en/docs/commerce-operations/release/beta#attribute-ranking-public-beta)です。
+>この機能は[&#x200B; ベータ版](https://experienceleague.adobe.com/ja/docs/commerce-operations/release/beta#attribute-ranking-public-beta)です。
 
 **属性ランキング**&#x200B;は、個々のSKUを選択することなく、1つ以上の属性条件に一致するすべての製品に&#x200B;**[!UICONTROL Boost]**、**[!UICONTROL Bury]**、または&#x200B;**[!UICONTROL Hide]** アクションを自動的に適用します。 属性ランキングは、[&#x200B; インテリジェントランキング &#x200B;](#intelligent-ranking)および[手動ランキング &#x200B;](#manual-ranking)と共にルールエディターに表示され、**すべての製品ルール**、**検索ルール**、および&#x200B;**カテゴリルール**&#x200B;で使用できます。 たとえば、大規模なカタログ全体でマーチャンダイジングを拡大したり、特定のブランドからすべての商品を宣伝したり、すべての商品を廃盤の色に埋め込んだりするのに使用します。
 
@@ -393,7 +393,7 @@ Selectをルールの戦略に使用します。 **[!UICONTROL Test your rule]**
 
 ## ルールの編集、表示および削除 {#edit-view-and-delete-rules}
 
-既存のルールのプロパティを更新するには、次の手順に従います。 ルールのカタログ ビュー（スコープ）は、作成後に変更できません。ルールの作成時にスコープが設定されます。 [Select カタログ ビュー](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/workspace#select-catalog-view)を参照してください。
+既存のルールのプロパティを更新するには、次の手順に従います。 ルールのカタログ ビュー（スコープ）は、作成後に変更できません。ルールの作成時にスコープが設定されます。 [Select カタログ ビュー](https://experienceleague.adobe.com/ja/docs/commerce/optimizer/merchandising/rules/workspace#select-catalog-view)を参照してください。
 
 ### ルールを編集
 
