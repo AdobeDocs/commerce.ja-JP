@@ -4,10 +4,10 @@ description: 買い物客がAI エージェントから[!DNL Adobe Commerce] ア
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: f23549f512134e441113cd8ac96480d5cc1cada4
+source-git-commit: 101782635db0c8b041b212ff5d6ad561b5a8e932
 workflow-type: tm+mt
-source-wordcount: '1212'
-ht-degree: 0%
+source-wordcount: '1527'
+ht-degree: 3%
 ---
 
 # 買い物客認証の設定
@@ -33,12 +33,36 @@ ht-degree: 0%
 - デプロイメントが[前提条件](prerequisites.md)を満たしていることを確認します。
 - ストアフロントと[!DNL Adobe Commerce] インスタンスがHTTPS経由で提供されていることを確認します。
 - [!BADGE PaaSのみ]{type=Informative url="https://experienceleague.adobe.com/ja/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce on Cloud プロジェクト（Adobeで管理されるPaaS インフラストラクチャ）とオンプレミス プロジェクトにのみ適用されます。"} [買い物客MCP認証有効化モジュールをインストール &#x200B;](authentication/install-module.md)。
+- 管理者の役割が買い物客のMCP ページにアクセスできることを確認します。 **[!UICONTROL Administrators]**&#x200B;などのすべてのリソースにアクセスできる役割には、既にアクセス権があります。 カスタムロールは、新しいリソースを自動的に受け取りません。 [管理者権限](#admin-permissions)を参照してください。
+
+## 管理者権限 {#admin-permissions}
+
+買い物客MCPは、役割リソースツリーの最上位レベルに&#x200B;**[!UICONTROL Agentic Commerce]** リソースを追加します。 カスタムの役割に付与するには、**[!UICONTROL System]** > _[!UICONTROL Permissions]_>**[!UICONTROL User Roles]**&#x200B;に移動し、役割を開いて、**[!UICONTROL Role Resources]**&#x200B;タブでリソースを選択します。 [&#x200B; ユーザーロール &#x200B;](https://experienceleague.adobe.com/ja/docs/commerce-admin/systems/user-accounts/permissions-user-roles)を参照してください。
+
+>[!NOTE]
+>
+>[!BADGE SaaSのみ]{type=Positive url="https://experienceleague.adobe.com/ja/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce as a Cloud Service プロジェクト（Adobeで管理されるSaaS インフラストラクチャ）にのみ適用されます。"}各インスタンスにはデフォルトの役割が含まれています。 **[!UICONTROL Administrators (Default)]**&#x200B;と&#x200B;**[!UICONTROL Integrations (Default)]**&#x200B;は、**[!UICONTROL Agentic Commerce]**&#x200B;を含むすべてのリソースにアクセスできます。 **[!UICONTROL Developers (Default)]**&#x200B;と&#x200B;**[!UICONTROL Users (Default)]**&#x200B;には&#x200B;**[!UICONTROL Agentic Commerce]** リソースが含まれていません。 デフォルトの役割の名前を変更したり削除したりすることはできませんが、同じ方法でリソースを編集できます。 **[!UICONTROL Save Role]**&#x200B;をクリックする前に、**[!UICONTROL Role Info]** タブを開き、**[!UICONTROL Verify Identity with Adobe IMS]**&#x200B;の横にある&#x200B;**[!UICONTROL Confirm Identity]**&#x200B;をクリックします。 Adobe IDが確認されるまで、ロールは保存されません。
+
+| リソース | へのアクセス権を付与 | リソース ID |
+| --- | --- | --- |
+| **[!UICONTROL Agentic Commerce]** > **[!UICONTROL OAuth 2.0 Clients]** | **[!UICONTROL OAuth 2.0 Clients]** ページ | `AdobeCommerce_Oauth2Server::clients` |
+| **[!UICONTROL Agentic Commerce]** > **[!UICONTROL Shopper MCP]** | **[!UICONTROL Shopper MCP]** ページと&#x200B;**[!UICONTROL Stores]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL Shopper MCP]** | `AdobeCommerce_ShopperMcpEnablement::shopper_mcp` |
+| **[!UICONTROL Agentic Commerce]** > **[!UICONTROL Configuration]** | **[!UICONTROL Stores]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL OAuth2]** | `AdobeCommerce_Oauth2Server::config` |
+
+設定ページを開くには、役割に&#x200B;**[!UICONTROL Stores]** > **[!UICONTROL Settings]** > **[!UICONTROL Configuration]**&#x200B;も必要です。 役割を変更した後、そのユーザーはログアウトして再度ログインする必要があります。
+
+ページは、管理者UIに応じて異なるメニューに表示されます。
+
+| 管理者UI | OAuth 2.0 クライアント | 買い物客MCP |
+| --- | --- | --- |
+| 統合シェル UI [!BADGE SaaSのみ]{type=Positive tooltip="Adobe Commerce as a Cloud ServiceおよびAdobe Commerce Optimizer プロジェクト（Adobeが管理するSaaS インフラストラクチャ）にのみ適用されます。"} | **[!UICONTROL System]** > **[!UICONTROL OAuth 2.0 Clients]** | **[!UICONTROL System]** > **[!UICONTROL Shopper MCP]** |
+| クラシック UI | **[!UICONTROL System]** > **[!UICONTROL Agentic Commerce]** > **[!UICONTROL OAuth 2.0 Clients]** | **[!UICONTROL System]** > **[!UICONTROL Agentic Commerce]** > **[!UICONTROL Shopper MCP]** |
 
 ## 手順1:OAuth 2.0 クライアントの登録 {#register-client}
 
 OAuth 2.0 クライアントは、買い物客のアクセスを要求するアプリケーションを識別します。
 
-1. Commerce Adminで、**[!UICONTROL System]** > **[!UICONTROL Agentic Commerce]** > **[!UICONTROL OAuth 2.0 Clients]**&#x200B;に移動します。
+1. Commerce管理者で、**[!UICONTROL OAuth 2.0 Clients]** ページを開きます。 メニューパスについては、[管理者権限](#admin-permissions)を参照してください。
 
 1. **[!UICONTROL New Client]**&#x200B;をクリックします。
 
@@ -139,7 +163,7 @@ OAuth 2.0 クライアントは、買い物客のアクセスを要求するア�
 
 アクティベーションにより、ストアがShopper MCP Serverに登録され、AI エージェントがストアフロントを検索して買い物客にログインできるようになります。
 
-1. Commerce Adminで、**[!UICONTROL System]** > **[!UICONTROL Agentic Commerce]** > **[!UICONTROL Shopper MCP]**&#x200B;に移動します。
+1. Commerce管理者で、**[!UICONTROL Shopper MCP]** ページを開きます。 メニューパスについては、[管理者権限](#admin-permissions)を参照してください。
 
 1. **[!UICONTROL Activate]**&#x200B;をクリックします。
 
