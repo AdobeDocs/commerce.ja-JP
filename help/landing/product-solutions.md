@@ -45,7 +45,7 @@ Adobeは、コマースビジネスの要件を満たすソリューションを
 
 バッジが表示されている場合、コンテンツは指定されたソリューションにのみ適用されます。 バッジが表示されない場合は、その内容がすべてのAdobe Commerce ソリューションに適用されます。
 
-例えば、Adobe Commerce as a Cloud Serviceを使用している場合、Product Recommendations拡張機能を[ インストール ](../product-recommendations/install-configure.md#install-product-recommendations)し、Commerce Services Connectorを[設定](../product-recommendations/install-configure.md#configure-product-recommendations)するといった内容は無視する必要があります。 Adobeは、インスタンスを作成すると、これらの手順を自動的に実行します。
+例えば、Adobe Commerce as a Cloud Serviceを使用している場合、Product Recommendations拡張機能を[&#x200B; インストール &#x200B;](../product-recommendations/install-configure.md#install-product-recommendations)し、Commerce Services Connectorを[設定](../product-recommendations/install-configure.md#configure-product-recommendations)するといった内容は無視する必要があります。 Adobeは、インスタンスを作成すると、これらの手順を自動的に実行します。
 
 ### 定義
 
@@ -69,7 +69,7 @@ Adobeは、コマースビジネスの要件を満たすソリューションを
 >
 >特に記載がない限り、この定義には、Magento Open Source コードベースに基づくセルフホスティング型プロジェクトも含まれます。
 
-#### [!BADGE  ロードマップ ]{type=Neutral tooltip="近日リリース予定"}
+#### [!BADGE &#x200B; ロードマップ &#x200B;]{type=Neutral tooltip="近日リリース予定"}
 
 このバッジは、今後リリースされる予定の機能に関するドキュメントを示します。 これらの機能は現在、開発段階または計画段階にあり、一般的な使用にはまだ利用できません。 製品ロードマップのバッジは、顧客がどのような機能を利用するのかを理解し、今後の実装に応じて計画するのに役立ちます。
 
