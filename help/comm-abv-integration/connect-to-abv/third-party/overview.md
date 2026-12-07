@@ -29,7 +29,7 @@ ht-degree: 1%
 
 次のビデオでは、Salesforce Commerce Cloud ストアフロントを使用したAdobe Brand VisibilityとAdobe Commerce Optimizerの統合を示します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3509183)
+>[!VIDEO](https://video.tv.adobe.com/v/3509184?captions=jpn)
 
 ## Adobe Workfrontの利点 {#benefits}
 
