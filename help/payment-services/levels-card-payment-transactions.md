@@ -7,6 +7,12 @@ exl-id: db8993fe-dd6f-48b5-9e7b-69a0f2e08552
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -17,7 +23,7 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
 source-wordcount: '363'
 ht-degree: 0%
@@ -32,15 +38,15 @@ ht-degree: 0%
 
 ## 処理レベルごとのデータ要件
 
-![&#x200B; トランザクションレポート &#x200B;](assets/level-processing-details.png){width="500" zoomable="yes"}
+![ トランザクションレポート ](assets/level-processing-details.png){width="500" zoomable="yes"}
 
 [!DNL Payment Services]はこのデータを収集し、支払いトランザクションの詳細レポートを提供します。
 
 ## 利用可能な処理レベル （カードネットワーク別）
 
-![&#x200B; カードの詳細](assets/cards-details-level-processing.png){width="500" zoomable="yes"}
+![ カードの詳細](assets/cards-details-level-processing.png){width="500" zoomable="yes"}
 
-詳しくは、PayPal デベロッパーのドキュメントの[決済処理](https://developer.paypal.com/docs/checkout/advanced/processing/){target=_blank}を参照してください。
+詳しくは、PayPal デベロッパーのドキュメントの[決済処理](https://developer.paypal.com/expanded/level2-level3-processing){target=_blank}を参照してください。
 
 ### レベル 1
 
@@ -64,7 +70,7 @@ ht-degree: 0%
 
 レベル 2およびレベル 3の処理は、店舗レベルの[!DNL Payment Services]人のマーチャントに対して、デフォルトで無効になっています。
 
-IC++の価格を既に使用している場合は、レベル 2およびレベル 3の処理を利用できます。 この機能を有効にするには、[&#x200B; コマンドラインインターフェイス（CLI](configure-cli.md)を使用します。
+IC++の価格を既に使用している場合は、レベル 2およびレベル 3の処理を利用できます。 この機能を有効にするには、[ コマンドラインインターフェイス（CLI](configure-cli.md)を使用します。
 
 >[!IMPORTANT]
 >

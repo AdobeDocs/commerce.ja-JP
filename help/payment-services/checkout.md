@@ -6,6 +6,12 @@ exl-id: 47df165f-2145-4e0e-b272-54b8e768cf19
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -22,15 +28,17 @@ role_v2:
     internal-label: Leader
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
-source-wordcount: '343'
+source-wordcount: '359'
 ht-degree: 0%
 ---
 
 # [!DNL Payment Services]でのチェックアウト
 
-買い物客に最適なAdobe Commerce [!DNL Payment Services]のチェックアウトを設定できます。 [注文自動無効化](#order-auto-voided-if-error)や[&#x200B; クレジットカードの保管](#credit-card-vaulting)などの機能により、買い物客にスムーズなユーザーエクスペリエンスを提供できます。
+買い物客に最適なAdobe Commerce [!DNL Payment Services]のチェックアウトを設定できます。 [注文自動無効化](#order-auto-voided-if-error)や[ クレジットカードの保管](#credit-card-vaulting)などの機能により、買い物客にスムーズなユーザーエクスペリエンスを提供できます。
+
+ストアでHyvä Checkoutを使用している場合は、互換性モジュールの要件と設定については、[Hyvä Checkout](hyva-checkout.md)のインストール  [!DNL Payment Services] を参照してください。
 
 ## エラーが発生した場合は自動的に無効化される注文
 
@@ -38,9 +46,9 @@ ht-degree: 0%
 
 買い物客のチェックアウトページにエラーメッセージが表示されます。 メッセージは異なる場合があります。
 
-チェックアウト中に![&#x200B; エラー](assets/user-checkout-error.png " チェックアウト中にエラー"){width="600" zoomable="yes"}が発生しました
+チェックアウト中に![ エラー](assets/user-checkout-error.png " チェックアウト中にエラー"){width="600" zoomable="yes"}が発生しました
 
-キャンセルされた注文に関するコメントは、特定の[注文](https://experienceleague.adobe.com/ja/docs/commerce-admin/stores-sales/order-management/orders/orders?lang=en)の管理画面にも表示されます。
+キャンセルされた注文に関するコメントは、特定の[注文](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/orders/orders?lang=en)の管理画面にも表示されます。
 
 ![注文の管理者の注文コメントをキャンセルしました](assets/admin-checkout-error.png "注文の管理者の注文コメントをキャンセルしました"){width="600" zoomable="yes"}
 
@@ -63,4 +71,4 @@ ht-degree: 0%
 
 買い物客は、web サイトレベル（同じ加盟店アカウント内の任意の店舗）で今後の購入のためにクレジットカード情報を保管（または「保存」）できます。
 
-詳しくは、[&#x200B; クレジットカードの保管](vaulting.md)を参照してください
+詳しくは、[ クレジットカードの保管](vaulting.md)を参照してください

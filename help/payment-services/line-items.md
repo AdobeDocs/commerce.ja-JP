@@ -7,6 +7,12 @@ exl-id: f690ff94-f83d-4525-9d52-1dea25a71060
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -17,9 +23,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: '690'
+source-wordcount: '685'
 ht-degree: 0%
 ---
 # [!DNL Payment Services]の行項目
@@ -34,15 +40,15 @@ ht-degree: 0%
 
 ## 行項目の設定
 
-[!DNL Payment Services]の行項目は既定で有効になっています。 設定するには：
+[!DNL Payment Services]は、既定で行項目を有効にします。 設定を設定するには、次の手順に従います。
 
-1. _管理者_ サイドバーで、**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**&#x200B;に移動します。
+1. _管理者_ サイドバーで、**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**に移動します。
 
 1. **[!UICONTROL Sales]**&#x200B;に移動し、**[!UICONTROL Payment Methods]**&#x200B;を選択します。
 
-1. _[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_&#x200B;セクションを展開します。
+1. _[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_セクションを展開します。
 
-1. _[!UICONTROL Payment Services]_&#x200B;セクションで、_[!UICONTROL Line Items]_ セクションを展開します。
+1. _[!UICONTROL Payment Services]_セクションで、_[!UICONTROL Line Items]_ セクションを展開します。
 
 1. **[!UICONTROL Line Items Enabled]**&#x200B;の場合、`Yes`を選択して有効（デフォルト）にするか、`No`を選択して行項目を無効にします。
 
@@ -56,11 +62,11 @@ ht-degree: 0%
 
 行項目を表示するには：
 
-1. [PayPal マーチャントダッシュボード &#x200B;](https://www.paypal.com/merchant/){target=_blank}に移動します。
+1. [PayPal マーチャントダッシュボード ](https://www.paypal.com/merchant/){target=_blank}に移動します。
 
 1. **アクティビティ**/**すべてのトランザクション**&#x200B;をクリックします。
 
-1. 目的の順序を選択し、その行項目を表示します。
+1. 目的の注文をSelectし、その行項目を表示します。
 
    > 買い物客ダッシュボードビューの行項目の例
 
@@ -88,7 +94,7 @@ Adobe Commerceを通じて注文が行われ、情報がPayPalに送信される
 
 | 属性 | データタイプ | 説明 |
 | --- | --- | --- |
-| `currency_code` | ストリング！ | 通貨を識別する[3文字のISO-4217通貨コード &#x200B;](https://developer.paypal.com/api/rest/reference/currency-codes/)。 |
+| `currency_code` | ストリング！ | 通貨を識別する[3文字のISO-4217通貨コード ](https://developer.paypal.com/api/codes/currency)。 |
 | `value` | ストリング！ | 項目の値を示します。 `currency_code`は、必要な小数点以下桁を指定します（必要な場合）。 |
 
 ### `tax`属性
@@ -97,7 +103,7 @@ Adobe Commerceを通じて注文が行われ、情報がPayPalに送信される
 
 | 属性 | データタイプ | 説明 |
 | --- | --- | --- |
-| `currency_code` | ストリング！ | 通貨を識別する[3文字のISO-4217通貨コード &#x200B;](https://developer.paypal.com/api/rest/reference/currency-codes/)。 |
+| `currency_code` | ストリング！ | 通貨を識別する[3文字のISO-4217通貨コード ](https://developer.paypal.com/api/codes/currency)。 |
 | `value` | ストリング！ | 項目の値を示します。 必要な小数点以下桁の数は、各`currency_code`によって異なります。 |
 
 ### `upc`属性
@@ -156,11 +162,11 @@ Adobe Commerceを通じて注文が行われ、情報がPayPalに送信される
 
 +++
 
-これらのフィールドとその制限について詳しくは、[PayPal開発者ドキュメント &#x200B;](https://developer.paypal.com/docs/api/orders/v2/#definition-line_item){target=_blank}を参照してください。
+これらのフィールドとその制限について詳しくは、[PayPal開発者ドキュメント ](https://developer.paypal.com/api/orders/v2/definitions/line_item){target=_blank}を参照してください。
 
 ## 行項目の管理
 
-Adobe Commerce [では、各行の合計金額に基づいて税金が計算されます](https://experienceleague.adobe.com/ja/docs/commerce-admin/stores-sales/site-store/taxes/taxes#warning-messages){target=_blank}。これは、同じ項目の複数の数量が注文された場合、または税込み価格がカタログに表示された場合に、丸め問題が発生する可能性があります。 この場合、合計数量は2行に分けることができますが、数量は注文された合計品目に等しくなります。
+Adobe Commerce [では、各行の合計金額に基づいて税金が計算されます](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/site-store/taxes/taxes#warning-messages){target=_blank}。これは、同じ項目の複数の数量が注文された場合、または税込み価格がカタログに表示された場合に、丸め問題が発生する可能性があります。 この場合、合計数量は2行に分けることができますが、数量は注文された合計品目に等しくなります。
 
 > マーチャントダッシュボードビューでの丸め問題を含む行項目の例
 
@@ -168,9 +174,9 @@ Adobe Commerce [では、各行の合計金額に基づいて税金が計算さ�
 
 +++Adobe Commerceで行項目の丸め問題を計算する方法
 
-[!DNL Payment Services]の行項目は、この丸め問題とバランスをとるため、`unit_amount`または`unit_tax`の値は注文の合計金額と一致します。 アイテムは、この丸め問題を解決するために2行に分割できます。
+[!DNL Payment Services]の行項目がこの丸め問題を解決し、`unit_amount`または`unit_tax`の値が注文の合計金額に対応するようになります。 アイテムは、この丸め問題を解決するために2行に分割できます。
 
-* 丸め問題が`unit_amount`に表示された場合、この追加行の価格に違いが表示されます。
+* 丸め問題が`unit_amount`に表示されると、この追加行に価格差が表示されます。
 * 丸め問題が`unit_tax`に表示された場合、`tax`はグリッドに表示されず、下部の合計としてのみ表示されるため、個々の行項目に違いは見られません。
 
 +++

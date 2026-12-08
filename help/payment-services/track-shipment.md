@@ -6,6 +6,12 @@ exl-id: 17aede1f-56ae-441a-b723-3193e865e469
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -20,7 +26,7 @@ role_v2:
     internal-label: Leader
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
 source-wordcount: '228'
 ht-degree: 0%
@@ -29,7 +35,7 @@ ht-degree: 0%
 
 [!DNL Payment Services]を使用すると、加盟店はPayPal加盟店ダッシュボードで配送の追跡情報を確認できます。
 
-Adobe Commerceの出荷グリッドについて詳しくは、[出荷](https://experienceleague.adobe.com/ja/docs/commerce-admin/stores-sales/order-management/shipments){target=_blank}のトピックを参照してください。
+Adobe Commerceの出荷グリッドについて詳しくは、[出荷](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/shipments){target=_blank}のトピックを参照してください。
 
 ## 配送の追跡の仕組み
 
@@ -63,4 +69,4 @@ Adobe Commerceの出荷グリッドについて詳しくは、[出荷](https://e
 
 ### サードパーティとの互換性
 
-サードパーティの拡張機能は、[Commerce API](https://developer.adobe.com/commerce/webapi/rest/attributes/#ShipmentRepositoryInterface){target=_blank}を通じて出荷エンティティを作成する際の機能と互換性があります。
+サードパーティの拡張機能は、[Commerce API](https://developer.adobe.com/commerce/webapi/rest/attributes#magentosalesapishipmentrepositoryinterface){target=_blank}を通じて出荷エンティティを作成する際の機能と互換性があります。

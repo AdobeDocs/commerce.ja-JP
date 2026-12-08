@@ -8,8 +8,12 @@ TQID: 'https://experienceleague.adobe.com/U1zGAU6vYKjk2tc2KXnvyqnYdbA2HKTCNZSKhH
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
-  - id: eadea719-cf89-469b-a6fd-a236a7138047
-    internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: bd989d82-1e15-4534-88db-f1f51dd77ffa
     internal-label: Accounts
@@ -31,7 +35,7 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
 source-wordcount: '393'
 ht-degree: 0%
@@ -48,7 +52,7 @@ ht-degree: 0%
 
 web サイトレベルのオンボーディングは、ストアが以下の要件を満たしている場合にのみ利用可能です。
 
-- [Commerce Services Connector](https://experienceleague.adobe.com/ja/docs/commerce/user-guides/integration-services/saas)のセットアップが完了しました。
+- [Commerce Services Connector](https://experienceleague.adobe.com/en/docs/commerce/user-guides/integration-services/saas)のセットアップが完了しました。
 - PayPal アカウントは、グローバル（デフォルト設定）スコープで接続されます。
 
 これは、次のフィールドがデフォルトのスコープに入力されていることを確認することで確認できます。
@@ -57,11 +61,11 @@ web サイトレベルのオンボーディングは、ストアが以下の要�
 - [!UICONTROL Payment Services Production ID]
 - [!UICONTROL PayPal Merchant ID]
 
-これらのフィールドが空の場合は、最初に[&#x200B; グローバルオンボーディングを完了](configure-admin.md)する必要があります。 前提条件を完了するまで、**[!UICONTROL Connect different account]** ボタンは無効になります。
+これらのフィールドが空の場合は、最初に[ グローバルオンボーディングを完了](configure-admin.md)する必要があります。 前提条件を完了するまで、**[!UICONTROL Connect different account]** ボタンは無効になります。
 
 ## web サイトレベルの接続を開始
 
-1. _管理者_ サイドバーで、**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**>**[!UICONTROL Sales]**&#x200B;に移動し、**[!UICONTROL Payment Methods]**&#x200B;を選択します。
+1. _管理者_ サイドバーで、**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**>**[!UICONTROL Sales]**に移動し、**[!UICONTROL Payment Methods]**を選択します。
 1. 左上隅の範囲セレクターで、オンボーディングする&#x200B;**[!UICONTROL Default Config]**&#x200B;から&#x200B;**[!UICONTROL Website]**&#x200B;に切り替えます。
 1. **[!UICONTROL Connect different account]**&#x200B;をクリックします。
 
@@ -71,7 +75,7 @@ web サイトレベルのオンボーディングは、ストアが以下の要�
 
 ポップアップウィンドウが開きます。
 
-1. ドロップダウンから&#x200B;**[!UICONTROL Country]**&#x200B;を選択します。
+1. ドロップダウンから&#x200B;**[!UICONTROL Country]**&#x200B;をSelectします。
 1. オンボーディングの種類を選択：**[!UICONTROL Basic]**&#x200B;または&#x200B;**[!UICONTROL Advanced]**。
 1. **[!UICONTROL Next]**&#x200B;をクリックします。
 

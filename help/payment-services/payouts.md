@@ -8,6 +8,12 @@ feature: Payments, Checkout, Paas, Saas
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -23,7 +29,7 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
 source-wordcount: '1356'
 ht-degree: 0%
@@ -34,7 +40,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->以下の支払いビューは、クラウドおよびオンプレミスのAdobe Commerceの[!DNL Payment Services] **[!UICONTROL Home]**&#x200B;から利用できます。 [!DNL Adobe Commerce as a Cloud Service]または[!DNL Adobe Commerce Optimizer]の[!DNL Payment Services] ダッシュボードには表示されません。[[!DNL Payment Services]  ホーム &#x200B;](payments-home.md)を参照してください。
+>以下の支払いビューは、クラウドおよびオンプレミスのAdobe Commerceの[!DNL Payment Services] **[!UICONTROL Home]**&#x200B;から利用できます。 [!DNL Adobe Commerce as a Cloud Service]または[!DNL Adobe Commerce Optimizer]の[!DNL Payment Services] ダッシュボードには表示されません。[[!DNL Payment Services]  ホーム ](payments-home.md)を参照してください。
 
 すべての支払いに関する詳細な情報を確認できる、2つの利用可能な支払いレポートビューがあります。
 
@@ -43,11 +49,11 @@ ht-degree: 0%
 
 支払いビューには、支払い金額、処理済み数量、財務の調整に関するトランザクションレベルの詳細なレポートなど、包括的な支払い情報が一目でわかります。
 
-既存の会計または注文管理ソフトウェアで使用するために、.csv ファイル形式で[支払いトランザクション &#x200B;](#download-transactions)をダウンロードできます。
+既存の会計または注文管理ソフトウェアで使用するために、.csv ファイル形式で[支払いトランザクション ](#download-transactions)をダウンロードできます。
 
 >[!NOTE]
 >
->支払いレポートには、取り込まれた注文のみが表示されます（支払いアクションは[`Authorize and Capture`](production.md#set-payment-services-as-payment-method)に設定されています）。または[は`Invoiced`](https://experienceleague.adobe.com/ja/docs/commerce-admin/stores-sales/order-management/invoices#create-an-invoice)としてマークされています。
+>支払いレポートには、取り込まれた注文のみが表示されます（支払いアクションは[`Authorize and Capture`](production.md#set-payment-services-as-payment-method)に設定されています）。または[は`Invoiced`](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/invoices#create-an-invoice)としてマークされています。
 
 ## 支払いデータのビジュアライゼーションビュー
 
@@ -89,7 +95,7 @@ _管理者_ サイドバーで、**[!UICONTROL Sales]** > **[!UICONTROL Payment 
 
 支払いレポート ビューは、支払いサービスの「支払い」ビューで使用できます。 ストアの支払いに関するすべての利用可能な情報が含まれます。
 
-_管理者_ サイドバーで、**[!UICONTROL Sales]** > **[!UICONTROL Payment Services]** > _[!UICONTROL Payouts]_>**[!UICONTROL View Report]**&#x200B;に移動して、詳細な表形式の支払いレポート表示を確認します。
+_管理者_ サイドバーで、**[!UICONTROL Sales]** > **[!UICONTROL Payment Services]** > _[!UICONTROL Payouts]_>**[!UICONTROL View Report]**に移動して、詳細な表形式の支払いレポート表示を確認します。
 
 ![管理者](assets/payouts-report-new.png){width="800" zoomable="yes"}の支払いトランザクション
 
@@ -97,29 +103,29 @@ _管理者_ サイドバーで、**[!UICONTROL Sales]** > **[!UICONTROL Payment 
 
 このレポートでは、リンクされたCommerceの注文および取引ID、取引金額、取引ごとの支払い方法などを確認できます。
 
-既存の会計または注文管理ソフトウェアで使用するために、.csv ファイル形式で[支払いトランザクション &#x200B;](#download-transactions)をダウンロードできます。
+既存の会計または注文管理ソフトウェアで使用するために、.csv ファイル形式で[支払いトランザクション ](#download-transactions)をダウンロードできます。
 
 >[!NOTE]
 >
 >このテーブルに表示されるデータは、デフォルトで`TRANS DATE`を使用して降順（`DESC`）で並べ替えられます。 `TRANS DATE`は、トランザクションが開始された日時です。
 
-### データソースを選択
+### Select データソース
 
 支払いレポート ビューで、レポート結果を表示するデータソース（**[!UICONTROL Live]**&#x200B;または&#x200B;**[!UICONTROL Sandbox]**）を選択できます。
 
-![&#x200B; データソースの選択](assets/datasource.png){width="300" zoomable="yes"}
+![ データソースの選択](assets/datasource.png){width="300" zoomable="yes"}
 
-_[!UICONTROL Live]_&#x200B;が選択したデータソースである場合、実稼動モードのストアのレポート情報を確認できます。_[!UICONTROL Sandbox]_&#x200B;が選択したデータソースの場合、レポート情報ストアはサンドボックスモードで表示されます。
+_[!UICONTROL Live]_が選択したデータソースである場合、実稼動モードのストアのレポート情報を確認できます。_[!UICONTROL Sandbox]_&#x200B;が選択したデータソースの場合、レポート情報ストアはサンドボックスモードで表示されます。
 
 データソースの選択は次のように機能します。
 
-* ライブモードのストアがない場合、データソースの選択はデフォルトで&#x200B;_[!UICONTROL Sandbox]_&#x200B;になります。
-* ライブモードでストア（1つまたは複数）がある場合、データソースの選択はデフォルトで&#x200B;_[!UICONTROL Live]_&#x200B;になります。
+* ライブモードのストアがない場合、データソースの選択はデフォルトで&#x200B;_[!UICONTROL Sandbox]_になります。
+* ライブモードでストア（1つまたは複数）がある場合、データソースの選択はデフォルトで&#x200B;_[!UICONTROL Live]_になります。
 * レポートの書き出しは、常にデータソースの選択を尊重します。
 
 注文支払い状況レポートのデータソースを選択するには：
 
-1. _管理者_ サイドバーで、**[!UICONTROL Sales]** > **[!UICONTROL Payment Services]** > _[!UICONTROL Payouts]_>**[!UICONTROL View Report]**&#x200B;に移動します。
+1. _管理者_ サイドバーで、**[!UICONTROL Sales]** > **[!UICONTROL Payment Services]** > _[!UICONTROL Payouts]_>**[!UICONTROL View Report]**に移動します。
 1. **[!UICONTROL Data source]**&#x200B;をクリックし、**[!UICONTROL Live]**&#x200B;または&#x200B;**[!UICONTROL Sandbox]**&#x200B;を選択します。
 
    選択したデータソースに基づいて、レポート結果が再生成されます。
@@ -130,14 +136,14 @@ _[!UICONTROL Live]_&#x200B;が選択したデータソースである場合、�
 
 検索で返される行数、またはデフォルトの30日間のトランザクションに表示される行数は、支払い表示グリッドの上にトランザクション日付カレンダーセレクターフィルターと共に表示されます。
 
-左右にスクロールして、取引日、参照ID、請求書番号、支払い方法の詳細など、日次レポートの各支払い取引[&#128279;](#column-descriptions)に関する情報を表示します。
+左右にスクロールして、取引日、参照ID、請求書番号、支払い方法の詳細など、日次レポートの各支払い取引](#column-descriptions)に関する[情報を表示します。
 
 #### トランザクション期間のカスタマイズ
 
 支払いレポート表示では、特定の日付を入力するか、日付選択から日付範囲を選択することで、表示する支払い取引の期間をカスタマイズできます。
 
-1. _管理者_ サイドバーで、**[!UICONTROL Sales]** > **[!UICONTROL Payment Services]** > _[!UICONTROL Payouts]_>**[!UICONTROL View Report]**&#x200B;に移動します。
-1. _[!UICONTROL Transaction dates]_&#x200B;カレンダーセレクターフィルターをクリックします。
+1. _管理者_ サイドバーで、**[!UICONTROL Sales]** > **[!UICONTROL Payment Services]** > _[!UICONTROL Payouts]_>**[!UICONTROL View Report]**に移動します。
+1. _[!UICONTROL Transaction dates]_カレンダーセレクターフィルターをクリックします。
 1. 該当する日付範囲を選択します。
 1. 指定した日付の支払い状況をグリッドで表示します。
 
@@ -145,8 +151,8 @@ _[!UICONTROL Live]_&#x200B;が選択したデータソースである場合、�
 
 支払いレポート ビューには、デフォルトで使用可能な情報の列が表示されます。 ただし、レポートに表示する列はカスタマイズできます。
 
-1. _管理者_ サイドバーで、**[!UICONTROL Sales]** > **[!UICONTROL [!DNL Payment Services]]** > _[!UICONTROL Payouts]_>**[!UICONTROL View Report]**&#x200B;に移動します。
-1. _列設定_ アイコン （![列設定アイコン &#x200B;](assets/column-settings.png){width="20" zoomable="yes"}）をクリックします。
+1. _管理者_ サイドバーで、**[!UICONTROL Sales]** > **[!UICONTROL [!DNL Payment Services]]** > _[!UICONTROL Payouts]_>**[!UICONTROL View Report]**に移動します。
+1. _列設定_ アイコン （![列設定アイコン ](assets/column-settings.png){width="20" zoomable="yes"}）をクリックします。
 1. レポートに表示する列をカスタマイズするには、リストの列をオンまたはオフにします。
 
    支払いレポート ビューには、列の設定メニューで行った変更がすぐに表示されます。 列の環境設定は保存され、レポートビューから移動しても有効のままになります。
@@ -155,9 +161,9 @@ _[!UICONTROL Live]_&#x200B;が選択したデータソースである場合、�
 
 支払い表示グリッドに表示されるすべてのトランザクションを含む.csv ファイルをダウンロードできます。
 
-1. _管理者_ サイドバーで、**[!UICONTROL Sales]** > **[!UICONTROL Payment Services]** > _[!UICONTROL Payouts]_>**[!UICONTROL View Report]**&#x200B;に移動します。
-1. [&#x200B; トランザクションの日付範囲の期間をカスタマイズ &#x200B;](#customize-transactions-timeframe)。
-1. _ダウンロード_ （![&#x200B; ダウンロードアイコン &#x200B;](assets/icon-download.png){width="20" zoomable="yes"}）アイコンをクリックします。
+1. _管理者_ サイドバーで、**[!UICONTROL Sales]** > **[!UICONTROL Payment Services]** > _[!UICONTROL Payouts]_>**[!UICONTROL View Report]**に移動します。
+1. [ トランザクションの日付範囲の期間をカスタマイズ ](#customize-transactions-timeframe)。
+1. _ダウンロード_ （![ ダウンロードアイコン ](assets/icon-download.png){width="20" zoomable="yes"}）アイコンをクリックします。
 
 支払いトランザクションは.csv形式でダウンロードされます。
 
@@ -175,7 +181,7 @@ _[!UICONTROL Live]_&#x200B;が選択したデータソースである場合、�
 | [!UICONTROL Code] | クレジット （*CR*）またはデビット （*DR*）を示すトランザクション コード |
 | [!UICONTROL Reference ID] | このイベントに関連する元のトランザクション ID |
 | [!UICONTROL Invoice] | トランザクションの請求書ID （注文ごとに1つ） |
-| [!UICONTROL Commerce order] | Commerce注文ID <br> <br>関連する[注文情報](https://experienceleague.adobe.com/ja/docs/commerce-admin/stores-sales/order-management/orders/orders)を表示するには、IDをクリックします。 |
+| [!UICONTROL Commerce order] | Commerce注文ID <br> <br>関連する[注文情報](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/orders/orders)を表示するには、IDをクリックします。 |
 | [!UICONTROL Commerce trans] | Commerce トランザクション ID |
 | [!UICONTROL Pay method] | クレジットカードの種類（*[!UICONTROL BANK]*、*[!UICONTROL PAYPAL]*、*[!UICONTROL CREDIT_CARD]*）および関連するカードプロバイダー（*Visa*&#x200B;または&#x200B;*MasterCard*&#x200B;など） |
 | [!UICONTROL TRANS AMT] | トランザクションの金額 |

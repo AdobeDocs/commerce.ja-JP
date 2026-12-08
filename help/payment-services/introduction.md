@@ -9,6 +9,12 @@ TQID: 'https://experienceleague.adobe.com/0jiNXLUWzekxm4ajhgs0VLUCmVDMdn6OE1m07T
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: c1256247-af4b-46d8-9dca-0c654ecfa157
     internal-label: Order Management System
@@ -31,16 +37,16 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
-source-wordcount: '338'
+source-wordcount: '323'
 ht-degree: 0%
 ---
 # [!DNL Payment Services]の概要
 
 Adobe CommerceおよびMagento Open Sourceの[!DNL Payment Services]は、Commerce web サイトに堅牢で安全な決済処理を提供するための、サンドボックステストやシンプルなセットアップなど、すぐに使えるセルフサービスソリューションです。
 
-小規模な企業、中規模の企業、大企業のいずれであっても、この決済ソリューションは、運用上のオーバーヘッドを削減し、売上を高め、買い物客全体を向上させるための便利なツールを提供します。 [!DNL Payment Services]は、バージョン 2.4.7以降、[!DNL Adobe Commerce]ですぐに利用できます。
+この決済ソリューションは、あらゆる規模の企業において、業務上の間接費の削減、売上の増加、買い物客の体験の向上に役立ちます。 [!DNL Payment Services]は、[!DNL Adobe Commerce] 2.4.7以降でプリインストールされています。
 
 >[!BEGINSHADEBOX]
 
@@ -60,20 +66,22 @@ Adobe CommerceおよびMagento Open Sourceの[!DNL Payment Services]は、Commer
 
 ## 機能
 
-Commerceの質の高い体験に対する需要は高く、それを実現するには、決済プロセスの統合が不可欠です。 [!DNL Payment Services]は、決済や返金から支払いの受け取りまで、すべてをカバーするオンラインチェックアウトのワンストップショップです。 また、バイヤーに最適なジャーニーを構築するために必要なinsightとコントロールを提供する強力なツールも備えています。
+Commerceの質の高い体験に対する需要は高く、それを実現するには、決済プロセスの統合が不可欠です。 [!DNL Payment Services]は、決済や返金から支払いの受け取りまで、すべてをカバーするオンラインチェックアウト向けの包括的なソリューションです。 また、バイヤーに最適なジャーニーを構築するために必要なinsightとコントロールを提供する強力なツールも備えています。
 
 [!DNL Payment Services]件のオファー：
 
-1. **[支払いオプション](payments-options.md)** - デビットカードやクレジットカードのフィールド、デジタルウォレット、PayPalの製品やサービスなど、複数の支払いオプションを使用して、ストア（またはマルチストア）のお客様が利用できる方法をカスタマイズします。
+1. **[支払いオプション](payments-options.md)** - デビットカードやクレジットカード、デジタルウォレット、PayPalなど、複数の支払いオプションを使用して、顧客が利用できる支払い方法をカスタマイズできます。
 
-1. **効率的なチェックアウトエクスペリエンス**：迅速でシンプルなチェックアウトの妨げになるものを取り除き、[&#x200B; カードヴォールティング &#x200B;](vaulting.md)でロイヤルティの高い顧客を作成します。
+1. **効率的なチェックアウトエクスペリエンス**：迅速でシンプルなチェックアウトの妨げになるものを取り除き、[ カードヴォールティング ](vaulting.md)でロイヤルティの高い顧客を作成します。
 
 1. **カスタマイズされたチェックアウトフロー**- コマースジャーニーのさまざまな段階でチェックアウトオプションを提供し、購入プロセスにおけるフリクションを減らし、コンバージョン率を高めることができます。
 
+1. **Hyvä互換性** – 専用の互換性モジュールを使用して、[!DNL Payment Services]を[Hyvä テーマ ](hyva-themes.md)および[Hyvä チェックアウト ](hyva-checkout.md)と共に使用します。
+
 1. **[GraphQLとのヘッドレス互換性](https://developer.adobe.com/commerce/webapi/graphql/payment-services-extension/)**：マーチャントには、フロントエンド開発用のRESTおよびSOAP web APIの代替手段があります。
 
-1. **財務報告** - [支払いの詳細](order-payment-status.md)を注文と同期することで、処理済み数量、支払い残高、[支払い](payouts.md)、詳細な[&#x200B; トランザクションレベルのレポート &#x200B;](reporting.md)に対する完全な透明性を取得し、財務調整とトランザクションの可視性を最大限に高めます。
+1. **財務報告** - [支払いの詳細](order-payment-status.md)を注文と同期することで、処理済み数量、支払い残高、[支払い](payouts.md)、詳細な[ トランザクションレベルのレポート ](reporting.md)に対する完全な透明性を取得し、財務調整とトランザクションの可視性を最大限に高めます。
 
 >[!NOTE]
 >
-> ここに記載されている機能の一部は、お客様の市場ではまだ利用できない場合があります。 詳しくは、[互換性](compatibility.md#standard-vs-advanced-payment-services-experience)を参照してください。
+> ここに記載されている機能の中には、お使いの市場ではまだ利用できないものもあります。 詳しくは、[互換性](compatibility.md#standard-vs-advanced-payment-services-experience)を参照してください。

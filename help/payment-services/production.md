@@ -6,6 +6,12 @@ feature: Payments, Checkout, Configuration, Install, Paas, Saas
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -26,32 +32,32 @@ role_v2:
     internal-label: Leader
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: d2bcc58f34af50f26d4a4f082e5b3fc30089ab58
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
 source-wordcount: '1110'
 ht-degree: 0%
 ---
 # 実稼動用に[!DNL Payment Services]を有効にする
 
-このトピックの手順に従って、サービスを実稼動環境に入れ、[&#x200B; オンボーディングプロセス &#x200B;](onboard.md)を完了できます。次の手順を実行します。
+このトピックの手順に従って、サービスを実稼動環境に入れ、[ オンボーディングプロセス ](onboard.md)を完了できます。次の手順を実行します。
 
-* [!BADGE PaaSのみ]{type=Informative tooltip="Cloud プロジェクト上のAdobe Commerce（Adobeで管理されるPaaS インフラストラクチャ）にのみ適用されます。"} [決済サービス拡張機能をインストール &#x200B;](install.md)
-* [!BADGE PaaSのみ]{type=Informative tooltip="Cloud プロジェクト上のAdobe Commerce（Adobeで管理されるPaaS インフラストラクチャ）にのみ適用されます。"} [&#x200B; インスタンスの設定と接続](connect.md)
-* [&#x200B; サンドボックスを設定](sandbox.md)して[&#x200B; テスト &#x200B;](test-validate.md)します
+* [!BADGE PaaSのみ]{type=Informative tooltip="Cloud プロジェクト上のAdobe Commerce（Adobeで管理されるPaaS インフラストラクチャ）にのみ適用されます。"} [決済サービス拡張機能をインストール ](install.md)
+* [!BADGE PaaSのみ]{type=Informative tooltip="Cloud プロジェクト上のAdobe Commerce（Adobeで管理されるPaaS インフラストラクチャ）にのみ適用されます。"} [ インスタンスの設定と接続](connect.md)
+* [ サンドボックスを設定](sandbox.md)して[ テスト ](test-validate.md)します
 
 ## [!DNL Payment Services]を支払方法として設定
 
-[Commerce サービス &#x200B;](connect.md#configure-commerce-services)を設定し、[&#x200B; サンドボックステスト &#x200B;](sandbox.md#sandbox-onboarding)または[&#x200B; ライブ支払い](#enable-live-payments)のいずれかを有効にした後、支払い方法として[!DNL Payment Services]を設定する必要があります。
+[Commerce サービス ](connect.md#configure-commerce-services)を設定し、[ サンドボックステスト ](sandbox.md#sandbox-onboarding)または[ ライブ支払い](#enable-live-payments)のいずれかを有効にした後、支払い方法として[!DNL Payment Services]を設定する必要があります。
 
 1. _管理者_ サイドバーで、**[!UICONTROL Sales]** > **[!UICONTROL Payment Services]**&#x200B;に移動します。
 1. **[!UICONTROL Enable Payment Services]**&#x200B;をクリックします。
 
    このオプションは、1つ以上のWeb サイトの支払い方法として[!DNL Payment Services]をまだ設定していない場合に表示されます。
 
-   関連するオプションが展開されたホームビューの設定領域（**[!UICONTROL Sales]** > **[!UICONTROL Payment Services]** > _[!UICONTROL Settings]_）に移動します。ここで、[!DNL Payment Services] オプションを[支払い方法](https://experienceleague.adobe.com/ja/docs/commerce-admin/config/sales/payment-methods/payment-methods){target="_blank"}として有効にできます。
+   関連するオプションが展開されたホームビューの設定領域（**[!UICONTROL Sales]** > **[!UICONTROL Payment Services]** > _[!UICONTROL Settings]_）に移動します。ここで、[!DNL Payment Services] オプションを[支払い方法](https://experienceleague.adobe.com/en/docs/commerce-admin/config/sales/payment-methods/payment-methods){target="_blank"}として有効にできます。
 
-1. _[!UICONTROL General Configuration]_&#x200B;で、**[!UICONTROL Enable]**&#x200B;を`Yes`に設定します。
-1. _[!UICONTROL Credit Card Fields]_&#x200B;と_[!UICONTROL PayPal payment buttons]_&#x200B;の&#x200B;**[!UICONTROL Payment Action]**&#x200B;を次のいずれかに設定します。
+1. _[!UICONTROL General Configuration]_で、**[!UICONTROL Enable]**を`Yes`に設定します。
+1. _[!UICONTROL Credit Card Fields]_と_[!UICONTROL PayPal payment buttons]_&#x200B;の&#x200B;**[!UICONTROL Payment Action]**&#x200B;を次のいずれかに設定します。
 
    | 設定 | 説明 |
    |---|---|
@@ -62,11 +68,11 @@ ht-degree: 0%
    >
    >[!DNL Payment Services]は部分的なキャプチャをサポートしています。 加盟店は、注文の一部を部分的に受け取ることができます。 例えば、各アイテムを個別にキャプチャすることも、現在のアイテムと後のアイテムを個別にキャプチャすることもできます。
 
-   PayPal オーバーキャプチャ契約を持つ対象となるマーチャントは、[!DNL Payment Services] 2.17.0以降で[&#x200B; オーバーキャプチャ &#x200B;](over-capture.md)を有効にすることもできます。 オーバーキャプチャでは、**[!UICONTROL Payment Action]**&#x200B;を`Authorize`に設定する必要があります。キャプチャは後で請求時に実行されます。
+   PayPal オーバーキャプチャ契約を持つ対象となるマーチャントは、[!DNL Payment Services] 2.17.0以降で[ オーバーキャプチャ ](over-capture.md)を有効にすることもできます。 オーバーキャプチャでは、**[!UICONTROL Payment Action]**&#x200B;を`Authorize`に設定する必要があります。キャプチャは後で請求時に実行されます。
 
 1. **[!UICONTROL Save]**&#x200B;をクリックします。
 1. **[!UICONTROL Go to Payment Services]**&#x200B;をクリックして、[!DNL Payment Services] ホームに戻ります。
-1. [&#x200B; キャッシュをクリア &#x200B;](https://experienceleague.adobe.com/ja/docs/commerce-admin/systems/tools/cache-management)。
+1. [ キャッシュをクリア ](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/tools/cache-management)。
 
    設定を変更するたびに消去を実行する必要があります。
 
@@ -76,14 +82,14 @@ ht-degree: 0%
 
 店舗で決済サービスを利用できるようにするための次のステップは、ライブオンボーディングを完了することです。
 
-決済サービスでは、お客様が運営する国と希望する支払い体験に応じて、[**Advanced** （完全サポート）および&#x200B;**Standard** （Express Checkout）の支払いオプション &#x200B;](../payment-services/payments-options.md#standard-vs-advanced-payments-experience)とオンボーディングフローを提供しています。
+決済サービスでは、お客様が運営する国と希望する支払い体験に応じて、[**Advanced** （完全サポート）および&#x200B;**Standard** （Express Checkout）の支払いオプション ](../payment-services/payments-options.md#standard-vs-advanced-payments-experience)とオンボーディングフローを提供しています。
 
 1. _管理者_ サイドバーで、**[!UICONTROL Sales]** > **[!UICONTROL Payment Services]**&#x200B;に移動します。
 1. **[!UICONTROL Live onboarding]**&#x200B;をクリックします。
 
    このオプションは、[!DNL Payment Services]のライブオンボーディングをまだ完了していない場合に表示されます。
 
-1. _国を選択_ モーダルで、使用している国を選択します。
+1. 「_Selectお住まいの国_ モーダル」で、お住まいの国を選択します。
 
    決済サービスは、現在[5か国](compatibility.md#compatibility.md#standard-vs-advanced-payment-services-experience)のすべての支払いオプションを完全にサポートしています。 決済サービスは、国リストに表示されているその他すべての国に対して、Express Checkout機能（支払いオプションのサブセット）を提供します。
 
@@ -112,7 +118,7 @@ ht-degree: 0%
 
 ### 標準オンボーディング
 
-この標準オンボーディングフローは、[Express チェックアウトサポート &#x200B;](compatibility.md#accepted-credit-cards-and-currencies)のみが提供されている利用可能な国のマーチャントに対して利用できます。
+この標準オンボーディングフローは、[Express チェックアウトサポート ](compatibility.md#accepted-credit-cards-and-currencies)のみが提供されている利用可能な国のマーチャントに対して利用できます。
 
 国を選択した後：
 
@@ -122,13 +128,13 @@ ht-degree: 0%
 
 >[!IMPORTANT]
 >
->[Appleの支払いフィールドとクレジットカードのフィールド &#x200B;](../payment-services/payments-options.md)は、**標準オンボーディング**&#x200B;では使用できません。
+>[Appleの支払いフィールドとクレジットカードのフィールド ](../payment-services/payments-options.md)は、**標準オンボーディング**&#x200B;では使用できません。
 
 ## メールアドレスを確認
 
 1. 管理者サイドバーで、**[!UICONTROL Sales]** > **[!UICONTROL Payment Services]**&#x200B;に移動します
 
-   _[!UICONTROL Live onboarding]_&#x200B;ボタンが表示されなくなり、「[!UICONTROL Live payments pending]」テキストボックスが表示されます。
+   _[!UICONTROL Live onboarding]_ボタンが表示されなくなり、「[!UICONTROL Live payments pending]」テキストボックスが表示されます。
 
    このテキストボックスでは、オンボーディングを完了するために、PayPalでメールアドレスを確認するように求められる場合もあります。
 
@@ -154,7 +160,7 @@ ht-degree: 0%
 1. フォームに記入してください。
 1. 営業担当者からご連絡させていただきます。
 
-または、[business.adobe.com](https://business.adobe.com/jp/resources/payment-services.html)でAdobeから支払い資格をリクエストすることもできます。
+または、[business.adobe.com](https://business.adobe.com/resources/payment-services.html)でAdobeから支払い資格をリクエストすることもできます。
 
 >[!IMPORTANT]
 >
@@ -165,10 +171,10 @@ ht-degree: 0%
 [!DNL Payment Services] _販売者ID_&#x200B;を取得：
 
 1. _管理者_ サイドバーで、**[!UICONTROL Sales]** > **[!UICONTROL Payment Services]**&#x200B;に移動します。
-1. ホーム ビューで、**[!UICONTROL Settings]**&#x200B;をクリックします。 詳しくは、[&#x200B; ホーム &#x200B;](payments-home.md)を参照してください。
-1. 必要な&#x200B;_Merchant ID_&#x200B;を選択し、営業担当者に送信します。営業担当者は、適切な価格帯を設定します。
+1. ホーム ビューで、**[!UICONTROL Settings]**&#x200B;をクリックします。 詳しくは、[ ホーム ](payments-home.md)を参照してください。
+1. 必要な&#x200B;_Merchant ID_&#x200B;をSelectして営業担当者に送信し、営業担当者が適切な価格帯を設定します。
 
-支払いトランザクションについて詳しくは、[&#x200B; レベル 2およびレベル 3の処理](levels-card-payment-transactions.md)を参照してください。
+支払いトランザクションについて詳しくは、[ レベル 2およびレベル 3の処理](levels-card-payment-transactions.md)を参照してください。
 
 ## ライブ決済を有効にする
 
@@ -177,10 +183,10 @@ _実稼動用マーチャント ID_&#x200B;が自動生成され、[設定](conf
 ライブ決済を有効にする：
 
 1. _管理者_ サイドバーで、**[!UICONTROL Sales]** > **[!UICONTROL Payment Services]**&#x200B;に移動します。
-1. ホームで、ページの右上にある「**[!UICONTROL Settings]**」をクリックします。 詳しくは、[&#x200B; ホーム &#x200B;](payments-home.md)を参照してください。
-1. _[!UICONTROL General Configuration]_&#x200B;セクションで、**[!UICONTROL Payment mode]**&#x200B;を`Production`に設定します。
+1. ホームで、ページの右上にある「**[!UICONTROL Settings]**」をクリックします。 詳しくは、[ ホーム ](payments-home.md)を参照してください。
+1. _[!UICONTROL General Configuration]_セクションで、**[!UICONTROL Payment mode]**を`Production`に設定します。
 1. **[!UICONTROL Save]**&#x200B;をクリックします。
-1. [&#x200B; キャッシュをクリア &#x200B;](https://experienceleague.adobe.com/ja/docs/commerce-admin/systems/tools/cache-management){target="_blank"}。
+1. [ キャッシュをクリア ](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/tools/cache-management){target="_blank"}。
 
    >[!IMPORTANT]
    >
@@ -198,4 +204,4 @@ _実稼動用マーチャント ID_&#x200B;が自動生成され、[設定](conf
 
 この機能を買い物客に公開する前に、実際のクレジットカードや銀行を使用して、実稼動環境で支払いをテストすることを強くお勧めします。
 
-詳しくは、[&#x200B; テストと検証](test-validate.md)を参照してください。
+詳しくは、[ テストと検証](test-validate.md)を参照してください。
