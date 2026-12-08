@@ -178,9 +178,9 @@ _[!UICONTROL Live]_&#x200B;が選択したデータソースである場合は�
 
 | 列 | 説明 |
 | ------------ | -------------------- |
-| [!UICONTROL Order ID] | Commerce注文ID （成功したトランザクションの値のみを含み、拒否されたトランザクションの場合は空です） <br> <br>関連する[注文情報](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/orders/orders){target="_blank"}を表示するには、IDをクリックします。 |
+| [!UICONTROL Order ID] | Commerce注文ID （成功したトランザクションの値のみを含み、拒否されたトランザクションの場合は空です） <br> <br>関連する[注文情報](https://experienceleague.adobe.com/ja/docs/commerce-admin/stores-sales/order-management/orders/orders){target="_blank"}を表示するには、IDをクリックします。 |
 | [!UICONTROL PayPal Transaction ID] | 支払いプロバイダーが提供するトランザクション ID。成功したトランザクションの値のみを含み、拒否されたトランザクションのダッシュを含みます。 このIDをクリックして、PayPal トランザクションの詳細ページにアクセスできます。 |
-| [!UICONTROL Customer ID] | 注文<br>のCommerceのお客様ID 詳細については、<br>お客様の情報[&#x200B; トピック &#x200B;](https://experienceleague.adobe.com/en/docs/commerce-admin/customers/customer-accounts/account-create){target="_blank"}を参照してください。 |
+| [!UICONTROL Customer ID] | 注文<br>のCommerceのお客様ID 詳細については、<br>お客様の情報[&#x200B; トピック &#x200B;](https://experienceleague.adobe.com/ja/docs/commerce-admin/customers/customer-accounts/account-create){target="_blank"}を参照してください。 |
 | [!UICONTROL Transaction Date] | トランザクション日のタイムスタンプ |
 | [!UICONTROL Payment Method] | ブランドとカードの種類に関する情報を含むトランザクションに使用される支払いの種類。 詳しくは、[&#x200B; カードタイプ &#x200B;](https://developer.paypal.com/api/orders/v2/definitions/card_type)を参照してください。Payment Services バージョン 1.6.0以降で利用可能です |
 | [!UICONTROL Payment Detail] | トランザクションに使用される支払いタイプに関する追加情報を提供します（使用可能な場合）。 |

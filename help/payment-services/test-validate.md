@@ -44,7 +44,7 @@ ht-degree: 0%
 1. [&#x200B; クレジットカードのフィールド &#x200B;](payments-options.md#credit-card-fields)または[PayPal支払いボタン &#x200B;](payments-options.md#paypal-payment-buttons)のいずれかを使用して、ストアから正常にチェックアウトを完了します。 偽造クレジットカードをテストに使用する方法について詳しくは、[資格情報のテスト &#x200B;](#testing-credentials)を参照してください。
 1. 完了した注文をキャプチャ （支払いアクションが[に設定されている場合：`Authorize and Capture`](production.md#set-payment-services-as-payment-method)）、[払い戻し](refunds.md)、または[void](voids.md)。
 
-支払いアクションが`Authorize and Capture`ではなく`Authorize`に設定されている場合は、注文の請求書[&#128279;](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/invoices#create-an-invoice){target="_blank"}を作成することもできます。
+支払いアクションが`Authorize and Capture`ではなく`Authorize`に設定されている場合は、注文の請求書[&#128279;](https://experienceleague.adobe.com/ja/docs/commerce-admin/stores-sales/order-management/invoices#create-an-invoice){target="_blank"}を作成することもできます。
 
 1. 24 ～ 48時間以内に、[支払いレポート &#x200B;](payouts.md)でトランザクションおよびその他の情報を表示します。
 
