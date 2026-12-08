@@ -10,7 +10,7 @@ ht-degree: 0%
 
 # ストアフロントイベント開発者ドキュメント
 
-Adobe Commerce ドキュメントの[Adobe Commerce ストアフロント イベントガイド ](https://developer.adobe.com/commerce/services/shared-services/storefront-events/)では、Adobe Developer ストアフロントで買い物客とのやり取りから行動データを収集する方法について説明しています。 これらの開発者リソースを使用して、[!DNL Live Search]のイベント収集を実装および検証します。
+Adobe Commerce ドキュメントの[Adobe Commerce ストアフロント イベントガイド &#x200B;](https://developer.adobe.com/commerce/services/shared-services/storefront-events/)では、Adobe Developer ストアフロントで買い物客とのやり取りから行動データを収集する方法について説明しています。 これらの開発者リソースを使用して、[!DNL Live Search]のイベント収集を実装および検証します。
 
 このドキュメントでは、次の内容について説明します。
 
@@ -21,4 +21,4 @@ Adobe Commerce ドキュメントの[Adobe Commerce ストアフロント イベ
 
 これらのリソースでは、複数のAdobe Commerce サービスで共有されるストアフロントイベントについて説明します。
 
-[!DNL Live Search] ワークスペースのデータ収集ガイダンスについては、[ データ収集](./workspace.md#data-collection)を参照してください。
+[!DNL Live Search] ワークスペースのデータ収集ガイダンスについては、[&#x200B; データ収集](./workspace.md#data-collection)を参照してください。
