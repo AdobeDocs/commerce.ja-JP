@@ -1,6 +1,6 @@
 ---
 title: SaaS データ書き出しとデータの同期
-description: ' [!DNL SaaS Data Export] 様が、Adobe Commerce インスタンスと接続されたCommerce サービスとの間でデータを収集および同期する方法について説明します。'
+description: '[!DNL SaaS Data Export]が、Adobe Commerce インスタンスと接続されたCommerce サービス間でデータを収集して同期する方法について説明します。'
 autotag-review: '2026-06-17T15:08:59.000Z'
 role: Admin, Developer
 exl-id: 2ca7c92a-fb52-4055-ae16-11e99b38d161
@@ -37,11 +37,9 @@ topic_v2:
     internal-label: Data management
 source-git-commit: c09c161ca293b14918bd1ea3248978c12190584c
 workflow-type: tm+mt
-source-wordcount: 921
+source-wordcount: '922'
 ht-degree: 0%
-
 ---
-
 # SaaS データ書き出しとデータの同期
 
 カタログサービス、ライブサーチ、製品レコメンデーションなどのデータ書き出しを必要とする[!DNL Adobe Commerce] サービスをインストールすると、データ収集と同期プロセスを管理するために、SaaS データ書き出しモジュールのコレクションがインストールされます。
@@ -54,7 +52,7 @@ Adobe Commerce![&#128279;](assets/data-export-flow.png){width="900" zoomable="ye
 
 [!DNL Adobe Commerce]でカタログデータが変更されると、同期はこれらのステージを移動します。
 
-1. **エンティティの変更の検出** - MagentoのMview システムは、購読されたデータベース テーブル （例：`catalog_product_entity`）の行の変更を検出し、変更ログ テーブルにエントリを書き込みます。
+1. **エンティティ変更検出** - MagentoのMview システムは、購読されたデータベーステーブル（例：`catalog_product_entity`）の行の変更を検出し、変更ログテーブルにエントリを書き込みます。
 1. **フィードのインデックス作成** - フィードのインデクサーは、変更ログを読み取り、ソーステーブルからエンティティ データを読み込み、フィード アイテムをアセンブリします。
 1. **データの収集と変換** - フィード スキーマ [`et_schema.xml`](extensibility-and-customizations.md#feed-schema-overview)に登録されているプロバイダーは、フィールド データを収集します。
 1. **ハッシュ重複排除** - フィード項目ごとにコンテンツハッシュが計算されます。 前回の書き出しからハッシュが変更されていない項目はスキップされるので、変更されたデータのみが送信されます。
