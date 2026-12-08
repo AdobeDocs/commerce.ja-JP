@@ -46,7 +46,7 @@ ht-degree: 1%
 
 互換モジュールをインストールする前に：
 
-* [ インストール  [!DNL Payment Services]](install.md)、完了[ オンボーディング ](onboard.md)、および[拡張機能の設定](configure-admin.md)。
+* [&#x200B; インストール  [!DNL Payment Services]](install.md)、完了[&#x200B; オンボーディング &#x200B;](onboard.md)、および[拡張機能の設定](configure-admin.md)。
 * Hyvä チェックアウトがアクティブであることを確認します。
 * MagentoおよびHyvä リポジトリへのコンポーザーのアクセス権があることを確認します。
 
@@ -54,7 +54,7 @@ ht-degree: 1%
 
 Commerce プロジェクトのルートから次のコマンドを実行します。
 
-クラウド インフラストラクチャ上の[!DNL Adobe Commerce]の場合、これらの変更をプロジェクトのビルドおよびデプロイメント ワークフローに組み込みます。 クラウドおよびオンプレミスのインストール規則については、[拡張機能 [!DNL Payment Services] のインストール ](install.md)を参照してください。
+クラウド インフラストラクチャ上の[!DNL Adobe Commerce]の場合、これらの変更をプロジェクトのビルドおよびデプロイメント ワークフローに組み込みます。 クラウドおよびオンプレミスのインストール規則については、[拡張機能 [!DNL Payment Services] のインストール &#x200B;](install.md)を参照してください。
 
 1. パッケージをインストールします。
 
@@ -86,10 +86,10 @@ Commerce プロジェクトのルートから次のコマンドを実行しま�
 
 ## 支払い方法を設定
 
-1. _管理者_ サイドバーで、**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**に移動します。
+1. _管理者_ サイドバーで、**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**&#x200B;に移動します。
 1. 左側のパネルで、**[!UICONTROL Sales]**&#x200B;を展開し、**[!UICONTROL Payment Methods]**&#x200B;を選択します。
 1. **[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]**&#x200B;を展開し、**[!UICONTROL Payment Services]**&#x200B;を展開します。
-1. 製品ページ、ミニカート、およびカートページで提供する支払い方法と配置を設定します。 [Apple Pay](configure-admin.md#apple-pay)、[Google Pay](configure-admin.md#google-pay)、[PayPal支払いボタン ](configure-admin.md#paypal-payment-buttons)を参照してください。これには、Pay LaterとVenmoが含まれます。
+1. 製品ページ、ミニカート、およびカートページで提供する支払い方法と配置を設定します。 [Apple Pay](configure-admin.md#apple-pay)、[Google Pay](configure-admin.md#google-pay)、[PayPal支払いボタン &#x200B;](configure-admin.md#paypal-payment-buttons)を参照してください。これには、Pay LaterとVenmoが含まれます。
 1. **[!UICONTROL Save Config]**&#x200B;をクリックして変更を保存します。
 1. **[!UICONTROL System]** > **[!UICONTROL Cache Management]**&#x200B;に移動し、**[!UICONTROL Flush Cache]**&#x200B;をクリックして、無効なすべてのキャッシュを更新します。
 
@@ -101,4 +101,4 @@ Commerce プロジェクトのルートから次のコマンドを実行しま�
 * ウォレットボタンは、買い物客のデバイス、ブラウザー、国、ウォレットが対象である場合にのみ表示されます。
 * Apple Payでは、ボタンが使用されている各ドメインを確認する必要があります。 [Apple Pay設定](configure-admin.md#apple-pay)を参照してください。
 
-支払い設定を検証するには、[ テストと検証](test-validate.md)を参照してください。
+支払い設定を検証するには、[&#x200B; テストと検証](test-validate.md)を参照してください。
