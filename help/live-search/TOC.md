@@ -48,4 +48,4 @@ ht-degree: 7%
   - [設定](settings.md)
   - [セマンティック検索](semantic-search.md)
 - [ストアフロントイベント開発者ドキュメント](developer-documentation.md)
-- [Commerce Services ホームに戻る](https://experienceleague.adobe.com/en/docs/commerce/user-guides/home)
+- [Commerce Services ホームに戻る](https://experienceleague.adobe.com/ja/docs/commerce/user-guides/home)
