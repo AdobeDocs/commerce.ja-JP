@@ -40,9 +40,9 @@ topic_v2:
     internal-label: Implementation
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: b26c1c90a5d88f2a321d5ada807e8f44a0f64342
+source-git-commit: 27d636e0b82e34475daeddaf79838d2c74312dfd
 workflow-type: tm+mt
-source-wordcount: '3788'
+source-wordcount: '3813'
 ht-degree: 0%
 ---
 # [!DNL SaaS Data Export Extension] リリースノート
@@ -60,6 +60,12 @@ ht-degree: 0%
 >[!DNL SaaS data export]拡張機能は、[!DNL Live Search]、[!DNL Product Recommendations]、[!DNL Catalog Service]と共に自動的にインストールされるモジュールのコレクションです。 システムにインストールされているバージョンは、[!DNL Composer]を使用して確認できます。 場合によっては、Commerce Serviceのバージョンを更新せずに修正や新機能をピックアップするために、システムのデータエクスポート拡張機能をアップグレードすることをお勧めします。
 
 ## 2026 リリース {#release-notes-2026}
+
+### 103.6.2 リリース
+
+_2026年12月4日_
+
+![修正](../assets/fix.svg) **API リクエストのURL検証を改善しました。** この修正により、資格情報が意図しない宛先に公開されるリスクが軽減されます。<!--MDEE-1495-->
 
 ### 103.6.1 リリース
 

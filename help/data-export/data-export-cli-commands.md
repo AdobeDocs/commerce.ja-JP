@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: a473907b3ccb585c862f395021501b5215b7be8d
+source-git-commit: 69371fbfb89e5ac26d4d75275df4ec5fb511b828
 workflow-type: tm+mt
-source-wordcount: '754'
+source-wordcount: '833'
 ht-degree: 0%
 ---
 # Commerce CLIを使用したフィードの同期
@@ -151,6 +151,12 @@ bin/magento saas:resync --feed products --cleanup-feed
 ## `--continue-resync`
 
 中断された再同期操作を再開します。 `products`、`productAttributes`、`productOverrides` フィードでのみサポートされています。
+
+このコマンドにはチェックポイントがありません。 フィード テーブルにすでに存在する最も高いエンティティ IDの後に続くので、限られたケースでのみ信頼性があります。
+
+>[!WARNING]
+>
+>このオプションは、エンティティの更新がバックグラウンドで発生しない場合（例えば、cron ジョブによる）の初期再同期を目的としています。 より高いIDの更新されたエンティティがフィードテーブルに追加され、そのIDの下にあるすべての非同期エンティティがコマンドによってスキップされます。 それ以外の場合は、完全な再同期を再度実行します。
 
 **例：**
 
