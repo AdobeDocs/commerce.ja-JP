@@ -1,6 +1,6 @@
 ---
 title: ライブサーチの設定
-description: ' [!DNL Live Search]  ワークスペースは、検索パフォーマンスの設定、管理、監視に使用されます。'
+description: '[!DNL Live Search] ワークスペースは、検索パフォーマンスの設定、管理、監視に使用されます。'
 exl-id: 07c32b26-3fa4-4fae-afba-8a10866857c3
 TQID: https://experienceleague.adobe.com/RQ6BKo7AknERkwrXylYHNAuD-FDxLvG74nU1YvuVgwE
 product_v2:
@@ -19,13 +19,11 @@ topic_v2:
     internal-label: Implementation
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 127067a1ef47c7d9e51c5792e03b568dd818fe8e
+source-git-commit: 95022b175b70240714e2fee79f08c149907beabf
 workflow-type: tm+mt
-source-wordcount: 2360
+source-wordcount: '2389'
 ht-degree: 0%
-
 ---
-
 # ライブサーチの設定
 
 ワークスペースは、[!DNL Live Search]のパフォーマンスを設定、管理、監視する場所です。 上部のメニューから、各機能領域のツールにアクセスできます。 使用可能な機能には、現在のメニュー選択が反映されます。
@@ -38,6 +36,8 @@ ht-degree: 0%
 
 1. Luma - データ収集はデフォルトで使用できます。
 1. ヘッドレス – データ収集は、ストアフロントの実装に応じて手動で設定する必要があります。
+
+リンクされた開発者向けリソースの概要については、Adobe Developer ドキュメントの[Adobe Commerce Storefront Events Guide](./developer-documentation.md)を参照してください。 このガイドでは、ストアフロントイベント、イベント収集、設定について説明します。
 
 ヘッドレスストアフロントに追加する必要がある必要なイベントについて詳しくは、次のドキュメントを参照してください。
 
@@ -72,8 +72,8 @@ ht-degree: 0%
 属性を検索可能にするには、次の手順を実行します。
 
 1. 管理画面で、**ストア** > *属性* > **製品**&#x200B;に移動します。
-1. 検索可能にする属性（`color`など）を選択します。
-1. **ストアフロントのプロパティ**&#x200B;を選択し、**検索での使用**&#x200B;を`yes`に設定します。
+1. `color`など、検索可能にする属性をSelectします。
+1. Select **ストアフロントのプロパティ**&#x200B;と&#x200B;**検索での使用**&#x200B;を`yes`に設定します。
 
 [!DNL Live Search]は、Adobe Commerce内で設定されたproduct属性の[weight](https://experienceleague.adobe.com/ja/docs/commerce-admin/catalog/catalog/search/search-results#weighted-search)も尊重します。 重みが大きい属性は、検索結果で高く表示されます。
 

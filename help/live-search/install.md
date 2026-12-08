@@ -1,6 +1,6 @@
 ---
-title: '[!DNL Live Search]の基本を学ぶ'
-description: Adobe Commerceから[!DNL Live Search]の必要システム構成とインストール手順について説明します。
+title: '[!DNL Live Search]をインストールまたは更新'
+description: Adobe Commerceから[!DNL Live Search]をインストールまたは更新するための必要システム構成と手順について説明します。
 autotag-review: '2026-06-17T15:08:59.000Z'
 role: Admin, Developer
 exl-id: 45b985f1-9afb-4a07-93e8-f2fe231c5400
@@ -41,16 +41,16 @@ topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
 last-update: 2026-09-16
-source-git-commit: f6d90c3e1f57fbae87c87645c6914c19c4b731b7
+source-git-commit: 70a28237d3c5b35e70f47002b7c1f3066f9c125d
 workflow-type: tm+mt
-source-wordcount: '2978'
+source-wordcount: '2987'
 ht-degree: 0%
 ---
-# [!DNL Live Search]で成功するように設定
+# [!DNL Live Search]をインストールまたは更新
 
 Adobe Commerce [!DNL Live Search]と[[!DNL Catalog Service]](../catalog-service/guide-overview.md)は連携して、パフォーマンスが高く、適切で、直観的な検索ソリューションを提供します。 このソリューションにより、顧客は必要な商品をすばやく見つけることができます。 具体的には、[!DNL Catalog Service]は、使用する[!DNL Live Search]などのSaaS サービス用にカタログデータを表示します。
 
-この記事では、[!DNL Catalog Service]を使用して[!DNL Live Search]を実装するための手順を説明します。
+この記事では、[!DNL Catalog Service]を使用して[!DNL Live Search]を実装するための手順を説明します。 既存のインストールを更新するには、[&#x200B; ライブサーチの更新](#updating-live-search)を参照してください。
 
 ## オーディエンス
 
@@ -199,7 +199,7 @@ Adobe Commerce [!DNL Live Search]と[[!DNL Catalog Service]](../catalog-service/
    - カテゴリフィード
    - カテゴリ権限フィード
 
-1. [!DNL Live Search]拡張機能を有効にし、[!DNL OpenSearch] （Magento ElasticsearchおよびOpenSearch モジュール）を無効にします。
+1. [!DNL Live Search]拡張機能を有効にし、[!DNL OpenSearch] （Magento ElasticsearchとOpenSearch モジュール）を無効にします。
 
    ```bash
    bin/magento module:enable Magento_LiveSearchAdapter Magento_LiveSearchStorefrontPopover Magento_LiveSearchProductListing
@@ -299,14 +299,14 @@ bin/magento saas:resync --feed categoryPermissions
 
    ![製品リストウィジェットを有効にする](assets/ls-admin-enable-widget.png)
 
-この設定を変更すると、メッセージ `Page cache is invalidated`が表示されます。 変更内容を保存するには、Magento キャッシュをフラッシュする必要があります。
+この設定を変更すると、メッセージ `Page cache is invalidated`が表示されます。 変更を保存するには、Magento Cacheをフラッシュする必要があります。
 
 1. 次のいずれかの操作を行って、[&#x200B; キャッシュ管理](https://experienceleague.adobe.com/ja/docs/commerce-admin/systems/tools/cache-management) ページにアクセスします。
 
    - ワークスペースの上にあるメッセージの&#x200B;**[!UICONTROL Cache Management]** リンクをクリックします。
    - _管理者_ サイドバーで、**[!UICONTROL System]** > _[!UICONTROL Tools]_>**[!UICONTROL Cache Management]**&#x200B;に移動します。
 
-1. **設定** [!UICONTROL Cache Type]を選択し、**[!UICONTROL Flush Magento Cache]**&#x200B;をクリックします。
+1. **Configuration** [!UICONTROL Cache Type]をSelectし、**[!UICONTROL Flush Magento Cache]**&#x200B;をクリックします。
 
    ストアフロントへの変更は、キャッシュをフラッシュした後すぐに行われます。
 
@@ -348,7 +348,7 @@ SaaSにカタログデータを取り込んだ状態で、テストして次の�
 - [PLP ウィジェットのリポジトリ](https://github.com/adobe/storefront-product-listing-page)
 - [検索バーのリポジトリ](https://github.com/adobe/storefront-search-as-you-type)
 
-## [!DNL Live Search]を更新中
+## [!DNL Live Search]を更新中 {#updating-live-search}
 
 [!DNL Live Search]を更新する前に、Composerを使用してインストールされている[!DNL Live Search]のバージョンを確認してください。
 
@@ -462,7 +462,7 @@ Adobeでは、SaaS API、特にカタログサービスエンドポイントを�
 
 |  |  |  |  |
 |---|---|---|---|
-| 言語 | 地域 | 言語コード | Magento ロケール |
+| 言語 | 地域 | 言語コード | Magento Locale |
 | ブルガリア語 | ブルガリア | bg_BG | bg_BG |
 | カタラン | スペイン | ca_ES | ca_ES |
 | チェコ語 | チェコ共和国 | cs_CZ | cs_CZ |
