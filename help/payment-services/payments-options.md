@@ -8,6 +8,12 @@ feature: Payments, Checkout, Configuration, Paas, Saas
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -27,9 +33,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: d2bcc58f34af50f26d4a4f082e5b3fc30089ab58
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
-source-wordcount: '2458'
+source-wordcount: '2455'
 ht-degree: 0%
 ---
 # 支払い方法
@@ -49,19 +55,19 @@ ht-degree: 0%
 >
 >支払いを処理するには、[!DNL Payment Services] オンボーディングを完了する必要があります。
 
-## 標準と高度な支払い体験
+## 標準支払いと高度な支払いの比較
 
 [!DNL Payment Services]では、お客様が事業を展開している国に応じて、**Advanced** （完全サポート）および&#x200B;**Standard** （Express Checkout）の支払いオプションとオンボーディングフローを提供しています。
 
 * **詳細** – 現在の[完全にサポートされている国](compatibility.md#standard-vs-advanced-payment-services-experience)では、利用可能なすべての[支払いオプション &#x200B;](../payment-services/payments-options.md)を利用できます。 ライブ決済を有効にするオンボーディング中に、[高度なオンボーディングオプション &#x200B;](../payment-services/production.md#advanced-onboarding)を選択します。
 
-* **Standard** – 支払いオプションのサブセット（Express Checkout）（PayPal クレジットカードおよびデビットカード）は、サポートされている他の国で利用可能です。 [&#x200B; クレジットカードのフィールド &#x200B;](#credit-card-fields)と[Apple Pay](#apple-pay-button)は、このオンボーディングオプションでは使用できません。 ライブ決済を有効にするオンボーディング中に、[標準オンボーディングオプション &#x200B;](../payment-services/production.md#standard-onboarding)を選択します。
+* **Standard** – 支払いオプション（Express Checkout）（PayPal クレジットカードおよびデビットカード）のサブセットは、サポートされている他の国で利用できます。 [&#x200B; クレジットカードのフィールド &#x200B;](#credit-card-fields)と[Apple Pay](#apple-pay-button)は、このオンボーディングオプションでは使用できません。 ライブ決済を有効にするオンボーディング中に、[標準オンボーディングオプション &#x200B;](../payment-services/production.md#standard-onboarding)を選択します。
 
 高度なオンボーディングと標準オンボーディングの完了については、実稼動環境[&#128279;](../payment-services/production.md#complete-merchant-onboarding)の有効 [!DNL Payment Services] を参照してください。
 
 ## [!UICONTROL Credit Card Fields]
 
-[!UICONTROL Credit Card Fields]は、クレジットカードまたはデビットカードの支払い方法にシンプルで安全なチェックアウトを提供します。 買い物客がクレジットカードのフィールドを使用してチェックアウトする場合、名前、請求先住所、クレジットカードまたはデビットカードの情報を入力して注文します。 購入セッション中に顧客データを安全に使用し、チェックアウトフローをスムーズに誘導できます。
+[!UICONTROL Credit Card Fields]は、クレジットカードまたはデビットカードの支払い方法にシンプルで安全なチェックアウトを提供します。 買い物客がクレジットカードのフィールドを使用してチェックアウトする場合、名前、請求先住所、クレジットカードまたはデビットカードの情報を入力して注文します。 購入セッション中に顧客データを安全に使用し、チェックアウトフローをシームレスに誘導できます。
 
 ![&#x200B; チェックアウト時のクレジットカードのフィールド &#x200B;](assets/credit-card-fields.png){width="500" zoomable="yes"}
 
@@ -71,11 +77,15 @@ ht-degree: 0%
 
 [!DNL Fastlane]では、迅速、安全、手間のかからないオンライン支払い方法を提供しています。 **ゲストチェックアウト**&#x200B;中に、今後さらに迅速に購入できるように、カードと配送情報を安全に保存できます。
 
+>[!NOTE]
+>
+> [Hyvä テーマ &#x200B;](hyva-themes.md#availability-and-limitations)または[Hyvä チェックアウト &#x200B;](hyva-checkout.md#availability-and-limitations)の互換性モジュールは、Fastlaneをサポートしていません。
+
 * **検証済みの買い物客にすばやくアクセス**：数百万人のリピーターを特定し、数秒でシームレスな支払いを実現します。
 * **売上を増加**：より多くの購入が完了したので、コンバージョン率と承認率を向上させます。
-* **チェックアウトを高速化**：安全でパスワードのないログイン体験で顧客の摩擦を減らします。
+* **チェックアウトを高速化**：安全でパスワードのないログインエクスペリエンスを使用して、チェックアウトプロセスを簡素化します。
 
-[!DNL Fastlane]が有効になっている場合、[!UICONTROL Credit Card Fields] オプションはデフォルトで無効になっています。
+[!DNL Fastlane]が有効になっている場合、システムはデフォルトで[!UICONTROL Credit Card Fields] オプションを無効にします。
 
 >[!NOTE]
 >
@@ -100,7 +110,9 @@ Appleのこのフローの概要については、[Walletの新機能および [
 
 >[!NOTE]
 >
-> Apple Pay ドメイン検証証明書は、既に[!DNL Payment Services] コードに含まれています。 パス `/.well-known/apple-developer-merchantid-domain-association`が200の応答コードを返すことを確認します。 **Apple Pay Domain verification**&#x200B;証明書について詳しくは、[Apple Pay](https://developer.paypal.com/docs/checkout/apm/apple-pay/#download-and-host-sandbox-domain-association-file)との統合に関するPayPal開発者ドキュメントを参照してください。
+> Apple Pay ドメイン検証証明書は、既に[!DNL Payment Services] コードに含まれています。 パス `/.well-known/apple-developer-merchantid-domain-association`が200の応答コードを返すことを確認します。 Apple Pay[&#128279;](https://developer.paypal.com/v5/apple-pay/integrate#download-and-host-sandbox-domain-association-file)との連携については、PayPal開発者向けドキュメントを参照してください。
+
+**Apple Pay Domain verification**&#x200B;証明書の詳細について説明します。
 
 詳しくは、[設定](configure-admin.md#apple-pay)を参照してください。
 
@@ -122,7 +134,7 @@ Appleのこのフローの概要については、[Walletの新機能および [
 
 [!DNL Google Pay]をチェックアウト体験に組み込むことで、加盟店は買い物客のGoogle アカウントから保存された支払い、連絡先、配送情報を収集でき、サポートされているブラウザーとアプリをまたいで、便利で合理的なチェックアウトを提供します。
 
-[!DNL Google Pay]は、特定の国または地域、および特定のデバイスでのみ利用できます。 詳しくは、[[!DNL Google Pay]  ドキュメント &#x200B;](https://developer.paypal.com/docs/checkout/apm/google-pay/#link-googlepayintegration)を参照してください。
+[!DNL Google Pay]は、特定の国または地域、および特定のデバイスでのみ利用できます。 詳しくは、[[!DNL Google Pay]  ドキュメント &#x200B;](https://developer.paypal.com/v5/google-pay/integrate#link-googlepayintegration)を参照してください。
 
 ![&#x200B; チェックアウト時の「Google支払い」ボタン &#x200B;](assets/google-pay-button.png){width="500" zoomable="yes"}
 
@@ -153,17 +165,17 @@ Appleのこのフローの概要については、[Walletの新機能および [
 
 ### [!DNL PayPal Payment Buttons]
 
-PayPalを使用して購入を完了する[!DNL PayPal payment buttons]は、後で使用するために買い物客の配送先住所、請求先住所、支払い詳細を保存します。 買い物客は、PayPalが過去に保存または提供していた支払い方法を使用できます。
+[!DNL PayPal payment buttons]では、買い物客は保存された支払い方法または他のオプションのPayPal オファーを使用してチェックアウトできます。 PayPalは、今後の購入のために配送先住所や請求先住所、支払い詳細を保存することができます。
 
 ![PayPal ボタン &#x200B;](assets/paypal-button.png){width="350" zoomable="yes"}
 
 ストア設定または[!DNL Payment Services] ホームで[!UICONTROL PayPal payment buttons]を設定できます。
 
-PayPalの[支払い方法に関するドキュメント &#x200B;](https://developer.paypal.com/docs/checkout/payment-methods/)で、国別の支払い方法の利用可能性について説明しています。
+PayPalの[支払い方法に関するドキュメント &#x200B;](https://developer.paypal.com/payment-methods)で、国別の支払い方法の利用可能性について説明しています。
 
 #### [!DNL PayPal] ボタン
 
-顧客は、「PayPal」ボタンを使用して、簡単かつ確実に決済できます。
+「PayPal」ボタンを使用すれば、安心して決済できます
 
 [!DNL PayPal] ボタンは、製品ページ、ミニカート、ショッピングカート、チェックアウトビューから表示されます。
 
@@ -171,7 +183,7 @@ PayPalの[支払い方法に関するドキュメント &#x200B;](https://develo
 
 [!DNL Payment Services] 2.17.0以降では、加盟店はPayPal Express チェックアウト用にオプションの加盟店レビューページを設定できます。 このページはPayPalの支払い方法とは別のもので、買い物客は注文する前に、最終的な注文総額と適用される条件を確認できます。
 
-[PayPal支払いボタン設定](configure-admin.md#paypal-payment-buttons)の&#x200B;**[!UICONTROL Skip Review]**&#x200B;を使用して、この手順を制御します。
+この手順を制御するには、[PayPal支払いボタン設定](configure-admin.md#paypal-payment-buttons)で&#x200B;**[!UICONTROL Skip Review]**&#x200B;を使用します。
 
 * `No` – 買い物客は、PayPal支払いモーダルを完了した後、加盟店のレビューページに戻り、注文を確認してから配置します。
 * `Yes` - マーチャントのレビューページがスキップされます。
@@ -180,9 +192,7 @@ PayPalの[支払い方法に関するドキュメント &#x200B;](https://develo
 
 #### [!DNL Venmo] ボタン
 
-お客様は、[Venmo](https://venmo.com/) ボタンを使用してチェックアウトできます。
-
-[!DNL Venmo] ボタンは、製品ページ、ミニカート、ショッピングカート、チェックアウトビューから表示されます。
+顧客は、商品ページ、ミニカート、ショッピングカート、チェックアウトビューから表示される[Venmo](https://venmo.com/) ボタンを使用してチェックアウトできます。
 
 #### PayPal デビットカードまたはクレジットカードのボタン
 
@@ -198,7 +208,7 @@ PayPal デビットカードまたはクレジットカードのボタンは、�
 
 [!DNL Pay Later] ボタンは、製品ページ、ミニカート、ショッピングカート、チェックアウトビューから表示されます。
 
-[後払いオファー](https://developer.paypal.com/docs/checkout/pay-later/us/)に関する情報については、PayPal デベロッパーのドキュメントを参照してください。 **国または地域** ドロップダウンを使用して、興味のある地域を選択します。
+[後払いオファー](https://developer.paypal.com/pay-later/overview#us)に関する情報については、PayPal デベロッパーのドキュメントを参照してください。 **国または地域** ドロップダウンを使用して、興味のある地域を選択します。
 
 [設定](configure-admin.md#paypal-payment-buttons)を更新して、[!DNL Pay Later] メッセージを無効または有効にする方法について説明します。
 
@@ -210,7 +220,7 @@ PayPal デビットカードまたはクレジットカードのボタンは、�
 
 ### PayPal支払いボタン用のサーバーサイド配送コールバック
 
-PayPal、Pay Later、Venmoの支払い方法では、[&#x200B; サーバーサイドの配送コールバック &#x200B;](https://developer.paypal.com/docs/multiparty/checkout/standard/customize/shipping-module/)を使用して、PayPalがCommerce インスタンスと直接通信して配送オプションを取得し、リアルタイムで合計を計算できるようにします。
+PayPal、Pay Later、Venmoの支払い方法では、[&#x200B; サーバーサイドの配送コールバック &#x200B;](https://developer.paypal.com/platforms/checkout/standard/customize/shipping-module)を使用して、PayPalがCommerce インスタンスと直接通信して配送オプションを取得し、リアルタイムで合計を計算できるようにします。
 
 送料と税金はコールバックを通じて動的に計算されるため、買い物客はPayPalまたはVenmoの支払いモーダルで直接更新された送料オプションと合計を見ることができます。 PayPal Express チェックアウトの場合、オプションの[加盟店レビューページ &#x200B;](#paypal-express-review-page)は、**[!UICONTROL Skip Review]**&#x200B;が管理するPayPal支払いモーダルの後の別のステップです。
 
@@ -220,11 +230,11 @@ PayPal、Pay Later、Venmoの支払い方法では、[&#x200B; サーバーサ�
 
 ### PayPal支払いボタンのみを使用
 
-ストアをすばやく実稼動モードにするには、PayPal クレジットカード支払いオプションを使用する代わりに、_only_&#x200B;のPayPal支払いボタン（Venmo、PayPalなど）を設定できます。
+ストアを迅速に本番環境に移行するには、PayPalのクレジットカード決済オプションを使用する代わりに、_only_&#x200B;のPayPal決済ボタン（Venmo、PayPalなど）を設定できます。
 
 これにより、次のことが可能になります。
 
-* VenmoやPayPalの支払いボタンなど、顧客のためのさまざまな支払いオプションを提供しましょう。さらに、PayPalのホスティングカードフィールドをオフにし、既存のクレジットカード会社を利用することもできます。
+* VenmoやPayPal ボタンなど、さまざまな支払いオプションを提供します。PayPalのホストカードフィールドを無効にし、既存のクレジットカード会社を使用するオプションも用意されています。
 * 既存のクレジットカード決済プロバイダーをクレジットカード決済に使用すると同時に、PayPalの他の決済オプションも使用します。
 * PayPalが支払いオプションとしてクレジットカードをサポートしていない地域では、PayPalの支払いボタンを使用します。
 
@@ -276,28 +286,28 @@ LPMは、請求先住所とweb サイトの基本通貨にもとづいて顧客�
 
 >[!NOTE]
 >
->支払い方法の可用性は、購入者の場所によって異なります。 サンドボックスのテストでは、[購入者の国](sandbox.md#buyers-country)の設定を使用して、様々な地域をシミュレートします。 例えば、Venmoは米国でのみ利用可能です。 Pay Laterは、米国および英国でご利用いただけます。
+>支払い方法の可用性は、購入者の場所によって異なります。 サンドボックステスト用に異なる地域をシミュレートするには、[購入者の国](sandbox.md#buyers-country)設定を使用します。 例えば、Venmoは米国でのみ利用可能です。 Pay Laterは、米国および英国でご利用いただけます。
 
 ## チェックアウトオプション
 
-[!DNL Payment Services]を使用すると、買い物客の好みや行動に最適なAdobe Commerceのチェックアウトエクスペリエンスを設定できます。 クレジットカード [&#x200B; ヴォールティング &#x200B;](vaulting.md)や注文の自動無効化などの機能により、顧客にシームレスで手間のかからない取引を提供できます。
+買い物客が好む支払い方法に合わせて、Adobe Commerce チェックアウト体験を[!DNL Payment Services]に設定します。 クレジットカード [&#x200B; ヴォールティング &#x200B;](vaulting.md)や注文の自動無効化などの機能により、顧客にシームレスで手間のかからない取引を提供できます。
 
 Adobe CommerceとMagento Open Source [!DNL Payment Services]を使用すると、複数のチェックアウトエクスペリエンスを利用できます。 決済方法は、決済プロセスのどの段階にあるかによって異なります。
 
-* 製品ページ – アイテムの製品ページ
+* 製品ページ – 品目の製品ページ
 
-* ミニカート – カートに商品が追加された際に、カートアイコンをクリックすると利用できます
+* ミニカート：商品がカートに追加された際に、カートアイコンをクリックすると利用できます
 
-* ショッピングカート – ミニカートからカートを表示および編集をクリックすると利用可能
+* ショッピングカート – ミニカートから表示とカートの編集をクリックすると利用可能
 
-* チェックアウトビュー – 「ミニカートまたはショッピングカートからチェックアウトに進む」をクリックすると利用可能
+* チェックアウトビュー：ミニカートまたはショッピングカートからチェックアウトに進むをクリックすると利用可能
 
 ### 注文の再計算
 
-顧客がミニカート、ショッピングカート、または製品ページからPayPal チェックアウトフローに入ると、PayPal支払いモーダルで選択した配送先住所を確認できます。 顧客が配送方法を選択すると、注文金額が再計算され、顧客は送料と税金を確認できます。 PayPal Express チェックアウトの場合、オプションの[加盟店レビューページ &#x200B;](#paypal-express-review-page)により、お客様は注文を行う前に、最終的な合計金額と適用可能な利用条件を確認できます。
+顧客がミニカート、ショッピングカート、または製品ページからPayPal チェックアウトフローに入ると、PayPal支払いモーダルで選択した配送先住所を確認できます。 顧客が配送方法を選択すると、注文金額が再計算され、顧客は送料と税金を確認できます。 PayPal Express チェックアウトの場合、オプションの[&#x200B; マーチャントのレビューページ &#x200B;](#paypal-express-review-page)により、お客様は注文を行う前に、最終的な合計金額と適用可能な利用条件を確認できます。
 
 顧客がチェックアウトページからチェックアウトフローに入ると、システムはすでに配送先住所と最終的に計算された金額を認識しており、合計が適切に表示されます。
 
-祝日、送料、消費税は、場所によって大きく異なります。 [!DNL Payment Services]様が配送先住所と配送料を受け取った後、適用されるすべてのコストを迅速に再計算し、チェックアウトの最終段階で適切に表示します。
+祝日、送料、消費税は、場所によって大きく異なります。 [!DNL Payment Services]様が配送先住所と配送料を受け取ると、適用されるすべてのコストが迅速に再計算され、チェックアウトの最終段階で適切に表示されます。
 
-国別の支払い方法の利用可能性については、[PayPalの支払い方法](https://developer.paypal.com/docs/checkout/payment-methods/){target=_blank}のドキュメントをご覧ください。
+国別の支払い方法の利用可能性については、[PayPalの支払い方法](https://developer.paypal.com/payment-methods){target=_blank}のドキュメントをご覧ください。

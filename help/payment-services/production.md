@@ -6,6 +6,12 @@ feature: Payments, Checkout, Configuration, Install, Paas, Saas
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -26,7 +32,7 @@ role_v2:
     internal-label: Leader
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: d2bcc58f34af50f26d4a4f082e5b3fc30089ab58
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
 source-wordcount: '1110'
 ht-degree: 0%
@@ -83,7 +89,7 @@ ht-degree: 0%
 
    このオプションは、[!DNL Payment Services]のライブオンボーディングをまだ完了していない場合に表示されます。
 
-1. _国を選択_ モーダルで、使用している国を選択します。
+1. 「_Selectお住まいの国_ モーダル」で、お住まいの国を選択します。
 
    決済サービスは、現在[5か国](compatibility.md#compatibility.md#standard-vs-advanced-payment-services-experience)のすべての支払いオプションを完全にサポートしています。 決済サービスは、国リストに表示されているその他すべての国に対して、Express Checkout機能（支払いオプションのサブセット）を提供します。
 
@@ -166,7 +172,7 @@ ht-degree: 0%
 
 1. _管理者_ サイドバーで、**[!UICONTROL Sales]** > **[!UICONTROL Payment Services]**&#x200B;に移動します。
 1. ホーム ビューで、**[!UICONTROL Settings]**&#x200B;をクリックします。 詳しくは、[&#x200B; ホーム &#x200B;](payments-home.md)を参照してください。
-1. 必要な&#x200B;_Merchant ID_&#x200B;を選択し、営業担当者に送信します。営業担当者は、適切な価格帯を設定します。
+1. 必要な&#x200B;_Merchant ID_&#x200B;をSelectして営業担当者に送信し、営業担当者が適切な価格帯を設定します。
 
 支払いトランザクションについて詳しくは、[&#x200B; レベル 2およびレベル 3の処理](levels-card-payment-transactions.md)を参照してください。
 

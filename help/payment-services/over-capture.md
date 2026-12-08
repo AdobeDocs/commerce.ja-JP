@@ -4,7 +4,16 @@ description: Payment Services拡張機能のオーバーキャプチャ要件と
 role: Admin, User
 level: Intermediate
 feature: Payments, Paas
-source-git-commit: d2bcc58f34af50f26d4a4f082e5b3fc30089ab58
+product_v2:
+  - id: eadea719-cf89-469b-a6fd-a236a7138047
+    internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
 source-wordcount: '550'
 ht-degree: 0%
@@ -33,7 +42,7 @@ PayPalは、各加盟店アカウントの超過取得制限を決定します�
 
 1. _管理者_ サイドバーで、**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**&#x200B;に移動します。
 1. 左側のパネルで、**[!UICONTROL Sales]**&#x200B;を展開し、**[!UICONTROL Payment Methods]**&#x200B;を選択します。
-1. ストアスコープセレクターを使用して設定するweb サイトを選択します。
+1. ストアスコープセレクターを使用して設定するweb サイトをSelectします。
 1. _[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_&#x200B;セクションを展開します。
 1. _[!UICONTROL Payment Services]_&#x200B;セクションで、_[!UICONTROL General Configuration]_ セクションを展開します。
 1. **[!UICONTROL Over Capture Enabled]**&#x200B;を`Yes`に設定します。
@@ -48,7 +57,7 @@ PayPalは、各加盟店アカウントの超過取得制限を決定します�
 1. まだキャプチャされていない承認された支払いで注文を開きます。
 1. **[!UICONTROL Invoice]**&#x200B;をクリックします。
 1. 「カスタム取得金額」フィールドに、取得する合計金額を入力します。 例えば、許可された金額がUSD 100で、合意された最終請求がUSD 110の場合は、`10`ではなく`110`と入力します。 リクエストされた金額は、PayPalが承認した限度内である必要があります。
-1. 請求書のオンラインキャプチャを選択して、支払いプロバイダーを通じて支払いをリクエストします。
+1. 支払いプロバイダーを通じて支払いをリクエストする請求書のSelect オンラインキャプチャ。
 1. 請求書を確認し、**[!UICONTROL Submit Invoice]**&#x200B;をクリックします。
 
 ### Invoice APIを使用したキャプチャ

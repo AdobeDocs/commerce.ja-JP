@@ -9,6 +9,12 @@ TQID: 'https://experienceleague.adobe.com/UUD0IiEiwh0sZKMkclOJtoC2bKYcmDN3WAWD16
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: dac87252-6066-4d6e-a9d2-f6d84c323de7
     internal-label: Configuration
@@ -26,9 +32,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: '499'
+source-wordcount: '533'
 ht-degree: 0%
 ---
 # [!DNL Payment Services]の互換性
@@ -45,7 +51,7 @@ ht-degree: 0%
 
    >[!TIP]
    >
-   > 詳しくは、[Adobe Commerce Services Connector](https://experienceleague.adobe.com/ja/docs/commerce-learn/tutorials/admin/adobe-commerce-services/configure-adobe-commerce-services-connector)のチュートリアルビデオを参照してください。
+   > 詳しくは、[Adobe Commerce Services Connector](https://experienceleague.adobe.com/ja/docs/commerce-learn/tutorials/cloud-infrastructure-and-self-hosted/store-administration/adobe-commerce-services/configure-adobe-commerce-services-connector)のチュートリアルビデオを参照してください。
 
 1. 既にインスタンスを接続している場合は、次の手順を実行するために[&#x200B; オンボーディング &#x200B;](onboard.md) ページに移動します。
 
@@ -53,7 +59,11 @@ ht-degree: 0%
 >
 > [!DNL Payment Services]の資格を持つすべてのマーチャントは、**1つの実稼動データスペース**&#x200B;と&#x200B;**2つのテストデータスペース**&#x200B;を使用できます。
 
-## 標準と高度な[!DNL Payment Services] エクスペリエンス
+## Hyvä互換
+
+Hyvä テーマとHyvä チェックアウトの互換性モジュールは、[!DNL Adobe Commerce]および[!DNL Magento Open Source]で利用できます。 サポートされているバージョンと前提条件については、[Hyvä テーマの要件](hyva-themes.md#requirements)および[Hyvä チェックアウトの要件](hyva-checkout.md#requirements)を参照してください。
+
+## 標準および高度な[!DNL Payment Services] エクスペリエンス
 
 [!DNL Payment Services]では、お客様が事業を展開している国に応じて、**標準** （Express Checkout）および&#x200B;**詳細** （完全サポート）の支払いオプションとオンボーディングフローを提供しています。
 
@@ -109,7 +119,7 @@ ht-degree: 0%
 
 ![check](assets/icon-check.png) （L2/L3の価格設定機能 – 米国のみ）
 
-![check](assets/icon-check.png) 37か国で利用可能。 オーストラリア、オーストリア、ベルギー、ブルガリア、カナダ、中国、キプロス、チェコ共和国、デンマーク、エストニア、フィンランド、フランス、ドイツ、ギリシャ、香港、ハンガリー、アイルランド、イタリア、日本、ラトビア、リトアニア、ルクセンブルグ、マルタ、メキシコ、オランダ、ノルウェー、ポーランド、ポルトガル、ルーマニア、シンガポール、スロバキア、スロベニア、スペイン、スウェーデン、英国、米国。 **米国（米国）、カナダ（CA）、オーストラリア（AU）、フランス（FR）、英国（GB）、イタリア（IT）、オランダ（NL）、ドイツ（DE）で利用可能な交渉済み料金**
+![check](assets/icon-check.png) オーストラリア、オーストリア、ベルギー、ブルガリア、カナダ、中国、キプロス、チェコ共和国、デンマーク、エストニア、フィンランド、フランス、ドイツ、ギリシャ、香港、アイルランド、イタリア、日本、ラトビア、リヒテンシュタイン、リトアニア、ルクセンブルグ、マルタ、メキシコ、オランダ、ノルウェー、ポーランド、ポルトガル、ルーマニア、シンガポール、スロバキア、スロベニア、スペイン、スウェーデン、英国、米国など、37か国で利用可能です。 **米国（米国）、カナダ（CA）、オーストラリア（AU）、フランス（FR）、英国（GB）、イタリア（IT）、オランダ（NL）、ドイツ（DE）で利用可能な交渉済み料金**
 
 [![詳細情報](assets/learn-more-button.svg)](onboard.md)
 

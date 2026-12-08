@@ -8,6 +8,12 @@ badgePaas: label="PaaSのみ" type="Informative" url="https://experienceleague.a
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -22,9 +28,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: '611'
+source-wordcount: '640'
 ht-degree: 0%
 ---
 # [!DNL Payment Services]をインストール
@@ -33,7 +39,7 @@ ht-degree: 0%
 
 >[!INFO]
 >
-> 詳しくは、[Adobe Commerce](https://experienceleague.adobe.com/ja/docs/commerce-learn/tutorials/admin/adobe-commerce-services/configure-adobe-payment-services)の設定 [!DNL Payment Services] のビデオを参照してください。
+> 詳しくは、[Adobe Commerce](https://experienceleague.adobe.com/ja/docs/commerce-learn/tutorials/cloud-infrastructure-and-self-hosted/store-administration/adobe-commerce-services/configure-adobe-payment-services)の設定 [!DNL Payment Services] のビデオを参照してください。
 
 [!DNL Adobe Commerce]および[!DNL Magento Open Source]の[!DNL Payment Services]拡張機能をダウンロードしてインストールすることは、[!DNL Payment Services]を使用するための前提条件です。
 
@@ -118,6 +124,10 @@ Composer キーの取得について詳しくは、[認証キーの取得](https
 >[!NOTE]
 >
 > [!DNL Payment Services] 1.6.1はPHP バージョン 7.xと互換性があります。 ただし、最新の[!DNL Payment Services] バージョンに更新することを強くお勧めします。
+
+## Hyvä互換モジュール
+
+ストアでHyväを使用している場合は、互換性モジュールの要件とインストール手順については、[&#x200B; インストール  [!DNL Payment Services] Hyvä テーマ &#x200B;](hyva-themes.md)または[&#x200B; インストール  [!DNL Payment Services] Hyvä チェックアウト &#x200B;](hyva-checkout.md)を参照してください。
 
 ## 拡張機能のアップグレード
 

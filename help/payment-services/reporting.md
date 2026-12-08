@@ -1,6 +1,6 @@
 ---
 title: レポート
-description: 管理者の [!DNL Payment Services]  トランザクションレポートを使用して、クラウド、オンプレミス、およびSaaS デプロイメント上のAdobe Commerceの認証率、トランザクション結果、応答コード、およびトレンドを確認します。
+description: 管理者の[!DNL Payment Services] トランザクションレポートを使用して、クラウド、オンプレミス、およびSaaS デプロイメントのAdobe Commerceの認証率、トランザクション結果、応答コード、およびトレンドを確認します。
 role: User
 level: Intermediate
 exl-id: dd1d80f9-5983-4181-91aa-971522eb56fa
@@ -8,6 +8,12 @@ TQID: https://experienceleague.adobe.com/G4EOSDBdBepDJG0HyuCcQlq3-megOqpOGzSbEEn
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: ba9e5be9-7de1-4f71-a5d2-baead0e425ee
     internal-label: Security
@@ -30,13 +36,11 @@ topic_v2:
     internal-label: Reporting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: d0d0634283493f61faae94bebb9da1c8bd177e55
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: 1439
+source-wordcount: '1435'
 ht-degree: 0%
-
 ---
-
 # レポート
 
 [!DNL Adobe Commerce]と[!DNL Magento Open Source]の[!DNL Payment Services]では、ストアのトランザクション、注文、支払いを明確に把握するために、包括的なレポートが提供されます。
@@ -91,7 +95,7 @@ _管理者_ サイドバーで、**[!UICONTROL Sales]** > **[!UICONTROL [!DNL Pa
 >
 > トランザクション レポートには、[!DNL Payment Services]外で行われたキャプチャは含まれません。
 
-### データソースを選択
+### Select データソース
 
 トランザクションレポート表示で、レポート結果を表示するデータソース（**[!UICONTROL Live]**&#x200B;または&#x200B;**[!UICONTROL Sandbox]**）を選択できます。
 
@@ -178,13 +182,13 @@ _[!UICONTROL Live]_&#x200B;が選択したデータソースである場合は�
 | [!UICONTROL PayPal Transaction ID] | 支払いプロバイダーが提供するトランザクション ID。成功したトランザクションの値のみを含み、拒否されたトランザクションのダッシュを含みます。 このIDをクリックして、PayPal トランザクションの詳細ページにアクセスできます。 |
 | [!UICONTROL Customer ID] | 注文<br>のCommerceのお客様ID 詳細については、<br>お客様の情報[&#x200B; トピック &#x200B;](https://experienceleague.adobe.com/ja/docs/commerce-admin/customers/customer-accounts/account-create){target="_blank"}を参照してください。 |
 | [!UICONTROL Transaction Date] | トランザクション日のタイムスタンプ |
-| [!UICONTROL Payment Method] | ブランドとカードの種類に関する情報を含むトランザクションに使用される支払いの種類。 詳しくは、[&#x200B; カードタイプ &#x200B;](https://developer.paypal.com/docs/api/orders/v2/#definition-card_type)を参照してください。Payment Services バージョン 1.6.0以降で利用可能です |
+| [!UICONTROL Payment Method] | ブランドとカードの種類に関する情報を含むトランザクションに使用される支払いの種類。 詳しくは、[&#x200B; カードタイプ &#x200B;](https://developer.paypal.com/api/orders/v2/definitions/card_type)を参照してください。Payment Services バージョン 1.6.0以降で利用可能です |
 | [!UICONTROL Payment Detail] | トランザクションに使用される支払いタイプに関する追加情報を提供します（使用可能な場合）。 |
 | [!UICONTROL Card Last Four] | 取引に使用されるクレジットカードまたはデビットカードの最後の4桁 |
 | [!UICONTROL Result] | トランザクションの結果 – *[!UICONTROL OK]* （成功したトランザクション）、*[!UICONTROL Rejected by Payment Provider]* （PayPalによって拒否）、*[!UICONTROL Rejected by Bank]* （カードを発行した銀行によって拒否） |
-| [!UICONTROL Response Code] | 支払いプロバイダーまたは銀行から拒否の理由を提供するエラーコード。考えられる応答コードのリストと、[`Rejected by Bank` ステータス &#x200B;](https://developer.paypal.com/docs/api/orders/v2/#definition-processor_response)および[`Rejected by Payment Provider` ステータス &#x200B;](https://developer.paypal.com/api/rest/reference/orders/v2/errors/)の説明を参照してください。 |
-| [!UICONTROL AVS Code] | Address Verification Service コード。支払い要求の処理者応答情報です。 詳しくは、[使用可能なコードと説明のリスト &#x200B;](https://developer.paypal.com/docs/api/orders/v2/#definition-processor_response)を参照してください。 |
-| [!UICONTROL CVV Code] | クレジットカードとデビットカードのカード検証値コード。詳しくは、[可能なコードと説明のリスト &#x200B;](https://developer.paypal.com/docs/api/orders/v2/#definition-processor_response)を参照してください。 |
+| [!UICONTROL Response Code] | 支払いプロバイダーまたは銀行から拒否の理由を提供するエラーコード。考えられる応答コードのリストと、[`Rejected by Bank` ステータス &#x200B;](https://developer.paypal.com/api/orders/v2/definitions/processor_response)および[`Rejected by Payment Provider` ステータス &#x200B;](https://developer.paypal.com/api/orders/v2/error-messages)の説明を参照してください。 |
+| [!UICONTROL AVS Code] | Address Verification Service コード。支払い要求の処理者応答情報です。 詳しくは、[使用可能なコードと説明のリスト &#x200B;](https://developer.paypal.com/api/orders/v2/definitions/processor_response)を参照してください。 |
+| [!UICONTROL CVV Code] | クレジットカードとデビットカードのカード検証値コード。詳しくは、[可能なコードと説明のリスト &#x200B;](https://developer.paypal.com/api/orders/v2/definitions/processor_response)を参照してください。 |
 | [!UICONTROL Amount] | トランザクションの注文金額 |
 | [!UICONTROL Currency] | トランザクションでの注文に使用される通貨 |
 | [!UICONTROL Type] | トランザクション `Authorize`または`Authorize and Capture`の[支払いアクション &#x200B;](../payment-services/production.md#set-payment-services-as-payment-method) |

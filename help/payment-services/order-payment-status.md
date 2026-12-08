@@ -8,6 +8,12 @@ feature: Payments, Checkout, Orders, Paas, Saas
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -25,7 +31,7 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
 source-wordcount: '2255'
 ht-degree: 0%
@@ -173,7 +179,7 @@ Admin[&#128279;](https://experienceleague.adobe.com/ja/docs/commerce-admin/syste
 
 データ書き出しの設定方法については、[&#x200B; コマンドライン設定](configure-cli.md#configure-data-export)を参照してください。
 
-### データソースを選択
+### Select データソース
 
 注文支払い状況レポートビューで、レポート結果を表示するデータソース（**[!UICONTROL Live]** _または&#x200B;**[!UICONTROL Sandbox]**）を選択できます。
 

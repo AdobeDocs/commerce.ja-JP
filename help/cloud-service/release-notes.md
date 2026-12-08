@@ -61,9 +61,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 986d8fdf946b57e2dddef3d11cde569e7c57beb2
+source-git-commit: 51684cdeb0f1e9f82c3dc5eee935510ddcf169f1
 workflow-type: tm+mt
-source-wordcount: '10925'
+source-wordcount: '11751'
 ht-degree: 0%
 ---
 # リリースノート
@@ -82,7 +82,104 @@ ht-degree: 0%
 
 詳しくは、[Adobe Unified ExperienceのCommerce管理者](https://experienceleague.adobe.com/ja/docs/commerce-admin/start/admin/admin-unified-experience)を参照してください。
 
-## 2026年12月 – リリース #1 {#latest}
+## 2026年12月 – リリース #2 {#latest}
+
+[!BADGE &#x200B; サンドボックス &#x200B;]{type=Caution tooltip="リストされている項目は、現在サンドボックス環境でのみ使用できます。 Adobeでは、サンドボックス環境で新しいリリースを最初に使用できるようになりました。これにより、本番環境でリリースを利用できるようになる前に、今後の変更をテストする時間を確保できます。"}
+
+<!-- [!BADGE Production]{type=Neutral tooltip="The items listed are currently available in Production environments."} -->
+
+以下の項目は、2026年12月8日に実稼動環境にリリースされます。
+
+>[!BEGINSHADEBOX]
+
+### PDF ファイルをカスタムメールに添付
+
+[`POST /V1/custom-email/send`](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/custom-email/) REST エンドポイントは、オプションの`attachments`配列を受け入れるようになりました。これにより、返品ラベルなどのファイルをメールで送信できます。<!-- ACCS-2224 -->
+
+1. [事前署名済みアップロードエンドポイント &#x200B;](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/s3-uploads)を使用してファイルをアップロードします。設定は`mediaResourceType`から`CUSTOM_EMAIL_ATTACHMENT`です。
+1. アップロードによって返された`key`を`attachments` アレイに送信し、オプションの`filename`を受信者に表示します。
+
+### 選択した注文項目をキャンセル
+
+新しい`POST /V1/orders/:orderId/cancel-items` REST エンドポイントは、選択した注文項目を、残りの注文に影響を与えずにキャンセルします。<!-- ACCS-2379, ACCS-2380 -->
+
+選択した商品をキャンセルしても、支払いやトリガーの全注文解約のwebhookは無効になりません。
+
+### Webhookでの未保存のカートアイテムの特定
+
+プロセス外の合計コレクターと税収webhookでは、[Adobe Commerce Webhook 1.23.0](https://developer.adobe.com/commerce/extensibility/webhooks/release-notes)で追加されたカート行キーが使用されるようになりました。これにより、アプリはカート項目を保存する前に操作できるようになります。
+
+* 合計コレクターのWebhook ペイロード （割引、カスタム料金、商品価格）には、各カート商品の`line_key`と`parent_line_key`が含まれます。
+* 税コレクション Webhook ペイロードの`oopQuote.items`の製品行には、一致するカート項目の`line_key`が含まれます。<!-- CEXT-7102, ACCS-2275 -->
+* アイテムの価格と割引の回答では、未保存のアイテムを`line_key`で参照します。 `price_updates` エントリで`item_id`の代わりに`line_key`を使用するか、`discount_item_id_array`で行キーを一覧表示します。
+* 処理外の合計コレクターのWebhook ペイロードのカート項目には、保存されていない項目が含まれる`is_virtual`が含まれるようになりました。<!-- ACCS-2383 -->
+
+### 顧客の注文編集チェーンのリスト
+
+新しいGraphQL `Customer.order_chains` オブジェクトには、現在のストアビューに対する顧客の注文編集チェーン、元の注文、およびそれから編集されたすべての注文が一覧表示されます。 最新のアクティビティを持つチェーンが最初にリストされます。<!-- ACCS-2226, ACCS-2248 -->
+
+この機能を有効にするには、Adobe Commerce カスタマーサクセスマネージャーにお問い合わせいただくか、サポートチケットを作成してください。
+
+### 配送料を利用不可としてマーク
+
+`plugin.magento.out_of_process_shipping_methods.api.shipping_rate_repository.get_rates` Webhook応答に、レートの`error_message`を含めることができるようになりました。 ストアフロントに、メッセージと`available: false`が記載されたキャリアが表示されます。 通信事業者のその他の料金は引き続き利用可能です。 メッセージを含まないレートを非表示にするには、`remove: true`を引き続き使用します。<!-- ACCS-2359 -->
+
+### すぐに利用できるオンライン決済の返金
+
+請求書からクレジットメモを作成する際に、プロセス外の支払い方法で&#x200B;**[!UICONTROL Refund Online]** ボタンを表示できるようになりました。 支払い方法に表示するには、支払い方法の`custom_config`に`{"key": "allow_online_refunds", "value": "true"}`を追加します。<!-- ACCS-2200 -->
+
+新しい同期`plugin.magento.out_of_process_payment_methods.api.refund_request.execute` Webhookは、Commerceがクレジットメモを保存する前に、返金の詳細（返金がオンラインかオフラインかを含む）を支払いアプリに送信します。 アプリは、払い戻しを拒否するか、Commerceが内部コメントとしてクレジットメモに追加する`comment`を返すことができます。 [処理中でない支払い返金](https://developer.adobe.com/commerce/extensibility/webhooks/use-cases/oope-refunds)を参照してください。
+
+### 管理者注文作成用の比較対象製品の取得
+
+新しいAdmin REST エンドポイントは、顧客の比較対象の製品を返します。そのため、[!DNL Admin UI SDK]で構築されたカスタムの注文作成ページをカートに追加できます。
+
+* `GET /V1/customers/:customerId/compare-list/items`は、顧客の比較リストの商品を返します。<!-- ACCS-2331 -->
+
+* `GET /V1/customers/:customerId/recently-compared/items`は、顧客の最近比較した商品を返します。<!-- ACCS-2332 -->
+
+`createCompareList`、`addProductsToCompareList`、`assignCompareListToCustomer`のGraphQLの突然変異は、最近ログインした顧客の商品を比較して記録するようになりました。そのため、これらの商品は管理者向け作成注文にも表示されます。<!-- ACCS-2333 -->
+
+この機能を使用するには、[&#x200B; レポートを有効にする](https://experienceleague.adobe.com/ja/docs/commerce-admin/config/general/reports)必要があります。 [!UICONTROL Stores] > [!UICONTROL Configuration] > [!UICONTROL General] > [!UICONTROL Reports] > [!UICONTROL General Options]に移動し、次の設定を確認します。
+
+* **[!UICONTROL Enable Reports]**&#x200B;を&#x200B;**[!UICONTROL Yes]**&#x200B;に設定
+* **[!UICONTROL Enable "Add Product To Compare List" Report]**&#x200B;を&#x200B;**[!UICONTROL Yes]**&#x200B;に設定
+
+### 各クーポンの有効期限の設定
+
+特定のクーポンを使用するカート価格ルールで、クーポンコードごとに有効期限を設定できるようになりました。<!-- CCSAAS-5883 -->
+
+クーポンの有効期限を使用するには、カート価格ルールの&#x200B;**[!UICONTROL Use individual coupon expiration dates]**&#x200B;をオンにします。 このオプションは、クーポンコードを自動生成しない[!UICONTROL Specific Coupon] ルールで使用できます。
+
+### 機能強化とバグ修正
+
+このリリースには、次の選択した機能強化、最適化、およびバグ修正が含まれています。
+
+* 会社アドレス REST APIは、`GET`件の応答で`is_default`を返し、アドレスを作成または更新するときに受け入れるようになりました。<!-- USF-4552 -->
+
+* 商品を追加する前に、`addProductsToRequisitionList` GraphQLの変異で、お客様が購買依頼リストに属していることが確認されるようになりました。<!-- CCSAAS-5854 -->
+
+* 正常な応答を返す際に、B2B企業のREST APIが会社名と住所を切り捨てる問題を修正しました。 会社名は最大255文字までサポートされるようになりました。<!-- CCSAAS-5581 -->
+
+* REST APIを介してカテゴリを移動すると成功が返されたが、カテゴリを正しい位置に配置しなかった問題を修正しました。<!-- ACCS-2203 -->
+
+* アドレス検証Webhookによって返されたエラーを含むアドレス検証エラーが、汎用の「アドレスを保存できませんでした」メッセージに置き換えられた問題を修正しました。<!-- CEXT-7068 -->
+
+* `company.addresses.items.custom_attributes`がGraphQLの応答で空の配列を返す問題を修正しました。<!-- USF-4541 -->
+
+* 新しく作成された会社のデフォルトユーザーの役割に、会社のアドレスを表示する権限が含まれていない問題を修正しました。<!-- USF-4556 -->
+
+* 管理者ユーザーが出品者支援の購入セッションを終了した後、顧客がログインできない問題を修正しました。<!-- USF-4160 -->
+
+* 在庫の戻り通知メールと価格通知メールの製品リンクで間違ったURLが使用される問題を修正しました。<!-- ACCS-2347 -->
+
+* [!DNL Commerce Admin]でのWebhookの編集または削除が失敗する可能性がある問題を修正しました。<!-- CEXT-6965 -->
+
+{{accs-release}}
+
+>[!ENDSHADEBOX]
+
+## 2026年12月 – リリース #1
 
 <!-- [!BADGE Sandbox]{type=Caution tooltip="The items listed are currently only available in Sandbox environments. Adobe makes new releases available in Sandbox environments first to provide time to test upcoming changes before the release is available on Production environments."} -->
 

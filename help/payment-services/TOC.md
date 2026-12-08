@@ -7,9 +7,9 @@ role: Admin, Leader, User
 feature: Payments, Checkout
 recommendations: noDisplay
 nudge: true
-source-git-commit: d2bcc58f34af50f26d4a4f082e5b3fc30089ab58
+source-git-commit: 57d4cdce5c3daceb540ff184036049512d9c3f58
 workflow-type: tm+mt
-source-wordcount: '121'
+source-wordcount: '127'
 ht-degree: 2%
 ---
 
@@ -24,6 +24,9 @@ ht-degree: 2%
   - [&#x200B; [!DNL Payment Services] 拡張機能のインストール](install.md)
   - [インスタンスの接続](connect.md)
   - [テストサンドボックスの設定](sandbox.md)
+  - Hyvä実装 {#hyva-implementation}
+    - [ヒヴァのテーマ](hyva-themes.md)
+    - [Hyvä チェックアウト](hyva-checkout.md)
   - [実稼動用に有効](production.md)
 - [!DNL Payment Services]の設定 {#configure}
   - [[!DNL Payment Services] ホーム](payments-home.md)

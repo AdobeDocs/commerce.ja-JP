@@ -9,6 +9,12 @@ recommendations: noCatalog
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -25,9 +31,9 @@ role_v2:
     internal-label: Leader
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
-source-wordcount: '539'
+source-wordcount: '553'
 ht-degree: 1%
 ---
 
@@ -56,6 +62,8 @@ Adobe CommerceとMagento Open Sourceの[!DNL Payment Services]は、完全に統
 このガイドでは、[!DNL Payment Services]がどのようにコマース業務を変革できるのか関心がある場合や、[!DNL Payment Services]に関する詳細な技術的ガイダンスが必要な場合に、Adobe CommerceとMagento Open Sourceについて説明します。
 
 機能や利点など、すぐに利用できる決済ソリューションの概要については、[主な利点](introduction.md)から始めてください。 実装に関する手順ごとの手順については、[&#x200B; オンボーディング &#x200B;](onboard.md)にスキップしてください。
+
+Hyväを使用しているストアについては、[Hyvä Themes](hyva-themes.md)および[Hyvä Checkout](hyva-checkout.md)のインストール手順を参照してください。
 
 <table style="table-layout:fixed">
 <tr style="border: 0;">

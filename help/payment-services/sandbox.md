@@ -8,6 +8,12 @@ feature: Payments, Checkout, Configuration, Install, Paas, Saas
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -29,9 +35,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: '778'
+source-wordcount: '774'
 ht-degree: 0%
 ---
 # テストサンドボックスの設定
@@ -52,7 +58,7 @@ PayPal サンドボックスアカウントでは、テストモードで[!DNL P
 
       サンドボックス PayPal オンボーディングプロセス中にPayPal サンドボックスアカウントを作成した場合、メールを確認できないため、[&#x200B; オンボーディングサンドボックスをリセット &#x200B;](#reset-your-sandbox-account)する必要があります。
 
-   1. アカウントタイプとして「**[!UICONTROL Business]**」を選択し、**[!UICONTROL Create]**&#x200B;をクリックします。
+   1. Select **[!UICONTROL Business]**&#x200B;をアカウントタイプとして使用し、**[!UICONTROL Create]**&#x200B;をクリックします。
    1. _[!UICONTROL Sandbox Accounts]_&#x200B;セクションで、作成したサンドボックスアカウントの&#x200B;_[!UICONTROL Manage accounts]_&#x200B;列にある3つのドットをクリックします。
    1. **[!UICONTROL View/edit account]**&#x200B;をクリックします。
 
@@ -91,12 +97,12 @@ PayPal サンドボックスアカウントでは、テストモードで[!DNL P
 
 サンドボックスアカウントをリセットするには：
 
-1. **[!UICONTROL Reset sandbox]**&#x200B;をクリックします。 [PayPal ビジネス サンドボックス アカウントを作成](https://developer.paypal.com/docs/api-basics/sandbox/accounts/#create-a-business-sandbox-account)。
+1. **[!UICONTROL Reset sandbox]**&#x200B;をクリックします。 [PayPal ビジネス サンドボックス アカウントを作成](https://developer.paypal.com/sandbox-testing/accounts#create-a-sandbox-account)。
 1. **[!UICONTROL Sandbox onboarding]**&#x200B;をクリックし、次の手順を完了します。
 
 ## 連絡先電話番号を有効にする
 
-連絡先電話番号を使用すると、PayPalがお客様から収集する連絡先電話番号を取得できます。 PayPalは常にPayPal アカウント所有者から連絡先電話番号を収集し、IDの確認を支援し、アカウントの問題の解決やフルフィルメントプロセスの完了のために連絡を取ります。 しかし、PayPalは、売上に悪影響を与える可能性があるため、販売店から直接問い合わせ先電話番号を使用することを推奨しません。 詳しくは、[PayPalの問い合わせ先電話番号](https://www.sandbox.paypal.com/businessmanage/preferences/website)のドキュメントを参照してください。
+連絡先電話番号を使用すると、PayPalがお客様から収集する連絡先電話番号を取得できます。 PayPalは常にPayPal アカウント所有者から連絡先電話番号を収集し、IDの確認を支援し、アカウントの問題の解決やフルフィルメントプロセスの完了のために連絡を取ります。 しかし、PayPalは、売上に悪影響を与える可能性があるため、販売店から直接問い合わせ先電話番号を使用することを推奨しません。 詳しくは、[PayPalの問い合わせ先電話番号](https://www.sandbox.paypal.com/unifiedsettings/webPreferences)のドキュメントを参照してください。
 
 この機能は既定では`off`です。 有効にすると、顧客がチェックアウトページ外でブランドのチェックアウトフローを完了したときに、ストア管理者は電話番号を確認できます。
 
@@ -122,7 +128,7 @@ PayPal サンドボックスアカウントでは、テストモードで[!DNL P
 
 1. **[!UICONTROL Method]**&#x200B;を`Sandbox`に設定します。
 
-1. **[!UICONTROL Buyer's country]** ドロップダウンから目的の国を選択します。
+1. **[!UICONTROL Buyer's country]** ドロップダウンから目的の国をSelectします。
 
 1. **[!UICONTROL Save Config]**&#x200B;をクリックして変更を保存します。
 

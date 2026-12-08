@@ -7,6 +7,12 @@ redirect_from: https://experienceleague.adobe.com/docs/commerce-merchant-service
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -21,9 +27,9 @@ role_v2:
     internal-label: Leader
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: d2bcc58f34af50f26d4a4f082e5b3fc30089ab58
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: '729'
+source-wordcount: '727'
 ht-degree: 0%
 ---
 # セキュリティとコンプライアンス
@@ -42,7 +48,7 @@ PCI （Payment Card Insutry）は、インターネット上でクレジット�
 
 詳しくは、[PCI認定ガイドライン &#x200B;](https://experienceleague.adobe.com/ja/docs/commerce-admin/start/compliance/payments/compliance-pci){target="_blank"}を参照してください。
 
-加盟店は、[自己評価アンケート（SAQ） &#x200B;](https://www.pcisecuritystandards.org/pci_security/completing_self_assessment){target="_blank"}に回答できます。これは、クレジットカード情報のセキュリティを評価するための自己検証ツールです。
+加盟店は、[自己評価アンケート（SAQ） &#x200B;](https://www.pcisecuritystandards.org/merchants/){target="_blank"}に回答できます。これは、クレジットカード情報のセキュリティを評価するための自己検証ツールです。
 
 ### クレジットカード情報フィールド
 
@@ -69,7 +75,7 @@ PCI 3-D Secure （3DS）は、オンラインでクレジットカードを購�
 >[!MORELIKETHIS]
 >
 > * 詳しくは、設定[&#128279;](configure-admin.md#3ds)の3DSを参照してください。
-> * 3DS テスト用の特定のクレジットカードについて詳しくは、PayPal開発者ドキュメントの[&#x200B; テストカード &#x200B;](https://developer.paypal.com/docs/checkout/advanced/customize/3d-secure/test/)を参照してください。
+> * 3DS テスト用の特定のクレジットカードについて詳しくは、PayPal開発者ドキュメントの[&#x200B; テストカード &#x200B;](https://developer.paypal.com/v5/expanded/3d-secure/test-scenarios)を参照してください。
 
 ### カード保管
 

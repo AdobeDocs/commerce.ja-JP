@@ -1,13 +1,19 @@
 ---
-title: '[!DNL Payment Services]設定'
+title: '[!DNL Payment Services]の設定'
 description: インストール後、ストア設定のAdminで[!DNL Payment Services]を設定できます。
 role: Admin, User
 level: Intermediate
 exl-id: e1a3269d-bdf9-4b0f-972f-e8a0ef469503
-feature: Payments, Checkout, Configuration, Paas, Saas
+feature: Payments, Checkout, Configuration
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -27,46 +33,66 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: d2bcc58f34af50f26d4a4f082e5b3fc30089ab58
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
-source-wordcount: '3911'
+source-wordcount: '3885'
 ht-degree: 0%
 ---
-# [!DNL Payment Services]設定
+# [!DNL Payment Services]の設定
 
 管理者の便利な設定オプションを使用して、[!DNL Payment Services]をニーズに合わせてカスタマイズできます。
 
-管理者で[!DNL Adobe Commerce]および[!DNL Magento Open Source]の[!DNL Payment Services]を設定する場合、これらの設定は&#x200B;_[!UICONTROL General Configuration]_&#x200B;の_[!UICONTROL Method]_ フィールドで設定されている環境にのみ適用されます。 設定フィールドで行った変更は、_[!UICONTROL Method]_&#x200B;の選択を切り替えることとは関係ありません。メソッドを切り替えた場合、選択はリセットされません。
+管理者で[!DNL Adobe Commerce]および[!DNL Magento Open Source]の[!DNL Payment Services]を設定する場合、これらの設定は&#x200B;_[!UICONTROL General Configuration]_&#x200B;の_[!UICONTROL Method]_ フィールドで設定された環境に適用されます。 設定フィールドで行った変更は、_[!UICONTROL Method]_&#x200B;の選択を切り替えることとは関係ありません。メソッドを切り替えた場合、選択はリセットされません。
 
-**複数のweb サイト** （およびストアビュー）で1つのCommerce インスタンスを実行する場合、一部のweb サイトに&#x200B;**異なるPayPal マーチャント アカウント**&#x200B;が必要になる場合があります。 [!DNL Payment Services]では、**グローバル** （デフォルト）スコープでインスタンスを設定してオンボーディングした後、管理画面で&#x200B;**web サイト範囲**&#x200B;のPayPal オンボーディングを完了できます。 Web サイトに対応するPayPal アカウントをオンボーディングするための前提条件と完全な手順については、[Web サイトに対応する別のPayPal アカウントを接続する](connect-website-account.md)を参照してください。
+複数のweb サイト（およびストアビュー）を持つ単一のCommerce インスタンスを実行する場合、一部のweb サイトに対して別のPayPal マーチャント アカウントが必要になる場合があります。 [!DNL Payment Services]は、インスタンスを設定し、グローバル（デフォルト）スコープでオンボーディングした後、管理者がweb サイトのスコープを指定したPayPal オンボーディングをサポートしています。 Web サイトに対応するPayPal アカウントをオンボーディングするための前提条件と完全な手順については、[Web サイトに対応する別のPayPal アカウントを接続する](connect-website-account.md)を参照してください。
+
+Hyväを使用しているストアについては、[Hyvä Themes](hyva-themes.md#configure-payment-methods)および[Hyvä Checkout](hyva-checkout.md#configure-payment-methods)の設定手順と制限を参照してください。
 
 ## 一般設定
 
-ストアと&#x200B;_[!UICONTROL Merchant Location]_&#x200B;に対して[!DNL Payment Services]を有効にし、_[!UICONTROL General Configuration]_ セクションでサンドボックステストまたはライブ支払いを有効にすることができます。
+「_[!UICONTROL General Configuration]_」セクションで、加盟店の国を設定し、「支払いサービス」を有効にし、「サンドボックスのテスト」または「実稼動支払い」を選択します。
 
 1. _管理者_ サイドバーで、**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**&#x200B;に移動します。
+
 1. 左側のパネルで、**[!UICONTROL Sales]**&#x200B;を展開し、**[!UICONTROL Payment Methods]**&#x200B;を選択します。
+
 1. _[!UICONTROL Merchant Location]_&#x200B;に_[!UICONTROL Merchant Country]_ フィールドを設定します。 _[!UICONTROL Merchant Country]_&#x200B;が指定されていない場合は、一般設定の&#x200B;_[!UICONTROL Default Country]_&#x200B;が使用されます。
-1. _[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_&#x200B;セクションを展開して、_[!UICONTROL [!DNL Payment Services]]_ セクションにアクセスします。
-1. _[!UICONTROL [!DNL Payment Services]]_&#x200B;セクションで、_[!UICONTROL General Configuration]_ セクションを展開します。
-1. **Enable**&#x200B;の場合は、ストアで[!DNL Payment Services]を有効にするために`Yes`に設定します。
+
+1. _[!UICONTROL Payment Services]_&#x200B;セクションにアクセスするには、_[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_ セクションを展開します。
+
+1. _[!UICONTROL Payment Services]_&#x200B;セクションで、_[!UICONTROL General Configuration]_ セクションを展開します。
+
+1. ストアの[!DNL Payment Services]を有効にするには、**Enable**&#x200B;を`Yes`に設定します。
+
 1. **メソッド**&#x200B;の場合、ストアの[!DNL Payment Services]をまだテストしている場合は`Sandbox`に、ライブ支払いを有効にする準備ができている場合は`Production`に設定します。
-1. **[!UICONTROL Payment Services Sandbox ID]**&#x200B;および&#x200B;**[!UICONTROL Payment Services Production ID]**&#x200B;の値は、[Commerce Services Connector](../landing/saas.md){target=_blank}を設定し、初めて[!DNL Payment Services] ダッシュボードにアクセスすると、自動的に入力されます。 これは、サンドボックスや実稼動環境のオンボーディングを完了するために実行します。 これらの値は、SaaS IDを[!DNL Payment Services]に関連付けます。
+
+1. [!UICONTROL Payment Services Sandbox ID]および[!UICONTROL Payment Services Production ID] フィールドに値が含まれていることを確認します。
+
+   [!DNL Payment Services]は、[Commerce Services Connector](../landing/saas.md){target=_blank}を設定し、[!DNL Payment Services] ダッシュボードを初めて開いた後、これらのフィールドに自動的に入力します。 これらのIDは、Commerce Services データスペースを[!DNL Payment Services]にリンクします。
 
    >[!WARNING]
    >
    > Commerce Services Connectorでデータスペース IDを変更する必要がある場合は、[!DNL Payment Services] IDをリセットする必要があります。 「**決済サービス IDのリセット**」をクリックして、サンドボックス IDをリセットします。 [!DNL Payment Services] サンドボックス IDをリセットした場合は、再度オンボーディングする必要があります。
 
-1. **[!UICONTROL PayPal Merchant ID]**&#x200B;と&#x200B;**[!UICONTROL PayPal Merchant Status]**&#x200B;の値は、初めて[!DNL Payment Services] ダッシュボードにアクセスすると、PayPalによって自動的に提供されます。
-1. **ソフト記述子** （ストア/ブランド/カタログ間で区切る顧客トランザクション銀行取引明細書に表示されるカスタム値）の場合、`Soft descriptor`または既存の値を置き換えて、テキストフィールドにカスタムテキスト（最大22文字）を追加します。
-1. [!DNL Payment Services] 2.17.0以降を使用している対象となるマーチャントの場合、**[!UICONTROL Over Capture Enabled]**&#x200B;を`Yes`に設定して[overcapture](over-capture.md)を有効にします。 PayPalのオーバーキャプチャ契約が必要です。支払い方法の&#x200B;**[!UICONTROL Payment Action]**&#x200B;を`Authorize`に設定する必要があります。
-1. **[!UICONTROL Save Config]**&#x200B;をクリックして変更を保存します。
+1. [!UICONTROL PayPal Merchant ID]および[!UICONTROL PayPal Merchant Status] フィールドに値が含まれていることを確認します。
+
+   PayPalは、[!DNL Payment Services] ダッシュボードを初めて開いたときに、これらの値を自動的に提供します。
+
+1. **[!UICONTROL Soft Descriptor]**&#x200B;に、カスタムテキスト（最大22文字）を入力し、`Soft descriptor`または既存の値を置き換えます。
+
+   このテキストは、顧客の銀行取引明細書に表示され、様々な店舗、ブランド、カタログとの取引を区別するのに役立ちます。
+
+1. [!DNL Payment Services] 2.17.0以降を使用して対象となるマーチャントである場合、**[!UICONTROL Over Capture Enabled]**&#x200B;を`Yes`に設定して[overcapture](over-capture.md)を有効にします。
+
+   このオプションでは、支払い方法にPayPalのオーバーキャプチャ契約と[!UICONTROL Payment Action]の値`Authorize`が必要です。
+
+1. **[!UICONTROL Save Config]**&#x200B;をクリックします。
 1. **[!UICONTROL System]** > **[!UICONTROL Cache Management]**&#x200B;に移動し、**[!UICONTROL Flush Cache]**&#x200B;をクリックして、無効なすべてのキャッシュを更新します。
 
 ### 設定オプション
 
 | フィールド | 範囲 | 説明 |
-|---|---|---|
+| --- | --- | --- |
 | [!UICONTROL Enable] | web サイト | Web サイトの[!DNL Payment Services]を有効または無効にします。 オプション：`[!UICONTROL Yes]` / `[!UICONTROL No]` |
 | [!UICONTROL Over Capture Enabled] | web サイト | PayPalのオーバーキャプチャ契約を持つ対象となるマーチャントの[&#x200B; オーバーキャプチャ &#x200B;](over-capture.md)を有効または無効にします。 [!DNL Payment Services] 2.17.0以降と`Authorize`の支払いアクションが必要です。 オプション：`[!UICONTROL Yes]` / `[!UICONTROL No]`。 既定：`[!UICONTROL No]`。 |
 | [!UICONTROL Method] | ストアビュー | ストアのメソッドまたは環境を設定します。 オプション：[!UICONTROL Sandbox] / [!UICONTROL Production] |
@@ -92,15 +118,15 @@ ht-degree: 0%
 
 1. **[!UICONTROL Payment Services Sandbox ID]**&#x200B;と&#x200B;**[!UICONTROL Payment Services Production ID]**&#x200B;は[一般設定](#general-configuration)に入力されています。
 
-1. **グローバル**&#x200B;のPayPal マーチャント アカウントは&#x200B;**接続**&#x200B;であり、そのデフォルトスコープに対して&#x200B;**完了したPayPal オンボーディング**&#x200B;があります（**[!UICONTROL PayPal Merchant ID]**&#x200B;と関連フィールドは、[一般設定](#general-configuration)で説明されているように、グローバル スコープに入力されます）。
+1. グローバル PayPal マーチャント アカウントが接続され、そのデフォルトのスコープのPayPal オンボーディングが完了しました（**[!UICONTROL PayPal Merchant ID]**&#x200B;および関連フィールドは、[一般設定](#general-configuration)で説明されているように、グローバル スコープに入力されます）。
 
-   グローバルオンボーディングが完了していない場合は、設定範囲を&#x200B;**[!UICONTROL Website]**&#x200B;に切り替え、**[!UICONTROL Payment Methods]**&#x200B;で&#x200B;**[!UICONTROL Payment Services]**&#x200B;を開き、**[!UICONTROL Connect different account]** ボタンは&#x200B;**無効**&#x200B;です。コネクタの設定を完了し、最初に&#x200B;**グローバル**&#x200B;のPayPal オンボーディングを行います。
+   グローバル オンボーディングが不完全な場合、[!UICONTROL Website]の範囲の[!UICONTROL Payment Methods] > [!UICONTROL Payment Services]で[!UICONTROL Connect different account] ボタンが無効になります。 別のアカウントを接続する前に、Commerce Services Connectorの設定とPayPal オンボーディングをグローバル（デフォルト）範囲で完了します。
 
 ## [!UICONTROL Credit Card Fields]
 
 [!UICONTROL Credit Card Fields]の支払いオプションは、クレジットカードまたはデビットカードの支払い方法にシンプルで安全なチェックアウトを提供します。
 
-詳しくは、[支払いオプション &#x200B;](payments-options.md#paypal-payment-buttons)を参照してください。
+詳しくは、[支払いオプション &#x200B;](payments-options.md#credit-card-fields)を参照してください。
 
 1. _管理者_ サイドバーで、**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**&#x200B;に移動します。
 1. 左側のパネルで、**[!UICONTROL Sales]**&#x200B;を展開し、**[!UICONTROL Payment Methods]**&#x200B;を選択します。
@@ -132,7 +158,7 @@ ht-degree: 0%
 
 ## [!UICONTROL Fastlane]
 
-[[!DNL Fastlane by PayPal]](https://www.paypal.com/us/cshelp/article/what-is-fastlane-by-paypal-help1096)は、オンラインで安全に支払うための高速で簡単な方法です。 **ゲストチェックアウト**&#x200B;中に、今後さらに迅速に購入できるように、カードと配送情報を安全に保存できます。
+[[!DNL Fastlane by PayPal]](https://www.paypal.com/us/cshelp/article/what-is-fastlane-by-paypal-help1096)では、ゲストチェックアウト時にカードと配送情報を保存して、今後の購入を迅速に行うことができます。
 
 詳しくは、[支払いオプション &#x200B;](payments-options.md#fastlane-button)を参照してください。
 
@@ -212,18 +238,18 @@ ht-degree: 0%
 
 ## [!UICONTROL Apple Pay]
 
-[!DNL Apple Pay]を使用すると、マーチャントは安全で高速かつシームレスなチェックアウト体験を提供でき、1 アカウントにつき最大99 ドメインをサポートできます。 **Safari** （macOSおよびiOS）では、[!DNL Apple Pay] ボタンは、チェックアウトの開始時（express）と最終チェックアウトページの両方で、お客様のデバイスから支払い、連絡先、配送情報を自動的に入力します。 **Chrome、Firefox、またはMicrosoft Edge**&#x200B;では、[!DNL Apple Pay]は&#x200B;**express checkout**&#x200B;および&#x200B;**final checkout ステップ**&#x200B;の両方で利用できます。デスクトップでは、QR コードと&#x200B;**iPhone** （iOS 18以降）が表示され、買い物客はApple支払い用紙で支払いを完了できます。 Express チェックアウトを行う場所で、**[!UICONTROL Show Apple Pay on product detail page]**&#x200B;またはその他のプレースメントが有効になっていることを確認してください。
+[!DNL Apple Pay]を使用すると、マーチャントは安全で高速かつシームレスなチェックアウト体験を提供でき、1 アカウントにつき最大99 ドメインをサポートできます。 **Safari** （macOSおよびiOS）では、[!DNL Apple Pay] ボタンは、チェックアウトの開始時（express）と最終チェックアウトページの両方で、お客様のデバイスから支払い、連絡先、配送情報を自動的に入力します。 **Chrome、Firefox、またはMicrosoft Edge**&#x200B;では、[!DNL Apple Pay]は&#x200B;**express チェックアウト**&#x200B;および&#x200B;**最終チェックアウト手順**&#x200B;中に利用できます。 デスクトップでは、QR コードと&#x200B;**iPhone** （iOS 18以降）を使用して、買い物客はApple支払い用紙で支払いを完了できます。 Express チェックアウトを行う場所で、**[!UICONTROL Show Apple Pay on product detail page]**&#x200B;またはその他のプレースメントが有効になっていることを確認してください。
 
 >[!IMPORTANT]
 >
-> Appleは、未確認のドメインからの支払いを拒否します。 加盟店は、Appleの「支払い」ボタンが使用されているドメインを確認する必要があります。 国の制限が適用されます。 ドメイン認証要件について詳しくは、[Apple Pay ドキュメント &#x200B;](https://developer.apple.com/documentation/apple_pay_on_the_web)を参照してください。
+> Appleは、未確認のドメインからの支払いを拒否します。 加盟店は、Appleの「支払い」ボタンが使用されているドメインを確認する必要があります。 国の制限が適用されます。 ドメイン認証要件について詳しくは、[Apple Pay ドキュメント &#x200B;](https://developer.apple.com/documentation/applepayontheweb/)を参照してください。
 
 詳しくは、[支払いオプション &#x200B;](payments-options.md#apple-pay-button)を参照してください。
 
 1. _管理者_ サイドバーで、**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**&#x200B;に移動します。
 1. 左側のパネルで、**[!UICONTROL Sales]**&#x200B;を展開し、**[!UICONTROL Payment Methods]**&#x200B;を選択します。
 1. _[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_&#x200B;セクションを展開します。
-1. _[!UICONTROL [!DNL Payment Services]]_&#x200B;セクションで、_[!UICONTROL Apple Pay]_ セクションを展開します。
+1. _[!UICONTROL Payment Services]_&#x200B;セクションで、_[!UICONTROL Apple Pay]_ セクションを展開します。
 1. 「**[!UICONTROL Title]**」に、チェックアウト時に表示される支払い方法の名前を変更するテキスト（必要に応じて）を入力します。
 1. 支払いアクション [&#128279;](production.md#set-payment-services-as-payment-method)を設定するには、**[!UICONTROL Authorize]**&#x200B;または&#x200B;**[!UICONTROL Authorize and Capture]**&#x200B;を選択します。
 1. Adobe Commerceで[!DNL Apple Pay] オプションを有効にする場所を指定するには、必要に応じて次のオプションで`Yes`を選択します。
@@ -259,7 +285,7 @@ ht-degree: 0%
 1. _管理者_ サイドバーで、**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**&#x200B;に移動します。
 1. 左側のパネルで、**[!UICONTROL Sales]**&#x200B;を展開し、**[!UICONTROL Payment Methods]**&#x200B;を選択します。
 1. _[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_&#x200B;セクションを展開します。
-1. _[!UICONTROL [!DNL Payment Services]]_&#x200B;セクションで、_[!UICONTROL Google Pay]_ セクションを展開します。
+1. _[!UICONTROL Payment Services]_&#x200B;セクションで、_[!UICONTROL Google Pay]_ セクションを展開します。
 1. （オプション） **[!UICONTROL Title]** フィールドに新しい名前を入力して、チェックアウト時に表示される支払い方法の名前を変更します。
 1. [**[!UICONTROL Authorize]**&#x200B;または&#x200B;**[!UICONTROL Authorize and Capture]**&#x200B;を選択して、支払いアクション &#x200B;](production.md#set-payment-services-as-payment-method)を設定します。
 1. Adobe Commerceで[!DNL Google Pay] オプションを有効にする場所を指定するには、必要に応じて次のオプションで`Yes`を選択します。
@@ -306,7 +332,7 @@ ht-degree: 0%
 
 管理画面でPayPal支払いボタン支払いオプションを有効にして設定できます。
 
-[!DNL Payment Services] 2.17.0以降では、**[!UICONTROL Skip Review]**&#x200B;は、買い物客がPayPal支払いモーダルを離脱した後にPayPal Express チェックアウトに加盟店レビューページを含めるかどうかを制御します。 このレビューページは、PayPalの支払い方法とは別のものです。 詳しくは、[PayPal Express レビューページ &#x200B;](payments-options.md#paypal-express-review-page)を参照してください。
+[!DNL Payment Services] 2.17.0以降では、**[!UICONTROL Skip Review]**&#x200B;は、買い物客がPayPal支払いモーダルを離脱した後にPayPal Express Checkoutに加盟店レビューページを含めるかどうかを制御します。 このレビューページは、PayPalの支払い方法とは別のものです。 詳しくは、[PayPal Express レビューページ &#x200B;](payments-options.md#paypal-express-review-page)を参照してください。
 
 1. _管理者_ サイドバーで、**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**&#x200B;に移動します。
 1. 左側のパネルで、**[!UICONTROL Sales]**&#x200B;を展開し、**[!UICONTROL Payment Methods]**&#x200B;を選択します。
@@ -314,7 +340,7 @@ ht-degree: 0%
 1. _[!UICONTROL Payment Services]_&#x200B;セクションで、_[!UICONTROL PayPal payment buttons]_ セクションを展開します。
 1. チェックアウト時に表示される支払い方法の名前を変更するには、_[!UICONTROL Title]_&#x200B;フィールドを編集します。
 1. 支払いアクション [&#128279;](production.md#set-payment-services-as-payment-method)を設定するには、**[!UICONTROL Authorize]**&#x200B;または&#x200B;**[!UICONTROL Authorize and Capture]**&#x200B;を選択します。
-1. PayPal Express チェックアウトの場合、**[!UICONTROL Skip Review]**&#x200B;を`No`に設定して、買い物客が注文する前に加盟店のレビューページを表示するか、`Yes`にスキップします。
+1. PayPal Express Checkoutの場合、**[!UICONTROL Skip Review]**&#x200B;を`No`に設定して、買い物客が注文する前に加盟店レビューページを表示するか、`Yes`にスキップします。
 1. チェックアウトページで支払い方法を優先するには、**[!UICONTROL Sort order]** フィールドに`Numeric Only`値を入力します。
 1. [後払いメッセージ &#x200B;](payments-options.md#pay-later-button)を有効または無効にするには、**[!UICONTROL Display Pay Later Message]**&#x200B;の`Yes`/`No`を選択します。
 
@@ -376,7 +402,7 @@ ht-degree: 0%
 |---|---|---|
 | [!UICONTROL Active] | web サイト | ローカル支払い方法を有効または無効にします。 オプション：`[!UICONTROL Yes]` / `[!UICONTROL No]` |
 | [!UICONTROL Title] | ストアビュー | チェックアウト時および受注グリッドに表示される支払方法名。 オプション：[!UICONTROL text field] |
-| [!UICONTROL Allowed Payment Methods] | web サイト | 提供するLPMを選択します。 メソッドは、請求先住所とweb サイトの通貨がメソッドの要件に一致する顧客にのみ表示されます。 オプション：`Bancontact` / `BLIK` / `eps` / `iDEAL` / `MyBank` / `Przelewy24` |
+| [!UICONTROL Allowed Payment Methods] | web サイト | 提供するLPMのSelect。 メソッドは、請求先住所とweb サイトの通貨がメソッドの要件に一致する顧客にのみ表示されます。 オプション：`Bancontact` / `BLIK` / `eps` / `iDEAL` / `MyBank` / `Przelewy24` |
 | [!UICONTROL Sort Order] | ストアビュー | 使用可能な支払い方法のリスト内のLPM グループの表示位置。 この設定は、すべてのLPMにグループとして適用されます。個々のLPMは個別に並べ替えることはできません。 `Numeric Only`値 |
 
 >[!NOTE]
@@ -385,7 +411,7 @@ ht-degree: 0%
 
 ## 行項目
 
-ライン項目は、商品の詳細、数量、価格などの詳細な注文情報をPayPalに送信します。 この機能はデフォルトで有効になっています。 詳しくは、[行項目](line-items.md)を参照してください。
+ライン項目は、商品の詳細、数量、価格などの詳細な注文情報をPayPalに送信します。 システムは、デフォルトでこの機能を有効にします。 詳しくは、[行項目](line-items.md)を参照してください。
 
 ### 設定オプション
 
@@ -400,7 +426,7 @@ ht-degree: 0%
 1. _管理者_ サイドバーで、**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**&#x200B;に移動します。
 1. 左側のパネルで、**[!UICONTROL Sales]**&#x200B;を展開し、**[!UICONTROL Payment Methods]**&#x200B;を選択します。
 1. _[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_&#x200B;セクションを展開します。
-1. _[!UICONTROL [!DNL Payment Services]]_&#x200B;セクションで、_[!UICONTROL PayPal Smart Button Styling]_ セクションを展開します。
+1. _[!UICONTROL Payment Services]_&#x200B;セクションで、_[!UICONTROL PayPal Smart Button Styling]_ セクションを展開します。
 1. レイアウトを設定するには、**[!UICONTROL Layout]**&#x200B;の`Vertical`または`Horizontal`を選択します
 1. 色を設定するには、**[!UICONTROL Color]**&#x200B;の使用可能な色から選択します。
 1. シェイプを設定するには、**[!UICONTROL Shape]**&#x200B;の`Rectangular`または`Pill`を選択します。
@@ -424,7 +450,7 @@ ht-degree: 0%
 
 ## キャッシュをフラッシュする
 
-Apple Pay、Venmo、PayPal PayLater ボタンの切り替えなど、_Settings_&#x200B;で設定を変更する場合は、ストアに最新の設定が表示されるように、キャッシュを手動でフラッシュします。
+_設定_&#x200B;で設定を変更する場合は、ストアに最新の設定が表示されるように、手動でキャッシュをフラッシュします。
 
 1. _管理者_ サイドバーで、**[!UICONTROL System]** > **[!UICONTROL Cache Management]**&#x200B;に移動します。
 1. **[!UICONTROL Flush Cache]**&#x200B;をクリックして、無効なすべてのキャッシュを更新します。
@@ -450,7 +476,7 @@ Apple Pay、Venmo、PayPal PayLater ボタンの切り替えなど、_Settings_&
 
 ## カード保管
 
-お客様が自分のアカウントのクレジットカード情報を保管（または「保存」）して今後の購入に使用できるようにする機能を有効にできます。
+お客様が自分のマイアカウントにクレジットカード情報を保存し、今後の購入に使用できるようにする機能を有効にできます。
 
 管理画面のカード保管を使用して、既存顧客に対する後続の注文を完了することもできます。
 
@@ -468,7 +494,7 @@ Apple Pay、Venmo、PayPal PayLater ボタンの切り替えなど、_Settings_&
 
 ## 複数のPayPal アカウントを使用
 
-[!UICONTROL Payment Services]では、web サイト レベルで&#x200B;**1**&#x200B;個の加盟店アカウント内で複数のPayPal アカウントを使用できます。 例えば、複数の国（異なる[通貨](https://experienceleague.adobe.com/ja/docs/commerce-admin/stores-sales/site-store/currency/currency)を使用する）でストアを運営している場合、またはビジネスの一部にAdobe Commerceを使用するが&#x200B;_all_&#x200B;を使用しない場合は、複数のPayPal アカウントを使用するように加盟店アカウントを設定できます。
+[!UICONTROL Payment Services]では、web サイト レベルで&#x200B;**1**&#x200B;個の加盟店アカウント内で複数のPayPal アカウントを使用できます。 例えば、複数の国（異なる[通貨](https://experienceleague.adobe.com/ja/docs/commerce-admin/stores-sales/site-store/currency/currency)を使用している）で店舗を運営している場合、またはビジネスの一部にAdobe Commerceを使用する場合に&#x200B;_all_&#x200B;ではなく、複数のPayPal アカウントを使用するように加盟店アカウントを設定できます。
 
 Web サイト、ストア、ストアビューの階層について詳しくは、[&#x200B; サイト、ストア、およびビューの範囲](https://experienceleague.adobe.com/ja/docs/commerce-admin/start/setup/websites-stores-views)を参照してください。
 

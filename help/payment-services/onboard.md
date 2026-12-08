@@ -8,6 +8,12 @@ feature: Payments, Checkout, Integration, Paas, Saas
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -25,14 +31,14 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
-source-wordcount: '633'
+source-wordcount: '650'
 ht-degree: 0%
 ---
 # [!DNL Payment Services] フローのオンボーディング
 
-[!DNL Payment Services]の使用を開始するには、いくつかのオンボーディング手順を完了する必要があります。 正確なガイダンスについては、組織のインスタンスとバージョンに最も適した以下のAdobe Commerce オプションを選択してください。
+[!DNL Payment Services]の使用を開始するには、いくつかのオンボーディング手順を完了する必要があります。 ガイダンスについては、組織のインスタンスとバージョンに最も適した以下のAdobe Commerce オプションを選択してください。
 
 このフロー図は、すべてのバージョンで[!DNL Payment Services]をオンボーディングするための一般的なプロセスを示しています。
 
@@ -40,7 +46,11 @@ ht-degree: 0%
 
 [!DNL Payment Services]のオンボーディングに使用するAdobe Commerceのバージョンについては、以下を参照してください。
 
-## インスタンスとバージョンの検索を支援する
+## Hyvä実装
+
+ストアでHyväを使用している場合は、互換モジュールをインストールする前に、[!DNL Payment Services]のインストール、オンボーディング、設定を完了してください。 要件とインストール手順については、[Hyvä Themes](hyva-themes.md)および[Hyvä Checkout](hyva-checkout.md)を参照してください。
+
+## インスタンスとバージョンの特定
 
 ### Adobe CommerceまたはMagento Open Source | v2.4.7以降
 
@@ -50,7 +60,7 @@ ht-degree: 0%
 
 >[!TAB  サンドボックス ]
 
-このフロー図は、v2.4.7より新しいAdobe CommerceまたはMagento Open Sourceを使用したオンボーディングサンドボックスプロセスを示しています。ここでは、[!DNL Payment Services]はAdobe Commerceですぐに使用できます。
+このフロー図は、[!DNL Payment Services]がAdobe Commerceに含まれている、v2.4.7より新しいAdobe CommerceまたはMagento Open Sourceを使用したオンボーディングサンドボックスプロセスを示しています。
 
 ![&#x200B; オンボーディングフロー](assets/flow-sandbox-configuration-onboarding-2.4.7.png){width="700" zoomable="yes"}
 
@@ -70,10 +80,10 @@ ht-degree: 0%
 
 バージョン v2.4.7以降の&#x200B;**オンボーディング手順パート 2：実稼動**
 
-1. [&#x200B; サンドボックスモードで [!DNL Payment Services] をお支払い方法](production.md#set-payment-services-as-payment-method)として設定し、テスト決済の処理を開始します。
+1. テスト決済の処理を開始するには、サンドボックスモードで[set [!DNL Payment Services] お支払い方法](production.md#set-payment-services-as-payment-method)を設定してください。
 1. ライブオンボーディングを有効にするには、[支払い資格](production.md#request-payments-entitlement-from-adobe)をリクエストします。
 1. Commerce Web サイトのライブ決済を有効にするには、[&#x200B; マーチャントのオンボーディング &#x200B;](production.md#complete-merchant-onboarding)を完了してください。
-1. [加盟店ID [!DNL Payment Services] を取得し、セールス部門に渡して、適切な価格帯を設定します。](production.md#configure-pricing-tier)
+1. [加盟店ID [!DNL Payment Services] を取得し、セールス部門に提供して、適切な価格帯を設定します。](production.md#configure-pricing-tier)
 1. [&#x200B; ライブモード &#x200B;](production.md#enable-live-payments)で [!DNL Payment Services] を有効にして、ライブ決済の処理を開始します。
 1. [&#x200B; サンドボックス &#x200B;](sandbox.md#test-in-sandbox-environment)環境と[実稼動環境](production.md#test-in-production)環境の両方で支払いをテストします。
 
@@ -83,7 +93,7 @@ ht-degree: 0%
 
 ### Adobe CommerceまたはMagento Open Source | v2.4.0-2.4.6 [!BADGE PaaSのみ]{type=Informative tooltip="Cloud プロジェクト上のAdobe Commerce（Adobeで管理されるPaaS インフラストラクチャ）にのみ適用されます。"}
 
-これらのフロー図は、Adobe CommerceまたはMagento Open Source バージョン 2.4.0から2.4.6への[!DNL Payment Services]のオンボーディングの一般的なプロセスを示しています。 オンボーディングを開始するには、[!DNL Payment Services]をダウンロードしてインストールする必要があります。
+これらのフロー図は、Adobe CommerceまたはMagento Open Source バージョン 2.4.0から2.4.6への[!DNL Payment Services]のオンボーディングの一般的なプロセスを示しています。 オンボーディングを開始するには、[!DNL Payment Services]をダウンロードしてインストールしてください。
 
 >[!BEGINTABS]
 
@@ -111,10 +121,10 @@ ht-degree: 0%
 
 **バージョン v2.4.0-2.4.6 パート 2：実稼動**&#x200B;のオンボーディング手順
 
-1. [&#x200B; サンドボックスモードで [!DNL Payment Services] をお支払い方法](production.md#set-payment-services-as-payment-method)として設定し、テスト決済の処理を開始します。
+1. テスト決済の処理を開始するには、サンドボックスモードで[set [!DNL Payment Services] お支払い方法](production.md#set-payment-services-as-payment-method)を設定してください。
 1. ライブオンボーディングを有効にするには、[支払い資格](production.md#request-payments-entitlement-from-adobe)をリクエストします。
 1. Commerce Web サイトのライブ決済を有効にするには、[&#x200B; マーチャントのオンボーディング &#x200B;](production.md#complete-merchant-onboarding)を完了してください。
-1. [加盟店ID [!DNL Payment Services] を取得し、セールス部門に渡して、適切な価格帯を設定します。](production.md#configure-pricing-tier)
+1. [加盟店ID [!DNL Payment Services] を取得し、セールス部門に提供して、適切な価格帯を設定します。](production.md#configure-pricing-tier)
 1. [&#x200B; ライブモード &#x200B;](production.md#enable-live-payments)で [!DNL Payment Services] を有効にして、ライブ決済の処理を開始します。
 1. [&#x200B; サンドボックス &#x200B;](sandbox.md#test-in-sandbox-environment)環境と[実稼動環境](production.md#test-in-production)環境の両方で支払いをテストします。
 
