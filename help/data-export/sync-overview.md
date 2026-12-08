@@ -48,7 +48,7 @@ SaaS データ書き出しは、データを最新の状態に保つために、
 
 次の図は、SaaS データ書き出しフローを示しています。
 
-Adobe Commerce](assets/data-export-flow.png){width="900" zoomable="yes"}の![SaaS データ書き出し収集と同期フロー
+Adobe Commerce![&#128279;](assets/data-export-flow.png){width="900" zoomable="yes"}のSaaS データ書き出し収集と同期フロー
 
 [!DNL Adobe Commerce]でカタログデータが変更されると、同期はこれらのステージを移動します。
 
@@ -57,16 +57,16 @@ Adobe Commerce](assets/data-export-flow.png){width="900" zoomable="yes"}の![Saa
 1. **データの収集と変換** - フィード スキーマ [`et_schema.xml`](extensibility-and-customizations.md#feed-schema-overview)に登録されているプロバイダーは、フィールド データを収集します。
 1. **ハッシュ重複排除** - フィード項目ごとにコンテンツハッシュが計算されます。 前回の書き出しからハッシュが変更されていない項目はスキップされるので、変更されたデータのみが送信されます。
 1. **HTTP送信** - フィード項目は、認証されたHTTP POST バッチとしてAdobe SaaS フィード取得サービスに送信されます。
-1. **ステータスの永続性** - API応答のステータスが、各項目の[ フィードテーブル ](reference/feed-table-reference.md)に書き戻されます。
+1. **ステータスの永続性** - API応答のステータスが、各項目の[&#x200B; フィードテーブル &#x200B;](reference/feed-table-reference.md)に書き戻されます。
 1. **失敗の再試行** – 書き出しに失敗したアイテムは、スケジュールされたcron ジョブによって自動的に再試行されます。
 
 >[!NOTE]
 >
->[!DNL Adobe Commerce Optimizer Connector]回のデプロイメントの場合、[!DNL SaaS Data Export]はエンティティの変更の検出とフィード アセンブリを処理します。 その後、コネクタはフィードを[!DNL Catalog Data Ingestion API]形式にマッピングし、[!DNL Adobe Commerce Optimizer]に送信します。 スコープの制御、送信、エラー処理については、[ コネクタ同期パイプライン ](../aco-connector/connector-sync-pipeline.md)を参照してください。
+>[!DNL Adobe Commerce Optimizer Connector]回のデプロイメントの場合、[!DNL SaaS Data Export]はエンティティの変更の検出とフィード アセンブリを処理します。 その後、コネクタはフィードを[!DNL Catalog Data Ingestion API]形式にマッピングし、[!DNL Adobe Commerce Optimizer]に送信します。 スコープの制御、送信、エラー処理については、[&#x200B; コネクタ同期パイプライン &#x200B;](../aco-connector/connector-sync-pipeline.md)を参照してください。
 
 >[!NOTE]
 >
->スムーズなスケジュール設定を実現し、サイト運用の中断を回避するために、Adobeでは、データフィードの同期を開始する前に、データ量と同期時間を見積もることをお勧めします。 この見積もりは、初回の同期や、大量価格の変更などの大規模なカタログ更新を計画する際に重要です。 詳しくは、[ データ同期のデータ量と送信時間の見積もり](estimate-data-volume-sync-time.md)を参照してください
+>スムーズなスケジュール設定を実現し、サイト運用の中断を回避するために、Adobeでは、データフィードの同期を開始する前に、データ量と同期時間を見積もることをお勧めします。 この見積もりは、初回の同期や、大量価格の変更などの大規模なカタログ更新を計画する際に重要です。 詳しくは、[&#x200B; データ同期のデータ量と送信時間の見積もり](estimate-data-volume-sync-time.md)を参照してください
 
 ## 同期モード
 
@@ -135,5 +135,5 @@ Commerce Adminの[[!UICONTROL Data Feed Sync Status]](https://experienceleague.a
 >[!MORELIKETHIS]
 >
 > - [同期を管理](data-sync-manage.md) – 同期ステータスを確認し、フィードを手動で再同期します。
-> - [ フィード テーブル スキーマ ](reference/feed-table-reference.md) – 項目レベルのステータスとエラーの詳細を調べます。
-> - [ データ書き出しのパフォーマンスを向上](customize-export-processing.md) — バッチ サイズとスレッド数を調整します。
+> - [&#x200B; フィード テーブル スキーマ &#x200B;](reference/feed-table-reference.md) – 項目レベルのステータスとエラーの詳細を調べます。
+> - [&#x200B; データ書き出しのパフォーマンスを向上](customize-export-processing.md) — バッチ サイズとスレッド数を調整します。
