@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: a473907b3ccb585c862f395021501b5215b7be8d
+source-git-commit: 69371fbfb89e5ac26d4d75275df4ec5fb511b828
 workflow-type: tm+mt
-source-wordcount: '754'
+source-wordcount: '833'
 ht-degree: 0%
 ---
 # Commerce CLIを使用したフィードの同期
@@ -37,12 +37,12 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->`saas:resync` コマンドは、`products`、`categories`、`priceBooks`などの[!DNL Adobe Commerce Optimizer Connector] フィードにも適用されます。 コネクタフィードとインデクサー名の完全なリストについては、[&#x200B; サポートされているフィード &#x200B;](../aco-connector/reference/connector-reference.md#supported-feeds)を参照してください。
+>`saas:resync` コマンドは、`products`、`categories`、`priceBooks`などの[!DNL Adobe Commerce Optimizer Connector] フィードにも適用されます。 コネクタフィードとインデクサー名の完全なリストについては、[ サポートされているフィード ](../aco-connector/reference/connector-reference.md#supported-feeds)を参照してください。
 
 Adobeでは、`saas:resync` コマンドを定期的に使用することはお勧めしません。 コマンドを使用するための一般的なシナリオは次のとおりです。
 
 - 初期同期
-- [SaaS データスペース ID](https://experienceleague.adobe.com/ja/docs/commerce-admin/config/services/saas)を変更した後、データを新しいデータスペースに同期する
+- [SaaS データスペース ID](https://experienceleague.adobe.com/en/docs/commerce-admin/config/services/saas)を変更した後、データを新しいデータスペースに同期する
 - トラブルシューティング
 
 `var/log/saas-export.log` ファイルの同期操作を監視します。
@@ -72,7 +72,7 @@ bin/magento saas:resync --feed productoverrides
 
 >[!NOTE]
 >
->環境では、このシーケンスにすべてのフィードが含まれない場合があります。 完全なフィード リスト、CLI フィード名、およびモジュール要件については、[&#x200B; サポートされているフィード &#x200B;](reference/feed-table-reference.md#supported-feeds)を参照してください。
+>環境では、このシーケンスにすべてのフィードが含まれない場合があります。 完全なフィード リスト、CLI フィード名、およびモジュール要件については、[ サポートされているフィード ](reference/feed-table-reference.md#supported-feeds)を参照してください。
 
 ## コマンドオプション
 
@@ -92,13 +92,13 @@ bin/magento saas:resync --help
 
 >[!NOTE]
 >
->書き出し処理を管理するための詳細なオプションについては、[書き出し処理のカスタマイズ &#x200B;](customize-export-processing.md)を参照してください。
+>書き出し処理を管理するための詳細なオプションについては、[書き出し処理のカスタマイズ ](customize-export-processing.md)を参照してください。
 
 ## `--feed`
 
 必須。 再同期するフィード エンティティを指定します。
 
-`bin/magento saas:resync --help`件のドキュメントのコマンド オプションとフラグ。 環境内で使用可能なすべてのフィードが一覧表示されるわけではありません。 CLI フィード名、インデクサーID、フィード テーブルを含む完全なフィード リストについては、[&#x200B; サポートされているフィード &#x200B;](reference/feed-table-reference.md#supported-feeds)を参照してください。
+`bin/magento saas:resync --help`件のドキュメントのコマンド オプションとフラグ。 環境内で使用可能なすべてのフィードが一覧表示されるわけではありません。 CLI フィード名、インデクサーID、フィード テーブルを含む完全なフィード リストについては、[ サポートされているフィード ](reference/feed-table-reference.md#supported-feeds)を参照してください。
 
 >[!NOTE]
 >
@@ -152,6 +152,12 @@ bin/magento saas:resync --feed products --cleanup-feed
 
 中断された再同期操作を再開します。 `products`、`productAttributes`、`productOverrides` フィードでのみサポートされています。
 
+このコマンドにはチェックポイントがありません。 フィード テーブルにすでに存在する最も高いエンティティ IDの後に続くので、限られたケースでのみ信頼性があります。
+
+>[!WARNING]
+>
+>このオプションは、エンティティの更新がバックグラウンドで発生しない場合（例えば、cron ジョブによる）の初期再同期を目的としています。 より高いIDの更新されたエンティティがフィードテーブルに追加され、そのIDの下にあるすべての非同期エンティティがコマンドによってスキップされます。 それ以外の場合は、完全な再同期を再度実行します。
+
 **例：**
 
 ```shell
@@ -196,7 +202,7 @@ bin/magento saas:resync --feed products --dry-run --cleanup-feed
 
 >[!NOTE]
 >
->[&#x200B; データ書き出し拡張機能](manage-extension.md#update-a-module-to-a-specific-version)のバージョン 103.4.30以降が必要です。
+>[ データ書き出し拡張機能](manage-extension.md#update-a-module-to-a-specific-version)のバージョン 103.4.30以降が必要です。
 
 **例：**
 
@@ -208,7 +214,7 @@ bin/magento saas:resync --feed products --force
 
 インデックス再作成せずに既存のカタログ データを[!DNL Commerce Services]に再送信します。 製品関連のフィードではサポートされていません。
 
-動作は[書き出しモード &#x200B;](sync-overview.md#synchronization-modes)によって異なります。
+動作は[書き出しモード ](sync-overview.md#synchronization-modes)によって異なります。
 
 - レガシーモード：すべてのデータを切り捨てずに再送信します。
 - 即時モード：オプションは無視され、更新/失敗のみを同期します。
@@ -221,6 +227,6 @@ bin/magento saas:resync --feed productAttributes --no-reindex
 
 >[!MORELIKETHIS]
 >
-> - [&#x200B; ログを確認し、トラブルシューティング &#x200B;](troubleshooting/logging.md) — データ書き出しとSaaS書き出しのエラーを診断します。
-> - [&#x200B; トラブルシューティング シナリオ &#x200B;](troubleshooting/troubleshooting-scenarios.md) – 設定ミスと予期しない同期結果を解決します。
+> - [ ログを確認し、トラブルシューティング ](troubleshooting/logging.md) — データ書き出しとSaaS書き出しのエラーを診断します。
+> - [ トラブルシューティング シナリオ ](troubleshooting/troubleshooting-scenarios.md) – 設定ミスと予期しない同期結果を解決します。
 > - [同期の仕組み](sync-overview.md) – 同期モードと再試行動作について説明します。
