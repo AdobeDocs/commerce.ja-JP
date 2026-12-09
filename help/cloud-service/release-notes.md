@@ -61,9 +61,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 51684cdeb0f1e9f82c3dc5eee935510ddcf169f1
+source-git-commit: e3aef9c6f07c6ebda67dbadd8f7f5e202b8537fe
 workflow-type: tm+mt
-source-wordcount: '11751'
+source-wordcount: '11715'
 ht-degree: 0%
 ---
 # リリースノート
@@ -84,24 +84,24 @@ ht-degree: 0%
 
 ## 2026年12月 – リリース #2 {#latest}
 
-[!BADGE &#x200B; サンドボックス &#x200B;]{type=Caution tooltip="リストされている項目は、現在サンドボックス環境でのみ使用できます。 Adobeでは、サンドボックス環境で新しいリリースを最初に使用できるようになりました。これにより、本番環境でリリースを利用できるようになる前に、今後の変更をテストする時間を確保できます。"}
+<!-- [!BADGE Sandbox]{type=Caution tooltip="The items listed are currently only available in Sandbox environments. Adobe makes new releases available in Sandbox environments first to provide time to test upcoming changes before the release is available on Production environments."} -->
 
-<!-- [!BADGE Production]{type=Neutral tooltip="The items listed are currently available in Production environments."} -->
+[!BADGE 本番]{type=Neutral tooltip="リストされている項目は、現在、実稼動環境で使用できます。"}
 
-以下の項目は、2026年12月8日に実稼動環境にリリースされます。
+2026年12月8日に実稼動環境に対して以下の項目がリリースされました。
 
 >[!BEGINSHADEBOX]
 
 ### PDF ファイルをカスタムメールに添付
 
-[`POST /V1/custom-email/send`](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/custom-email/) REST エンドポイントは、オプションの`attachments`配列を受け入れるようになりました。これにより、返品ラベルなどのファイルをメールで送信できます。<!-- ACCS-2224 -->
+[`POST /V1/custom-email/send`](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/custom-email#attach-files-to-an-email) REST エンドポイントは、オプションの`attachments`配列を受け入れるようになりました。これにより、返品ラベルなどのファイルをメールで送信できます。<!-- ACCS-2224 -->
 
 1. [事前署名済みアップロードエンドポイント &#x200B;](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/s3-uploads)を使用してファイルをアップロードします。設定は`mediaResourceType`から`CUSTOM_EMAIL_ATTACHMENT`です。
 1. アップロードによって返された`key`を`attachments` アレイに送信し、オプションの`filename`を受信者に表示します。
 
 ### 選択した注文項目をキャンセル
 
-新しい`POST /V1/orders/:orderId/cancel-items` REST エンドポイントは、選択した注文項目を、残りの注文に影響を与えずにキャンセルします。<!-- ACCS-2379, ACCS-2380 -->
+新しい[`POST /V1/orders/:orderId/cancel-items`](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/order-management#cancel-selected-order-items) REST エンドポイントは、選択した注文項目を、残りの注文に影響を与えずにキャンセルします。<!-- ACCS-2379, ACCS-2380 -->
 
 選択した商品をキャンセルしても、支払いやトリガーの全注文解約のwebhookは無効になりません。
 
@@ -113,12 +113,6 @@ ht-degree: 0%
 * 税コレクション Webhook ペイロードの`oopQuote.items`の製品行には、一致するカート項目の`line_key`が含まれます。<!-- CEXT-7102, ACCS-2275 -->
 * アイテムの価格と割引の回答では、未保存のアイテムを`line_key`で参照します。 `price_updates` エントリで`item_id`の代わりに`line_key`を使用するか、`discount_item_id_array`で行キーを一覧表示します。
 * 処理外の合計コレクターのWebhook ペイロードのカート項目には、保存されていない項目が含まれる`is_virtual`が含まれるようになりました。<!-- ACCS-2383 -->
-
-### 顧客の注文編集チェーンのリスト
-
-新しいGraphQL `Customer.order_chains` オブジェクトには、現在のストアビューに対する顧客の注文編集チェーン、元の注文、およびそれから編集されたすべての注文が一覧表示されます。 最新のアクティビティを持つチェーンが最初にリストされます。<!-- ACCS-2226, ACCS-2248 -->
-
-この機能を有効にするには、Adobe Commerce カスタマーサクセスマネージャーにお問い合わせいただくか、サポートチケットを作成してください。
 
 ### 配送料を利用不可としてマーク
 
@@ -132,7 +126,7 @@ ht-degree: 0%
 
 ### 管理者注文作成用の比較対象製品の取得
 
-新しいAdmin REST エンドポイントは、顧客の比較対象の製品を返します。そのため、[!DNL Admin UI SDK]で構築されたカスタムの注文作成ページをカートに追加できます。
+新しい[管理者REST エンドポイント &#x200B;](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/customer-compare-lists)は、お客様と比較した製品を返します。そのため、[!DNL Admin UI SDK]で構築されたカスタムの「注文を作成」ページをカートに追加できます。
 
 * `GET /V1/customers/:customerId/compare-list/items`は、顧客の比較リストの商品を返します。<!-- ACCS-2331 -->
 
@@ -147,7 +141,7 @@ ht-degree: 0%
 
 ### 各クーポンの有効期限の設定
 
-特定のクーポンを使用するカート価格ルールで、クーポンコードごとに有効期限を設定できるようになりました。<!-- CCSAAS-5883 -->
+特定のクーポンを使用するカート価格ルールで、各クーポンコードに[有効期限](https://experienceleague.adobe.com/ja/docs/commerce-admin/marketing/promotions/cart-rules/price-rules-cart-coupon#coupon-expiration-dates)を設定できるようになりました。<!-- CCSAAS-5883 -->
 
 クーポンの有効期限を使用するには、カート価格ルールの&#x200B;**[!UICONTROL Use individual coupon expiration dates]**&#x200B;をオンにします。 このオプションは、クーポンコードを自動生成しない[!UICONTROL Specific Coupon] ルールで使用できます。
 
