@@ -48,7 +48,7 @@ Adobe Commerce stock属性`quantity_and_stock_status`はファセットとして
 >
 >**[!UICONTROL Display Out of Stock Products]**&#x200B;設定は、クラウドインフラストラクチャおよびオンプレミスの[!DNL Adobe Commerce]でのみ使用できます。 [!DNL Adobe Commerce as a Cloud Service]管理者では使用できません。 [!DNL Adobe Commerce as a Cloud Service]の場合は、代わりに[API フィルター](#api-filter)を使用してください。
 
-1. *管理者*&#x200B;から、**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**>**[!UICONTROL Catalog]**>**[!UICONTROL Inventory]**に移動します。
+1. *管理者*&#x200B;から、**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**>**[!UICONTROL Catalog]**>**[!UICONTROL Inventory]**&#x200B;に移動します。
 
 1. **[!UICONTROL Display Out of Stock Products]**&#x200B;を&#x200B;**[!UICONTROL No]**&#x200B;に設定します。
 
@@ -80,14 +80,14 @@ query productSearchInStockOnly {
 }
 ```
 
-この方法は、[Live Search PLP ウィジェット ](plp-styling.md)を通じてリクエストをルーティングしない場合に使用します。
+この方法は、[Live Search PLP ウィジェット &#x200B;](plp-styling.md)を通じてリクエストをルーティングしない場合に使用します。
 
 ### 在庫切れ後の在庫切れを表示
 
 関連度でソートする際に、結果セットで在庫切れの商品を常に在庫切れの商品の後に残しておくために、Adobeでは環境用の内部機能フラグを有効にすることができます。
 
 - この機能フラグは[!DNL Live Search]管理UIでは公開されません。
-- リクエストするには、[Adobe サポート ](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide){target="_blank"}に連絡し、在庫切れの商品を検索結果の最後に移動する機能を参照してください。
+- リクエストするには、[Adobe サポート &#x200B;](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide){target="_blank"}に連絡し、在庫切れの商品を検索結果の最後に移動する機能を参照してください。
 
 >[!NOTE]
 >
@@ -109,5 +109,5 @@ query productSearchInStockOnly {
 
 >[!MORELIKETHIS]
 >
-> - [ マーチャンダイジングルールの検索](rules.md)
+> - [&#x200B; マーチャンダイジングルールの検索](rules.md)
 > - [Inventory managementのグローバルオプションの設定](https://experienceleague.adobe.com/en/docs/commerce-admin/inventory/configuration/configuration)
