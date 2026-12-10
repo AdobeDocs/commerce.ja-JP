@@ -40,9 +40,9 @@ topic_v2:
     internal-label: Implementation
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 27d636e0b82e34475daeddaf79838d2c74312dfd
+source-git-commit: 94ad94a945c85540c28fd01034699d407322d6c3
 workflow-type: tm+mt
-source-wordcount: '3813'
+source-wordcount: '3851'
 ht-degree: 0%
 ---
 # [!DNL SaaS Data Export Extension] リリースノート
@@ -60,6 +60,14 @@ ht-degree: 0%
 >[!DNL SaaS data export]拡張機能は、[!DNL Live Search]、[!DNL Product Recommendations]、[!DNL Catalog Service]と共に自動的にインストールされるモジュールのコレクションです。 システムにインストールされているバージョンは、[!DNL Composer]を使用して確認できます。 場合によっては、Commerce Serviceのバージョンを更新せずに修正や新機能をピックアップするために、システムのデータエクスポート拡張機能をアップグレードすることをお勧めします。
 
 ## 2026 リリース {#release-notes-2026}
+
+### 103.6.3 リリース
+
+_2026年12月9日_
+
+![修正](../assets/fix.svg)管理者からカスタムカテゴリ属性を定義および管理する機能を追加しました。 <!--MDEE-1463-->
+![修正](../assets/fix.svg)異なる割引タイプが適用された場合の階層価格の処理を修正しました。 <!--MDEE-1494-->
+![修正](../assets/fix.svg)在庫を切り替える際の製品在庫状況の更新を修正しました。<!--MDEE-729-->
 
 ### 103.6.2 リリース
 
