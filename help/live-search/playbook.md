@@ -26,7 +26,7 @@ ht-degree: 1%
 ---
 # [!DNL Live Search]のトラブルシューティング
 
-このトピックでは、販売者が[!DNL Live Search]で最も頻繁に直面する問題、その原因、解決方法について説明します。 関連性の懸念を調査する場合は[ ベストプラクティス ](best-practice.md)で、マーチャンダイジング設定には[ ルールを追加](rules-add.md)で使用します。
+このトピックでは、販売者が[!DNL Live Search]で最も頻繁に直面する問題、その原因、解決方法について説明します。 関連性の懸念を調査する場合は[&#x200B; ベストプラクティス &#x200B;](best-practice.md)で、マーチャンダイジング設定には[&#x200B; ルールを追加](rules-add.md)で使用します。
 
 それぞれの問題は、症状、原因、解決方法など、同じパターンに従います。
 
@@ -47,18 +47,18 @@ ht-degree: 1%
 - **細い行動データ：** *最も購入された*&#x200B;や&#x200B;*最も閲覧された*&#x200B;などのインテリジェントなランキング シグナルが、プライマリ SKUに対してまだ蓄積されていない場合、テキストの関連性に反するものはありません。
 - **主要製品とアクセサリを区別する属性がありません：** ブースト、ルール、または専用の属性がなければ、[!DNL Live Search]には、どちらか一方を優先するシグナルがありません。
 
-テキストの関連性は、スコアに制限がなく、行動の影響が上限に設定されているため、ランキングで圧倒的に多くなっています。 [ インテリジェント ランキングの向上](rules-add.md#intelligent-ranking-boost)を参照してください。
+テキストの関連性は、スコアに制限がなく、行動の影響が上限に設定されているため、ランキングで圧倒的に多くなっています。 [&#x200B; インテリジェント ランキングの向上](rules-add.md#intelligent-ranking-boost)を参照してください。
 
 **解決策：**
 
-1. **[!UICONTROL Test your rule]** ペインでクエリを実行して、上位の結果がどのようにランク付けされているかを確認します。 「[ ルールを追加](rules-add.md)」を参照してください。
+1. **[!UICONTROL Test your rule]** ペインでクエリを実行して、上位の結果がどのようにランク付けされているかを確認します。 「[&#x200B; ルールを追加](rules-add.md)」を参照してください。
 
    <!-- TBD (SME): The previous draft started with "Run the query with debugOptions/explain output enabled to see the score breakdown." Document how merchants enable debugOptions (or link to the developer documentation), then restore this step. -->
 
 1. キーワードの重複を減らす： アクセサリの名前と説明が、親製品のモデル番号を不必要に繰り返さないようにしてください。
-1. 独自のクエリのプライマリ SKUをピン留めまたは強化するために、ターゲットの[検索マーチャンダイジングルール ](rules-add.md)を作成します。
-1. インテリジェントなランキングとイベントが正しく設定され、行動シグナルを蓄積できることを確認します。 [製品メタデータの活用](best-practice.md#leverage-product-metadata)および[[!DNL Live Search]  イベント ](https://developer.adobe.com/commerce/services/shared-services/storefront-events/#live-search)を参照してください。
-1. **[!UICONTROL Test your rule]** ペインで再度テストし、[ パフォーマンスワークスペース ](performance.md)で&#x200B;**[!UICONTROL Avg. click position]**&#x200B;を監視します。
+1. 独自のクエリのプライマリ SKUをピン留めまたは強化するために、ターゲットの[検索マーチャンダイジングルール &#x200B;](rules-add.md)を作成します。
+1. インテリジェントなランキングとイベントが正しく設定され、行動シグナルを蓄積できることを確認します。 [製品メタデータの活用](best-practice.md#leverage-product-metadata)および[[!DNL Live Search]  イベント &#x200B;](https://developer.adobe.com/commerce/services/shared-services/storefront-events/#live-search)を参照してください。
+1. **[!UICONTROL Test your rule]** ペインで再度テストし、[&#x200B; パフォーマンスワークスペース &#x200B;](performance.md)で&#x200B;**[!UICONTROL Avg. click position]**&#x200B;を監視します。
 
 ### 部分的な単語とステミングの一致は、緩やかに関連した商品を返します {#partial-word-stemming}
 
@@ -131,7 +131,7 @@ ht-degree: 1%
 
 **症状：** ポップオーバーと検索結果ページでは、同じクエリに対して異なる結果が返されます。
 
-**原因：** ポップオーバーと結果ページで、異なる設定またはキャッシュが使用されています。 ハイブリッドまたはカスタムのデプロイメントでは、異なる検索テクノロジーを使用することもできます。 [ ストアフロントウィジェット ](storefront-widgets.md)を参照してください。
+**原因：** ポップオーバーと結果ページで、異なる設定またはキャッシュが使用されています。 ハイブリッドまたはカスタムのデプロイメントでは、異なる検索テクノロジーを使用することもできます。 [&#x200B; ストアフロントウィジェット &#x200B;](storefront-widgets.md)を参照してください。
 
 **解決策：**&#x200B;両方とも同じ方法で[!DNL Live Search]を呼び出し、レガシーまたはフォールバックの検索実装が部分的にアクティブになっていないことを確認します。
 
@@ -147,7 +147,7 @@ ht-degree: 1%
 
 1. アカウントの使用権限がアクティブであることを確認します。
 1. カタログデータと属性メタデータが正常に同期されたことを確認します。
-1. 予想される同期時間が経過しても問題が解決しない場合は、環境IDと正確なクエリをサポートに問い合わせてください。 同期時間については、[ インデックス作成](indexing.md)を参照してください。
+1. 予想される同期時間が経過しても問題が解決しない場合は、環境IDと正確なクエリをサポートに問い合わせてください。 同期時間については、[&#x200B; インデックス作成](indexing.md)を参照してください。
 
 ### エラーコード 1002：検索実行エラー {#error-1002}
 
@@ -155,7 +155,7 @@ ht-degree: 1%
 
 **解決策：**
 
-1. 管理者で、**[!UICONTROL Marketing]** > _[!UICONTROL SEO & Search]_>**[!UICONTROL Live Search]**>**[!UICONTROL Faceting]**に移動します。
+1. 管理者で、**[!UICONTROL Marketing]** > _[!UICONTROL SEO & Search]_>**[!UICONTROL Live Search]**>**[!UICONTROL Faceting]**&#x200B;に移動します。
 1. ファセット設定と、関連する属性の属性メタデータを比較します。
 1. 数値、複数選択、フロントエンド入力、データタイプなどの不一致が見つかった場合は、属性をファセットから削除し、もう一度追加して公開します。
 1. 少なくとも15分待ってから、もう一度クエリを実行します。
@@ -183,7 +183,7 @@ ht-degree: 1%
 **解決策：**
 
 - 属性に次のストアフロントプロパティがあることを確認します。 説明は，
-[ ファセットの追加](facets-add.md)を参照してください。
+[&#x200B; ファセットの追加](facets-add.md)を参照してください。
   - **[!UICONTROL Use in Search]**: `Yes`
   - **[!UICONTROL Use in Layered Navigation]**: `Filterable (with results)`
   - **[!UICONTROL Use in Search Results Layered Navigation]**: `Yes`
@@ -225,7 +225,7 @@ ht-degree: 1%
 - 検索結果は最大15分間キャッシュされます。
 - 検索可能、並べ替え可能、フィルタリング可能などの製品属性メタデータの変更や、類義語の変更には再インデックスが必要です。
 
-変更の各タイプにかかる時間については、[ インデックス作成](indexing.md)を参照してください。
+変更の各タイプにかかる時間については、[&#x200B; インデックス作成](indexing.md)を参照してください。
 
 **解決策：** テスト中にキャッシュをバイパスするには、次のいずれかの操作を行います。
 
@@ -258,19 +258,19 @@ ht-degree: 1%
 
 +++カテゴリーページの[!DNL Live Search]を無効にし、検索ページにのみ使用できますか？
 
-いいえ。 [!DNL Live Search]は、有効な場所に対して、既定でカテゴリ マーチャンダイジングを適用します。 [ カテゴリ マーチャンダイジング ](category-merch.md)を参照してください。
+いいえ。 [!DNL Live Search]は、有効な場所に対して、既定でカテゴリ マーチャンダイジングを適用します。 [&#x200B; カテゴリ マーチャンダイジング &#x200B;](category-merch.md)を参照してください。
 
 +++
 
 +++[!DNL Live Search]はマルチソースインベントリをサポートしていますか？
 
-はい。[!DNL Live Search] 4.0.0以降では、`commerce-data-export`がバージョン 102.2.0以降の場合、Inventory management （旧称マルチSource インベントリ、またはMSI）がサポートされます。 [ リリースノート ](release-notes.md)を参照してください。
+はい。[!DNL Live Search] 4.0.0以降では、`commerce-data-export`がバージョン 102.2.0以降の場合、Inventory management （旧称マルチSource インベントリ、またはMSI）がサポートされます。 [&#x200B; リリースノート &#x200B;](release-notes.md)を参照してください。
 
 +++
 
 +++PLP ウィジェットとポップオーバーは同じデータソースを使用しますか？
 
-いいえ。 ポップオーバーは、検索サービスを直接使用します。 PLP ウィジェットは、カテゴリ名やバリエーション情報など、より多くのデータを提供するCatalog Storefront Serviceを使用していますが、若干高い遅延が発生します。 [ ストアフロントウィジェット ](storefront-widgets.md)を参照してください。
+いいえ。 ポップオーバーは、検索サービスを直接使用します。 PLP ウィジェットは、カテゴリ名やバリエーション情報など、より多くのデータを提供するCatalog Storefront Serviceを使用していますが、若干高い遅延が発生します。 [&#x200B; ストアフロントウィジェット &#x200B;](storefront-widgets.md)を参照してください。
 
 +++
 
@@ -288,4 +288,4 @@ ht-degree: 1%
 - [[!DNL Live Search] ダッシュボードと検索結果のランキングが正しくありません](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/live-search-dashboard-ranking-incorrect)
 - [[!DNL Live Search]個のファセットがアルファベット順に並べ替えられていません](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/live-search-facets-not-sorted)
 
-さらにサポートが必要な場合は、[Adobe Commerce サポート ](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide)にお問い合わせください。
+さらにサポートが必要な場合は、[Adobe Commerce サポート &#x200B;](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide)にお問い合わせください。
