@@ -4,9 +4,9 @@ description: 環境の特定、必要なヘッダーの設定、セッション�
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: f23549f512134e441113cd8ac96480d5cc1cada4
+source-git-commit: f6aecbdb07afd8915c004d0988a60c9dc91227b4
 workflow-type: tm+mt
-source-wordcount: '687'
+source-wordcount: '710'
 ht-degree: 1%
 ---
 
@@ -17,7 +17,7 @@ MCP クライアントを、環境に割り当てられたShopper MCP Server エ
 ## 始める前に {#before-you-begin}
 
 - デプロイメントが[前提条件](prerequisites.md)を満たしていることを確認します。
-- 買い物かご、注文、アカウントのツールの場合は、[買い物客の認証を設定します](authentication.md)。 [!DNL Adobe Commerce Optimizer]に、[&#x200B; カスタムツールに買い物客の認証を設定](authentication/aco-merchant.md)。
+- 買い物かご、注文、アカウントのツールの場合は、[買い物客の認証を設定します](authentication.md)。 [!DNL Adobe Commerce Optimizer]に、[ カスタムツールに買い物客の認証を設定](authentication/aco-merchant.md)。
 - HTTP POSTおよびJSON-RPC 2.0をサポートするMCP クライアントを使用します。
 - 非実稼動環境で開始します。
 
@@ -28,7 +28,7 @@ MCP クライアントを、環境に割り当てられたShopper MCP Server エ
 | 展開 | 識別子 | どこで見つけるか |
 | --- | --- | --- |
 | クラウド インフラストラクチャまたはオンプレミス上の[!DNL Adobe Commerce] | 環境IDまたはSaaS データスペース ID （UUID） | Commerce管理者で、**[!UICONTROL System]** > **[!UICONTROL Services]** > **[!UICONTROL Commerce Services Connector]**&#x200B;に移動し、実稼動用または非実稼動用のデータスペースを選択します。 |
-| [!DNL Adobe Commerce as a Cloud Service] | テナント IDまたはインスタンス ID （短い、非UUID値） | [!DNL Commerce Cloud Manager]、またはストアフロント GraphQL エンドポイントのテナントセグメント、または`config.json`。 |
+| [!DNL Adobe Commerce as a Cloud Service] | テナント IDまたはインスタンス ID （短い、非UUID値）とセル ID | [!DNL Commerce Cloud Manager]、またはストアフロント GraphQL エンドポイントのテナントセグメント、または`config.json`。 セル IDは地域です。 例えば、北米では`na1`、欧州では`eu1`です。 |
 | [!DNL Adobe Commerce Optimizer] | 割り当てられたテナントまたはインスタンスの識別子とビュー識別子（`X-View-Id`） | 両方の値を[!DNL Adobe Commerce]担当者に確認してください。 |
 
 ## 手順2：エンドポイントの取得 {#get-endpoint}
@@ -39,7 +39,7 @@ MCP クライアントを、環境に割り当てられたShopper MCP Server エ
 | --- | --- |
 | クラウド インフラストラクチャまたはオンプレミス （実稼動環境）上の[!DNL Adobe Commerce] | `https://commerce-storefront.adobe.io/mcp` |
 | クラウド インフラストラクチャまたはオンプレミス （サンドボックス）上の[!DNL Adobe Commerce] | `https://commerce-storefront-sandbox.adobe.io/mcp` |
-| [!DNL Adobe Commerce as a Cloud Service] | `https://<cell-id>[-sandbox].api.commerce.adobe.com/<tenant-id>/storefront/mcp` |
+| [!DNL Adobe Commerce as a Cloud Service] （`<cell-id>`はあなたの地域（`na1`など） | `https://<cell-id>[-sandbox].api.commerce.adobe.com/<tenant-id>/storefront/mcp` |
 | [!DNL Adobe Commerce Optimizer] （本番） | `https://commerce-storefront.adobe.io/mcp` |
 | [!DNL Adobe Commerce Optimizer] （サンドボックス） | `https://commerce-storefront-sandbox.adobe.io/mcp` |
 
@@ -111,7 +111,7 @@ X-Store-View-Code: <store-view-code>
 - [!DNL Product Recommendations]が有効になっている場合、`product_recommendations`は結果を返します。
 - カートツールとチェックアウトツールは、実稼動以外の環境でのみテストされます。
 
-チェックが失敗した場合は、[&#x200B; トラブルシューティング &#x200B;](troubleshooting.md)を参照してください。
+チェックが失敗した場合は、[ トラブルシューティング ](troubleshooting.md)を参照してください。
 
 ## オプション：カスタムドメインを経由する {#custom-domain}
 
@@ -121,5 +121,5 @@ CDN プロバイダーおよび[!DNL Adobe Commerce]担当者とセットアッ�
 
 ## 次のステップ {#next-steps}
 
-- [&#x200B; ツール参照](tools-reference.md)を確認してください。
-- ビジネス固有の機能に対応する[&#x200B; カスタムツール &#x200B;](custom-tools/create-server.md)を作成します。
+- [ ツール参照](tools-reference.md)を確認してください。
+- ビジネス固有の機能に対応する[ カスタムツール ](custom-tools/create-server.md)を作成します。
