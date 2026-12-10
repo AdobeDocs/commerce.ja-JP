@@ -1,12 +1,12 @@
 ---
-source-git-commit: 06042742e80262e45d6f0ccd11036d48a861f267
+source-git-commit: 2dfbe2a0e2f608fd7ba24e88673c97cc581c2292
 workflow-type: tm+mt
-source-wordcount: '443'
+source-wordcount: '430'
 ht-degree: 0%
 ---
 <!--
 SOURCE OF TRUTH: Edit this file in the commerce.en repo:
-https://github.com/Adobe-Enterprise-Docs/commerce.ja-JP/blob/main/help/_includes/ccdm-shared/merchandising/facets/add.md
+https://github.com/Adobe-Enterprise-Docs/commerce.en/blob/main/help/_includes/ccdm-shared/merchandising/facets/add.md
 
 This content is shared by the Adobe Commerce Optimizer Guide (commerce.en) and the
 Merchandising Services with CCDM Guide (commerce-admin.en). Changes made in commerce.en
@@ -18,23 +18,23 @@ This includes related images in help/assets/ccdm-shared/.
 
 フィルター可能な製品属性は、ファセットとして使用できます。 ファセットは、顧客がストア内の商品を容易に絞り込み、見つけるのに役立ちます。 この記事では、ストアフロントでファセットを追加、管理、設定する方法について説明します。
 
-![&#x200B; ファセットの作成](/help/assets/ccdm-shared/facets/create-facet.png)
+![ ファセットの作成](/help/assets/ccdm-shared/facets/create-facet.png)
 
 ## ファセットの作成
 
 1. メニューから、_マーチャンダイジング_ > **ファセット**&#x200B;を選択し、**ファセットの作成**&#x200B;をクリックします。
-1. *ファセットの作成* リストでは、使用可能な各属性に個別の![追加ボタン &#x200B;](/help/assets/ccdm-shared/facets/btn-add.png)があります。 次のいずれかの操作を行います。
+1. *ファセットの作成* リストでは、使用可能な各属性に個別の![追加ボタン ](/help/assets/ccdm-shared/facets/btn-add.png)があります。 次のいずれかの操作を行います。
 
    - *ファセット属性* リストで、ファセットとして使用する製品属性を選択し、**追加**&#x200B;をクリックします。
    - 特定の製品属性を検索するには、*検索* ボックスに属性名の最初の数文字を入力します。 次に、**追加**&#x200B;をクリックします。
 
    ファセットは、*動的ファセット* リストの下部に追加されます。
 
-1. 追加するファセットが見つからない場合は、[&#x200B; メタデータ API](https://developer.adobe.com/commerce/services/reference/rest/#tag/Metadata){target="_blank"}を使用して`filterable` パラメーターを設定します。
+1. 追加するファセットが見つからない場合は、[ メタデータ API](https://developer.adobe.com/commerce/services/reference/rest/#tag/Metadata){target="_blank"}を使用して`filterable` パラメーターを設定します。
 
    `"filterable": true`
 
-   ファセットは、カタログが次回マーチャンダイジングサービスのデータレイヤーと同期されるときに、ストアフロントで使用できるようになります。 2時間後にファセットが利用できない場合は、[&#x200B; データ同期](../../setup/data-sync.md)を参照してください。
+   ファセットは、カタログが次回マーチャンダイジングサービスのデータレイヤーと同期されるときに、ストアフロントで使用できるようになります。 2時間後にファセットが利用できない場合は、[ データ同期](../../setup/data-sync.md)を参照してください。
 
 ## ファセットプロパティの編集（オプション）
 
@@ -54,11 +54,11 @@ This includes related images in help/assets/ccdm-shared/.
 
 ピンはクリックすると色が変わり、ファセットを&#x200B;*ピン留めファセット*&#x200B;または&#x200B;*動的ファセット* セクションのいずれかに移動するために使用されます。
 
-1. ファセットを&#x200B;*フィルター* リストの先頭にピン留めするには、*動的ファセット* リストでファセットを見つけ、グレーのピン （![&#x200B; ピンセレクター](/help/assets/ccdm-shared/facets/btn-pin-gray.png)）をクリックします。
+1. ファセットを&#x200B;*フィルター* リストの先頭にピン留めするには、*動的ファセット* リストでファセットを見つけ、グレーのピン （![ ピンセレクター](/help/assets/ccdm-shared/facets/btn-pin-gray.png)）をクリックします。
 
    ピンが青になり、ファセットが&#x200B;*ピン留めファセット* セクションに移動します。
 
-1. ファセットのピン留めを解除するには、*ピン留めファセット* リストでファセットを見つけ、青いピン （![&#x200B; ピン セレクター](/help/assets/ccdm-shared/facets/btn-pin-blue.png)）をクリックします。
+1. ファセットのピン留めを解除するには、*ピン留めファセット* リストでファセットを見つけ、青いピン （![ ピン セレクター](/help/assets/ccdm-shared/facets/btn-pin-blue.png)）をクリックします。
 
    ピンがグレーになり、ファセットが&#x200B;*動的ファセット* セクションに移動します。
 
@@ -72,7 +72,7 @@ This includes related images in help/assets/ccdm-shared/.
 1. 「**削除**」をクリックします。
 1. 確認を求められたら、**ファセットを削除**&#x200B;をクリックします。
 
-   削除されたファセットは、キャッシュされていないストアフロントリクエストからすぐに消えます。 キャッシュされたリクエストは、最大15分間表示し続けることができます。
+   削除されたファセットは、ストアフロントからすぐに消えます。
 
 ## 追加情報
 
