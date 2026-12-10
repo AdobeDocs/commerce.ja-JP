@@ -1,7 +1,7 @@
 ---
-source-git-commit: 4032a0871d0a9b129ad870c93f62a2a7596ea8b7
+source-git-commit: 09c4e7afffa9cc12bcd7b61bd0678815093d43e6
 workflow-type: tm+mt
-source-wordcount: '209'
+source-wordcount: '235'
 ht-degree: 0%
 ---
 <!--
@@ -20,7 +20,7 @@ This includes related images in help/assets/ccdm-shared/.
 
 - ピン留めされたファセット – 最も一般的に使用されるファセットは、リストの上部にピン留めできます。 残りのファセットは、ピン留めされたファセットの後に&#x200B;*ソートタイプ*&#x200B;の順序で一覧表示されます。
 - 動的ファセット - [Adobe AI](https://business.adobe.com/jp/ai.html)が商品セットとクエリに最も関連性が高いと見つける商品属性。 計算では、カタログ全体の属性メタデータを考慮し、クエリ時にクエリに最も関連するファセットを決定します。
-- 価格ファセット – 価格帯ごとに商品を返品します。 [*設定*](https://experienceleague.adobe.com/ja/docs/commerce/optimizer/settings) ワークスペースで、選択数と価格帯の間隔を指定できます。
+- 価格ファセット – 価格帯ごとに商品を返品します。 [*設定*](https://experienceleague.adobe.com/ja/docs/commerce/optimizer/settings) ワークスペースで、各価格帯の選択数と間隔の値を指定します。 デフォルト値は、間隔の値が5の8つの選択範囲です。 更新された設定がストアフロントに表示されるまでに約15分かかります。
 
 ## ファセットラベル
 

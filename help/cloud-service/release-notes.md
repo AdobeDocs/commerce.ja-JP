@@ -61,9 +61,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: e3aef9c6f07c6ebda67dbadd8f7f5e202b8537fe
+source-git-commit: 6ccccc38ed86267d53fd616c7d6642d349f196bb
 workflow-type: tm+mt
-source-wordcount: '11715'
+source-wordcount: '11742'
 ht-degree: 0%
 ---
 # リリースノート
@@ -107,7 +107,7 @@ ht-degree: 0%
 
 ### Webhookでの未保存のカートアイテムの特定
 
-プロセス外の合計コレクターと税収webhookでは、[Adobe Commerce Webhook 1.23.0](https://developer.adobe.com/commerce/extensibility/webhooks/release-notes)で追加されたカート行キーが使用されるようになりました。これにより、アプリはカート項目を保存する前に操作できるようになります。
+プロセス外の[totals collector](https://developer.adobe.com/commerce/extensibility/starter-kit/checkout/totals-collector-development-considerations#identify-cart-items)および[tax collection](https://developer.adobe.com/commerce/extensibility/starter-kit/checkout/tax-use-cases#identify-cart-items) webhookでは、[Adobe Commerce Webhook 1.23.0](https://developer.adobe.com/commerce/extensibility/webhooks/release-notes)で追加されたカート行キーが使用されるようになりました。これにより、アプリはカート項目を保存する前に操作できるようになります。
 
 * 合計コレクターのWebhook ペイロード （割引、カスタム料金、商品価格）には、各カート商品の`line_key`と`parent_line_key`が含まれます。
 * 税コレクション Webhook ペイロードの`oopQuote.items`の製品行には、一致するカート項目の`line_key`が含まれます。<!-- CEXT-7102, ACCS-2275 -->

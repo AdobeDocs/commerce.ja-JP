@@ -1,7 +1,7 @@
 ---
-source-git-commit: 4032a0871d0a9b129ad870c93f62a2a7596ea8b7
+source-git-commit: 2dfbe2a0e2f608fd7ba24e88673c97cc581c2292
 workflow-type: tm+mt
-source-wordcount: '463'
+source-wordcount: '430'
 ht-degree: 0%
 ---
 <!--
@@ -28,7 +28,7 @@ This includes related images in help/assets/ccdm-shared/.
    - *ファセット属性* リストで、ファセットとして使用する製品属性を選択し、**追加**&#x200B;をクリックします。
    - 特定の製品属性を検索するには、*検索* ボックスに属性名の最初の数文字を入力します。 次に、**追加**&#x200B;をクリックします。
 
-   ファセットが&#x200B;*動的ファセット* リストの下部に追加され、*変更を公開* ボタンが使用可能になります。
+   ファセットは、*動的ファセット* リストの下部に追加されます。
 
 1. 追加するファセットが見つからない場合は、[&#x200B; メタデータ API](https://developer.adobe.com/commerce/services/reference/rest/#tag/Metadata){target="_blank"}を使用して`filterable` パラメーターを設定します。
 
@@ -71,12 +71,8 @@ This includes related images in help/assets/ccdm-shared/.
 1. リスト内のファセットを見つけ、その他のセレクター（![詳細セレクター](/help/assets/ccdm-shared/recommendations/btn-more.png)）をクリックします。
 1. 「**削除**」をクリックします。
 1. 確認を求められたら、**ファセットを削除**&#x200B;をクリックします。
-変更が公開されると、ファセットはストアフロントから削除されます。
 
-## 変更を公開
-
-1. 変更を加えてストアフロントを更新するには、**[!UICONTROL Publish]**&#x200B;をクリックします。
-1. 更新がストアに表示されるまで約15分待ちます。
+   削除されたファセットは、ストアフロントからすぐに消えます。
 
 ## 追加情報
 

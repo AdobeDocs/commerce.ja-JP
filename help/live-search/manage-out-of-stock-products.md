@@ -23,9 +23,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 972fd39b5fea0a15f33cb9035cc796ff061bf511
 workflow-type: tm+mt
-source-wordcount: '451'
+source-wordcount: '495'
 ht-degree: 0%
 ---
 # 在庫切れ商品の管理
@@ -40,17 +40,23 @@ Adobe Commerce stock属性`quantity_and_stock_status`はファセットとして
 
 在庫切れ商品を非表示にするには、次のいずれかの方法を使用します。
 
-### Commerce設定
+### Commerce設定 {#commerce-configuration}
 
-&#x200B;1. *管理者*&#x200B;から、**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**>**[!UICONTROL Catalog]**>**[!UICONTROL Inventory]**&#x200B;に移動します。
+在庫設定を使用して、PLP ウィジェットを経由するストアフロントクエリから在庫切れ商品を非表示にします。
 
-&#x200B;1. **[!UICONTROL Display Out of Stock Products]**&#x200B;を&#x200B;**[!UICONTROL No]**&#x200B;に設定します。
+>[!IMPORTANT]
+>
+>**[!UICONTROL Display Out of Stock Products]**&#x200B;設定は、クラウドインフラストラクチャおよびオンプレミスの[!DNL Adobe Commerce]でのみ使用できます。 [!DNL Adobe Commerce as a Cloud Service]管理者では使用できません。 [!DNL Adobe Commerce as a Cloud Service]の場合は、代わりに[API フィルター](#api-filter)を使用してください。
+
+1. *管理者*&#x200B;から、**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**>**[!UICONTROL Catalog]**>**[!UICONTROL Inventory]**&#x200B;に移動します。
+
+1. **[!UICONTROL Display Out of Stock Products]**&#x200B;を&#x200B;**[!UICONTROL No]**&#x200B;に設定します。
 
 1. **[!UICONTROL Save Config]**&#x200B;をクリックします。
 
-**[!UICONTROL Display Out of Stock Products]**&#x200B;が`No`に設定されている場合、[!DNL Live Search]は`inStock = 'no`をPLP ウィジェットを通じてストアフロントクエリに追加するため、在庫切れの製品は返されません。
+**[!UICONTROL Display Out of Stock Products]**&#x200B;が`No`に設定されている場合、[!DNL Live Search]は`inStock` = `true` フィルターをPLP ウィジェットを通じてストアフロントクエリに追加するため、在庫切れの製品は返されません。
 
-### API フィルター
+### API フィルター {#api-filter}
 
 [!DNL Live Search] APIを直接呼び出す場合（GraphQLまたはREST）、在庫切れ商品を明示的にフィルタリングします。例：
 
