@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Data collection
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 82da0a6749a2c3e6496992a6450c9ea0e7070b17
+source-git-commit: 41eabd906260d2e48fd86f830ae6ca87c6359e22
 workflow-type: tm+mt
-source-wordcount: '3008'
+source-wordcount: '3023'
 ht-degree: 0%
 ---
 # ベストプラクティス
@@ -195,7 +195,7 @@ ht-degree: 0%
 
 #### トラブルシューティング
 
-検索結果がランダムまたは無関係な場合は、製品の欠陥としてエスカレーションする前に、次のチェックリストを使用してください。
+検索結果が無作為または無関係な場合は、製品の欠陥としてエスカレーションする前に、このチェックリストを使用してください。 プライマリ製品がアクセサリの下にランク付けされるなど、特定のランク付けシナリオについては、[&#x200B; トラブルシューティング  [!DNL Live Search]](playbook.md#relevance)を参照してください。
 
 1. **検索可能な属性設定の確認：**
 

@@ -4,10 +4,10 @@ breadcrumb-title: '[!DNL Live Search]'
 user-guide-description: このガイドでは、Adobe Commerceから[!DNL Live Search]を使用する方法について詳しく説明します。
 role: Admin
 feature: Services, Search
-source-git-commit: 70a28237d3c5b35e70f47002b7c1f3066f9c125d
+source-git-commit: 24e62676bf78c0e825c70e1b03fcf0d9f640c8b5
 workflow-type: tm+mt
-source-wordcount: '104'
-ht-degree: 7%
+source-wordcount: '115'
+ht-degree: 6%
 ---
 # Commerce用[!DNL Live Search] {#live-search}
 
@@ -47,5 +47,7 @@ ht-degree: 7%
   - [GraphQL](graphql.md)
   - [設定](settings.md)
   - [セマンティック検索](semantic-search.md)
+- [トラブルシューティング  [!DNL Live Search]](playbook.md)
+- [開発者ガイド](https://developer.adobe.com/commerce/services/shared-services/storefront-events/)
 - [ストアフロントイベント開発者ドキュメント](developer-documentation.md)
 - [Commerce Services ホームに戻る](https://experienceleague.adobe.com/ja/docs/commerce/user-guides/home)

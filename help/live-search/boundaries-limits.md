@@ -28,9 +28,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 972fd39b5fea0a15f33cb9035cc796ff061bf511
+source-git-commit: 24e62676bf78c0e825c70e1b03fcf0d9f640c8b5
 workflow-type: tm+mt
-source-wordcount: '1471'
+source-wordcount: '1284'
 ht-degree: 0%
 ---
 # 限界と限界
@@ -125,10 +125,4 @@ Adobe Commerceのサイト検索機能なら、複数のオプションが用意
 
 ## トラブルシューティング
 
-[!DNL Live Search]の一般的な問題のトラブルシューティングについては、次のナレッジベース記事を参照してください。
-
-- [[!DNL Live Search]  カタログが同期されていません](https://experienceleague.adobe.com/ja/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/live-search-catalog-data-sync) – 商品カタログデータがAdobe Commerce ストアとライブサーチサービス間で正しく同期されない場合の解決策を提供します。 この記事では、同期ステータスの確認、同期エラーの特定、データ同期の問題の解決方法について説明します。
-- [[!DNL Live Search]  ダッシュボードと検索結果のランキングが正しくありません](https://experienceleague.adobe.com/ja/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/live-search-dashboard-ranking-incorrect) - ライブ検索ダッシュボードに表示される検索結果またはパフォーマンス指標が期待どおりに表示されない問題を解決します。 この記事では、ランキングの不整合とダッシュボードデータの不整合をトラブルシューティングする方法について説明します。
-- [[!DNL Live Search]  ファセットがアルファベット順に並べ替えられない](https://experienceleague.adobe.com/ja/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/live-search-facets-not-sorted) - ファセット値がアルファベット順ではなく予期しない順序で表示される問題を解決します。 この記事では、ストアフロントでファセットの並べ替え動作を設定および修正する手順を説明します。
-
-追加サポートが必要な場合は、[&#x200B; サポート &#x200B;](https://experienceleague.adobe.com/ja/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide)にお問い合わせください。
+[!DNL Live Search]の一般的な問題の解決策については、[&#x200B; トラブルシューティング  [!DNL Live Search]](playbook.md)を参照してください。
