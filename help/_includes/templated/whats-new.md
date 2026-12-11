@@ -1,7 +1,7 @@
 ---
-source-git-commit: 38c228754e48f09dc49ea26a82156d445b540ac3
+source-git-commit: dd51bb9384213fd08647a71c660884ca186cdd05
 workflow-type: tm+mt
-source-wordcount: '2205'
+source-wordcount: '2224'
 ht-degree: 1%
 ---
 # 新しいテンプレート
@@ -12,9 +12,12 @@ ht-degree: 1%
 
 | 説明 | タイプ | 日付/ソース |
 | --- | --- | --- |
+| [SaaS Data Export Extension バージョン 103.6.3](https://experienceleague.adobe.com/ja/docs/commerce/saas-data-export/release-notes)のリリースノートを追加しました。 | リリースノート | [2026年12月10日](https://github.com/AdobeDocs/commerce.en/commit/9101b80cc6682915e61667dc4602f5dc3ac490e7) |
+| 最新の[&#x200B; ソースログコード.md](https://github.com/magento/commerce-data-export/blob/main/dev/tests/log-codes.md)から[&#x200B; データ書き出しログコード参照](https://experienceleague.adobe.com/ja/docs/commerce/saas-data-export/troubleshooting/log-codes-reference)を更新しました。 | テクニカル | [2026年12月9日](https://github.com/AdobeDocs/commerce.en/commit/9030e9d4f2be4246489824065a6c6dbfa0531529) |
 | [SaaS Data Export Extension バージョン 103.6.2](https://experienceleague.adobe.com/ja/docs/commerce/saas-data-export/release-notes)のリリースノートを追加しました。 | リリースノート | [2026年12月8日](https://github.com/AdobeDocs/commerce.en/commit/a3d0ae177889f670ae2d062661e76caf8d5c934a) |
 | Adobe Commerce as a Cloud Serviceのサンドボックス [&#x200B; リリースノート &#x200B;](https://experienceleague.adobe.com/ja/docs/commerce/cloud-service/release-notes)を追加しました。 | リリースノート | [2026年12月8日](https://github.com/AdobeDocs/commerce.en/commit/d33802754b9bc251d10e322bc06ab4b948a4c23c) |
 | Commerce CLI[&#128279;](https://experienceleague.adobe.com/ja/docs/commerce/saas-data-export/reference/data-export-cli-commands#--continue-resync)を使用してSync フィードを更新し、バックグラウンドエンティティの更新が行われない場合の最初の再同期に対してのみ`--continue-resync` オプションが信頼できることを確認しました。また、他の場合は完全な再同期を実行する必要があることを確認しました。 | フィードバック | [2026年12月8日](https://github.com/AdobeDocs/commerce.en/commit/31e1efa762dc083fd472dc8df0112daa494f5de8) |
+| Adobe Commerce as a Cloud Serviceの実稼動[&#x200B; リリースノート &#x200B;](https://experienceleague.adobe.com/ja/docs/commerce/cloud-service/release-notes)を追加しました。 | メジャーアップデート、リリースノート | [2026年12月8日](https://github.com/AdobeDocs/commerce.en/commit/79b436d55a48884e5c94be317983519ef8c9511a) |
 | [Hyvä Themes](https://experienceleague.adobe.com/ja/docs/commerce/payment-services/get-started/hyva-implementation/hyva-themes)および[Hyvä Checkout](https://experienceleague.adobe.com/ja/docs/commerce/payment-services/get-started/hyva-implementation/hyva-checkout)の支払いサービス互換性モジュールのインストールガイドを追加しました。これには、前提条件、設定、制限が含まれます。 | メジャーアップデート、新しいトピック | [2026年12月8日](https://github.com/AdobeDocs/commerce.en/commit/61c5faf508947ee8a9452c1060ab6f4e8d15d485) |
 | ライブ検索ガイドのナビゲーションが改善されました：<br/>- リンクされた開発者リソースの範囲を説明するために[Storefront イベント開発者ドキュメント &#x200B;](https://experienceleague.adobe.com/ja/docs/commerce/live-search/developer-documentation)を追加しました。<br/>- [&#x200B; ライブ検索をインストールまたは更新](https://experienceleague.adobe.com/ja/docs/commerce/live-search/install)の名前を変更して、既存の更新手順を見つけやすくしました。 | フィードバック、新しいトピック | [2026年12月8日](https://github.com/AdobeDocs/commerce.en/commit/6e56c436c13802fc9bf9f41dc111d2780cd0aca4) |
 | [Adobe Commerce Optimizer Connector バージョン 1.2.2](https://experienceleague.adobe.com/ja/docs/commerce/aco-optimizer-connector/release-notes)のリリースノートを追加しました。 | リリースノート | [2026年12月7日](https://github.com/AdobeDocs/commerce.en/commit/7c2f9dd19b7dd7f565d149c975b15e8b32548016) |
@@ -54,5 +57,3 @@ ht-degree: 1%
 | Adobe Managed Servicesを含めるように、Adobe Commerce as a Cloud Serviceの[共有責任](https://experienceleague.adobe.com/ja/docs/commerce/cloud-service/security/shared-responsibility) テーブルを更新しました。 | メジャーアップデート | [2026年10月21日](https://github.com/AdobeDocs/commerce.en/commit/56bb1f5c9723842386af60afe5611c85213f4aeb) |
 | マーチャンダイジングルールのドキュメントを更新して、[&#x200B; マーチャンダイジングルールの概要](https://experienceleague.adobe.com/ja/docs/commerce/optimizer/merchandising/rules/overview)、[&#x200B; ルールの作成と管理](https://experienceleague.adobe.com/ja/docs/commerce/optimizer/merchandising/rules/add)および[&#x200B; リリースノート &#x200B;](https://experienceleague.adobe.com/ja/docs/commerce/optimizer/release-notes)の「すべての製品リストのルールタイプ」の名前を「デフォルトの検索ルール」に変更し、「管理ルールのタイプ」メニューの「名前を変更」オプションと一致させました。 | フィードバック | [2026年10月16日](https://github.com/AdobeDocs/commerce.en/commit/b5c9b1b4ead9f355cd7438d3a8f1b90ac08b12d1) |
 | [&#x200B; マーチャンダイジングルールの作成と管理](https://experienceleague.adobe.com/ja/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking-boost)の[!UICONTROL Intelligent Ranking Boost]の文書化されたデフォルト値と範囲値を修正しました。デフォルトは`50` （以前は`5`として文書化）で、最大範囲は`1000` （以前は`100`として文書化）です。 | テクニカル | [2026年10月14日](https://github.com/AdobeDocs/commerce.en/commit/07fb011b0303ebca11dd3e0948d264c72bd2422e) |
-| [&#x200B; フィルター](https://experienceleague.adobe.com/ja/docs/commerce/optimizer/merchandising/recommendations/filters)のレコメンデーションユニットの新しい在庫切れ除外フィルターに関するドキュメントを追加しました。このフィルターでは、在庫切れ商品をレコメンデーションから除外します。 | フィードバック、メジャーアップデート | [2026年10月12日](https://github.com/AdobeDocs/commerce.en/commit/abba2327d9c678e374a94c5bc5ed091f401c8aff) |
-| 最新の[&#x200B; ソースログコード.md](https://github.com/magento/commerce-data-export/blob/main/dev/tests/log-codes.md)から[&#x200B; データ書き出しログコード参照](https://experienceleague.adobe.com/ja/docs/commerce/saas-data-export/logs-troubleshooting/log-codes-reference)を更新しました。 | テクニカル | [2026年10月12日](https://github.com/AdobeDocs/commerce.en/commit/83acf0b6474920141c0bcc354f7c49ea7d10d29c) |
