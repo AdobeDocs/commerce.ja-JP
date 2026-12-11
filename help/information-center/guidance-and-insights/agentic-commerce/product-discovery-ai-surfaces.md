@@ -55,7 +55,7 @@ ht-degree: 0%
 
 購買決定に影響を与える機会は、買い物客がストアフロントを訪問する前に失われる可能性があります。
 
-Adobeの2026年10月の調査[では、2026年9月に米国の小売サイトへのAI参照トラフィックが前年比で71%増加したことが示されています。 ](https://business.adobe.com/blog/ai-traffic-higher-revenue-per-visit-retail-holiday)これらの訪問は、AI以外のソースからのトラフィックよりも、訪問当たりの売上が83%多くなりました。
+Adobeの2026年10月の調査[では、2026年9月に米国の小売サイトへのAI参照トラフィックが前年比で71%増加したことが示されています。 &#x200B;](https://business.adobe.com/blog/ai-traffic-higher-revenue-per-visit-retail-holiday)これらの訪問は、AI以外のソースからのトラフィックよりも、訪問当たりの売上が83%多くなりました。
 
 コマースビジネスにとって、これは新たなトラフィックソース以上のものです。 これにより、AI システムが製品を発見、理解、推奨する能力が、顧客獲得にとってますます重要になるという新たな競争環境が生まれます。
 
@@ -89,7 +89,7 @@ AI主導の製品発見における最も重要な商業的機会のひとつは
 
 2つ目のクエリは、買い物客が聞いたこともないようなブランドの機会を生み出します。
 
-![ インフォグラフィックでは、ブランドの検索（青）とブランドの検索（桃）を比較して、広いソファ検索が、買い物客が使い慣れたブランド以外の選択肢を見つけるのに役立つことを示します。 矢印は各パスをトレースします：ブランド Aの検索では、3つのソファの価格が1,299～1,699 ドルで、2つの大きな犬を飼っている世帯のモジュール式のソファのクエリには、複数のブランドのペット向けオプションが1,399～1,599 ドルで表示されます。](../../assets/guidance-and-insights/agentic-commerce-branded-vs-unbranded-discovery.png){width="800" zoomable="yes"}
+![&#x200B; インフォグラフィックでは、ブランドの検索（青）とブランドの検索（桃）を比較して、広いソファ検索が、買い物客が使い慣れたブランド以外の選択肢を見つけるのに役立つことを示します。 矢印は各パスをトレースします：ブランド Aの検索では、3つのソファの価格が1,299～1,699 ドルで、2つの大きな犬を飼っている世帯のモジュール式のソファのクエリには、複数のブランドのペット向けオプションが1,399～1,599 ドルで表示されます。](../../assets/guidance-and-insights/agentic-commerce-branded-vs-unbranded-discovery.png){width="800" zoomable="yes"}
 
 *図2. ブランド付き検出とブランドなし検出の比較。*
 
@@ -205,7 +205,7 @@ PDP Enrichmentは、AIweb クローラーに頼って個々のバリエーショ
 
 ### カタログの強化：商品特性と買い物客の意図を結びつける
 
-[ カタログ強化](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/catalog-enrichment/catalog-enrichment)は、既存の商品情報を買い物客に焦点を当てた名前と説明に変換することで、マーチャントが商品を理解する方法を改善するのに役立ちます。
+[&#x200B; カタログ強化](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/catalog-enrichment/catalog-enrichment)は、既存の商品情報を買い物客に焦点を当てた名前と説明に変換することで、マーチャントが商品を理解する方法を改善するのに役立ちます。
 
 この機能は、カタログ情報を使用して、製品のメリット、機能、実際のアプリケーションを伝えるコンテンツを生成します。
 
@@ -229,20 +229,20 @@ PDP エンリッチメントとは異なり、承認されたカタログエン�
 
 新学期に備えて家具を販売する企業は、学生向けのコンパクトなデスクとシーティングを優先するかもしれません。 冬季に備えるフットウェア販売者は、耐候性が検証された製品に注力することができます。
 
-[ ブランドガバナンス ](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/catalog-enrichment/brand-governance)を使用すると、トーン、用語、大文字/小文字の区別、キャンペーン固有のルールなど、生成されたカタログコンテンツの要件を定義できます。 Adobe Commerceを活用すれば、小売企業はトラフィックの最新シグナルにもとづいてエンリッチメントに優先順位を付けたり、特定のビジネス施策に合わせて商品を手作業で選択したりできます。
+[&#x200B; ブランドガバナンス &#x200B;](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/catalog-enrichment/brand-governance)を使用すると、トーン、用語、大文字/小文字の区別、キャンペーン固有のルールなど、生成されたカタログコンテンツの要件を定義できます。 Adobe Commerceを活用すれば、小売企業はトラフィックの最新シグナルにもとづいてエンリッチメントに優先順位を付けたり、特定のビジネス施策に合わせて商品を手作業で選択したりできます。
 
 これにより、商品エンリッチメントは、1回限りのコンテンツ最適化ではなく、継続的なマーチャント主導のアクティビティとして実施されます。
 
-![ インフォグラフィック図では、AI主導の製品発見のための継続的なマーチャント管理ワークフローとして、製品発見ライフサイクルを示しています。 青い矢印は6つのステージ（識別、生成、レビュー、編集、デプロイ、検証）を結び付け、サイドパネルにはエージェント型のトラフィックシグナル、エンリッチメント、ブランドガバナンス、季節的なキャンペーンやインテントの高いSKUのマーチャントの優先順位付けなどが表示されます。](../../assets/guidance-and-insights/agentic-commerce-product-discovery-lifecycle.png){width="800" zoomable="yes"}
+![&#x200B; インフォグラフィック図では、AI主導の製品発見のための継続的なマーチャント管理ワークフローとして、製品発見ライフサイクルを示しています。 青い矢印は6つのステージ（識別、生成、レビュー、編集、デプロイ、検証）を結び付け、サイドパネルにはエージェント型のトラフィックシグナル、エンリッチメント、ブランドガバナンス、季節的なキャンペーンやインテントの高いSKUのマーチャントの優先順位付けなどが表示されます。](../../assets/guidance-and-insights/agentic-commerce-product-discovery-lifecycle.png){width="800" zoomable="yes"}
 
 *図8. 継続的なマーチャンダイジング分野としての製品の発見。*
 
 ## AIを活用した商品発見に備えてストアフロントの準備を始めましょう
 
-Adobe Commerce](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/guide-overview)の[機能を確認して、開始してください。
+Adobe Commerce[&#128279;](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/guide-overview)の機能を確認して、開始してください。
 
 - [商品詳細ページの充実](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/pdp-enrichment/pdp-enrichment)：構造化された商品特性をAIweb クローラーが利用できるようにします。
-- [ カタログ強化](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/catalog-enrichment/catalog-enrichment)：商品名と説明を改善して、買い物客の意図に合わせます。
+- [&#x200B; カタログ強化](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/catalog-enrichment/catalog-enrichment)：商品名と説明を改善して、買い物客の意図に合わせます。
 
 Commerceを活用するには、まず、カタログを次の3つの基本的な質問に照らして評価する必要があります。
 
