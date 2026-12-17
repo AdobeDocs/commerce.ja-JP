@@ -79,7 +79,7 @@ IMS組織のすべてのメンバーは、次の場所で共有された評価�
 
 **クラウドプロジェクト IDを検索**
 
-[!DNL Adobe Commerce on Cloud Infrastructure]のお客様は、[&#x200B; クラウドプロジェクト ID](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/overview#project-overview)を指定する必要があります。 [!DNL Adobe Commerce on-premises]人のお客様は`N/A`に入力できます。
+[!DNL Adobe Commerce on Cloud Infrastructure]のお客様は、[&#x200B; クラウドプロジェクト ID](https://experienceleague.adobe.com/ja/docs/commerce-on-cloud/user-guide/project/overview#project-overview)を指定する必要があります。 [!DNL Adobe Commerce on-premises]人のお客様は`N/A`に入力できます。
 
 1. [[!DNL Cloud Console]](https://console.adobecommerce.com)にログインします。
 1. **[!UICONTROL All projects]** リストからプロジェクトをSelectします。
@@ -95,7 +95,7 @@ IMS組織IDはオプションですが、Adobeが評価レポートを組織に�
 1. **Ctrl+i**&#x200B;を押して、ユーザープロファイルツール モーダルを開きます。
 1. 「**[!UICONTROL User Information]**」タブで、**[!UICONTROL Current Org ID]**&#x200B;値をコピーします。
 
-管理者は[組織ID &#x200B;](https://experienceleague.adobe.com/en/docs/core-services/interface/administration/organizations#view-your-organization-id)を[[!DNL Adobe Admin Console]](https://adminconsole.adobe.com) URLで検索することもできます。
+管理者は[組織ID &#x200B;](https://experienceleague.adobe.com/ja/docs/core-services/interface/administration/organizations#view-your-organization-id)を[[!DNL Adobe Admin Console]](https://adminconsole.adobe.com) URLで検索することもできます。
 
 ## 移行評価へのアクセス
 
@@ -376,7 +376,7 @@ Manages custom shipping rate calculations based on customer account tier and ord
     - [スキルとプロンプト](https://developer.adobe.com/commerce/extensibility/developer-agent/skills-and-prompts)
     - [ユースケース](https://developer.adobe.com/commerce/extensibility/developer-agent/use-cases)
   - [App Builderの概要](https://developer.adobe.com/app-builder/docs/intro_and_overview/)
-  - [App Builder for Adobe Commerce](https://experienceleague.adobe.com/en/docs/commerce-learn/tutorials/extensibility/adobe-developer-app-builder/introduction-to-app-builder)
+  - [App Builder for Adobe Commerce](https://experienceleague.adobe.com/ja/docs/commerce-learn/tutorials/extensibility/adobe-developer-app-builder/introduction-to-app-builder)
   - スターターキット
     - [バックエンド統合スターターキット](https://developer.adobe.com/commerce/extensibility/starter-kit/integration/)
     - [チェックアウトスターターキット](https://developer.adobe.com/commerce/extensibility/starter-kit/checkout/)
