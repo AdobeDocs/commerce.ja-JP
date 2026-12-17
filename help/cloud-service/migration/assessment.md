@@ -44,9 +44,9 @@ level_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 26c68c75f9b96aeef811b4310540cc34e602266f
 workflow-type: tm+mt
-source-wordcount: '2707'
+source-wordcount: '2869'
 ht-degree: 0%
 ---
 
@@ -72,6 +72,30 @@ IMS組織のすべてのメンバーは、次の場所で共有された評価�
 - リスク予測指標から計算された移行の複雑さの評価（高、Medium、低）
 - 移行計画が必要なバックエンドとストアフロントの領域で、最も効果の高いビューを優先的に表示
 - AdobeのAI開発ツールの直接入力として使用できる各カスタムモジュールの説明
+
+## 移行評価をリクエスト
+
+移行評価レポートをリクエストするには、[Adobe Commerce Migration Assessment Request](https://forms.cloud.microsoft/r/PA6H3FLbJw) フォームに記入してください。 [!DNL Commerce on Cloud Infrastructure]人のお客様は、フォームの送信時にクラウドプロジェクト IDを指定する必要があります。
+
+**クラウドプロジェクト IDを検索**
+
+[!DNL Adobe Commerce on Cloud Infrastructure]のお客様は、[&#x200B; クラウドプロジェクト ID](https://experienceleague.adobe.com/ja/docs/commerce-on-cloud/user-guide/project/overview#project-overview)を指定する必要があります。 [!DNL Adobe Commerce on-premises]人のお客様は`N/A`に入力できます。
+
+1. [[!DNL Cloud Console]](https://console.adobecommerce.com)にログインします。
+1. **[!UICONTROL All projects]** リストからプロジェクトをSelectします。
+1. 地域の横に表示されている13文字のプロジェクト IDをコピーします。
+
+`magento-cloud project:list` コマンドを実行して、プロジェクトを一覧表示することもできます。
+
+**IMS組織IDを検索**
+
+IMS組織IDはオプションですが、Adobeが評価レポートを組織に関連付けるのに役立ちます。
+
+1. [[!DNL Adobe Experience Cloud]](https://experience.adobe.com)にログインします。
+1. **Ctrl+i**&#x200B;を押して、ユーザープロファイルツール モーダルを開きます。
+1. 「**[!UICONTROL User Information]**」タブで、**[!UICONTROL Current Org ID]**&#x200B;値をコピーします。
+
+管理者は[組織ID &#x200B;](https://experienceleague.adobe.com/ja/docs/core-services/interface/administration/organizations#view-your-organization-id)を[[!DNL Adobe Admin Console]](https://adminconsole.adobe.com) URLで検索することもできます。
 
 ## 移行評価へのアクセス
 
