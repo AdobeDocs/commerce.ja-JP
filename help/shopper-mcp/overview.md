@@ -5,8 +5,6 @@ role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
 product_v2:
-  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
-    internal-label: Commerce
   - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
     internal-label: Commerce on Cloud
   - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
@@ -24,9 +22,9 @@ role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
 topic_v2:
-  - id: b5ce8718-c3af-4fdb-a1e9-fca32f83a87c
+  - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 006b1c7eca1622f6e8eb4695a8df175de262fa99
+source-git-commit: 4276cb1d8d27362c2e0f8b932cfb6b3c34785ddd
 workflow-type: tm+mt
 source-wordcount: '725'
 ht-degree: 0%
@@ -44,7 +42,7 @@ MCP クライアントは、HTTP経由でJSON-RPC 2.0 リクエストをター�
 
 - カタログ、検索、レコメンデーションサービスなど、Commerce サービスからの商品検索リクエストに回答します。
 - 買い物かごやチェックアウトリクエストをCommerceのバックエンドにルーティングします。
-- [&#x200B; カスタムツール &#x200B;](custom-tools/create-server.md)のリクエストを、登録した[!DNL Adobe App Builder] サーバーに転送します。
+- [ カスタムツール ](custom-tools/create-server.md)のリクエストを、登録した[!DNL Adobe App Builder] サーバーに転送します。
 
 ## ユースケース {#use-cases}
 
@@ -53,25 +51,25 @@ MCP クライアントは、HTTP経由でJSON-RPC 2.0 リクエストをター�
 - **製品を検索します。** 買い物客のリクエストを解釈し、カタログを検索し、フィルターやカテゴリのコンテキストを使用して結果を絞り込みます。
 - **製品を評価します。** 製品の詳細と設定可能なバリエーションを取得し、製品間の相違点を要約します。また、レコメンデーションが設定されている場合は、関連製品を提案します。
 - **買い物かごを管理します。** 商品をゲストカートに追加し、内容と合計を表示し、数量を変更し、項目を削除します。
-- **ゲストとしてチェックアウト** （[早期アクセス &#x200B;](early-access.md)）。 ゲストチェックアウトの詳細を収集し、配送および支払いオプションを提供し、買い物客が確認した後に注文します。 ゲストチェックアウト [&#128279;](tools-reference.md#guest-checkout)の通話注文を参照してください。 [!DNL Google Pay]を受け入れるには、[設定 [!DNL Google Pay]](payments-integration.md)を参照してください。
-- **サインインした買い物客としてチェックアウトする** （[早期アクセス &#x200B;](early-access.md)）。 買い物客が担当者からログインしたら、カート、住所、アカウントを使用してチェックアウトし、注文を検索します。 [買い物客の認証の設定](authentication.md)を参照してください。
+- **ゲストとしてチェックアウト** （[早期アクセス ](early-access.md)）。 ゲストチェックアウトの詳細を収集し、配送および支払いオプションを提供し、買い物客が確認した後に注文します。 ゲストチェックアウト ](tools-reference.md#guest-checkout)の[通話注文を参照してください。 [!DNL Google Pay]を受け入れるには、[設定 [!DNL Google Pay]](payments-integration.md)を参照してください。
+- **サインインした買い物客としてチェックアウトする** （[早期アクセス ](early-access.md)）。 買い物客が担当者からログインしたら、カート、住所、アカウントを使用してチェックアウトし、注文を検索します。 [買い物客の認証の設定](authentication.md)を参照してください。
 
-各シナリオの背後にあるツールと依存関係については、[&#x200B; ツールリファレンス &#x200B;](tools-reference.md)を参照してください。
+各シナリオの背後にあるツールと依存関係については、[ ツールリファレンス ](tools-reference.md)を参照してください。
 
 次のビデオでは、Shopper MCP Serverを使用して、商品検索、カート管理、チェックアウトを1つの会話にまとめるデモショッピングアシスタントを示しています。
 
->[!VIDEO](https://video.tv.adobe.com/v/3492315?captions=jpn)
+>[!VIDEO](https://video.tv.adobe.com/v/3492285)
 
 ## デプロイメント別の可用性 {#availability}
 
 | ツールグループ | クラウド インフラストラクチャまたはオンプレミス上の[!DNL Adobe Commerce] | [!DNL Adobe Commerce as a Cloud Service] | [!DNL Adobe Commerce Optimizer] |
 | --- | --- | --- | --- |
 | [製品の検出](tools-reference.md#product-discovery) | 一般公開 | 一般公開 | 一般公開 |
-| [買い物かご管理](tools-reference.md#cart-management) | 一般公開 | 一般公開 | 利用できません（[!DNL Adobe Commerce Optimizer]にはCommerce トランザクション バックエンドがありません）。 サードパーティのコマースシステムのAPI上に構築された[&#x200B; カスタムツール &#x200B;](custom-tools/create-server.md) （予定）を使用します。 |
-| [&#x200B; チェックアウト &#x200B;](tools-reference.md#checkout) | [早期アクセス &#x200B;](early-access.md) | [早期アクセス &#x200B;](early-access.md) | 利用できません（[!DNL Adobe Commerce Optimizer]にはCommerce トランザクション バックエンドがありません）。 サードパーティのコマースシステムのAPI上に構築された[&#x200B; カスタムツール &#x200B;](custom-tools/create-server.md) （予定）を使用します。 |
-| [&#x200B; カスタムツール &#x200B;](custom-tools/create-server.md) | [早期アクセス &#x200B;](early-access.md) | [早期アクセス &#x200B;](early-access.md) | 予定 |
+| [買い物かご管理](tools-reference.md#cart-management) | 一般公開 | 一般公開 | 利用できません（[!DNL Adobe Commerce Optimizer]にはCommerce トランザクション バックエンドがありません）。 サードパーティのコマースシステムのAPI上に構築された[ カスタムツール ](custom-tools/create-server.md) （予定）を使用します。 |
+| [ チェックアウト ](tools-reference.md#checkout) | [早期アクセス ](early-access.md) | [早期アクセス ](early-access.md) | 利用できません（[!DNL Adobe Commerce Optimizer]にはCommerce トランザクション バックエンドがありません）。 サードパーティのコマースシステムのAPI上に構築された[ カスタムツール ](custom-tools/create-server.md) （予定）を使用します。 |
+| [ カスタムツール ](custom-tools/create-server.md) | [早期アクセス ](early-access.md) | [早期アクセス ](early-access.md) | 予定 |
 
-ツールの可用性は、機能の有効化とテナント設定によっても異なります。 接続に対するライブ `tools/list`応答は権限を持っています。 早期アクセス機能と招待をリクエストする方法については、[早期アクセス &#x200B;](early-access.md)を参照してください。
+ツールの可用性は、機能の有効化とテナント設定によっても異なります。 接続に対するライブ `tools/list`応答は権限を持っています。 早期アクセス機能と招待をリクエストする方法については、[早期アクセス ](early-access.md)を参照してください。
 
 ## 地域の可用性 {#regions}
 
@@ -81,7 +79,7 @@ MCP クライアントは、HTTP経由でJSON-RPC 2.0 リクエストをター�
 | [!DNL Adobe Commerce Optimizer] | 北米（NA）、欧州連合（EU）、オーストラリア（AU）、英国（UK）、シンガポール（SG）、インド（IN）、日本（JP） | 近日リリース予定 |
 | クラウド インフラストラクチャまたはオンプレミス上の[!DNL Adobe Commerce] | 北米（NA） | すべての地域が北米に路線 |
 
-チェックアウトおよび支払いツールは、北米（NA）、欧州連合（EU）、英国（UK）、シンガポール（SG）、オーストラリア（AU）でのみ早期アクセスが可能です。 インド（IN）と日本（JP）では、早期アクセスを含め、まだ利用できません。 [早期アクセス &#x200B;](early-access.md#regions)を参照してください。
+チェックアウトおよび支払いツールは、北米（NA）、欧州連合（EU）、英国（UK）、シンガポール（SG）、オーストラリア（AU）でのみ早期アクセスが可能です。 インド（IN）と日本（JP）では、早期アクセスを含め、まだ利用できません。 [早期アクセス ](early-access.md#regions)を参照してください。
 
 ## 基本を学ぶ {#get-started}
 
@@ -89,14 +87,14 @@ MCP クライアントは、HTTP経由でJSON-RPC 2.0 リクエストをター�
 
 | 展開 | パス |
 | --- | --- |
-| クラウド インフラストラクチャまたはオンプレミス上の[!DNL Adobe Commerce] | &#x200B;1. [前提条件](prerequisites.md).<br>2を完了します。 オプション、認証済みチェックアウトの場合：[買い物客MCP認証有効化モジュール &#x200B;](authentication/install-module.md)をインストールしてから、[買い物客の認証を設定](authentication.md)。<br>3 [買い物客MCP サーバー](connect.md)に接続します。 |
+| クラウド インフラストラクチャまたはオンプレミス上の[!DNL Adobe Commerce] | &#x200B;1. [前提条件](prerequisites.md).<br>2を完了します。 オプション、認証済みチェックアウトの場合：[買い物客MCP認証有効化モジュール ](authentication/install-module.md)をインストールしてから、[買い物客の認証を設定](authentication.md)。<br>3 [買い物客MCP サーバー](connect.md)に接続します。 |
 | [!DNL Adobe Commerce as a Cloud Service] | &#x200B;1. [前提条件](prerequisites.md).<br>2を完了します。 オプション、認証済みチェックアウトの場合：[買い物客の認証を設定](authentication.md).<br>3. [買い物客MCP サーバー](connect.md)に接続します。 |
-| [!DNL Adobe Commerce Optimizer] | &#x200B;1. [前提条件](prerequisites.md).<br>2を完了します。 [買い物客MCP サーバー](connect.md)に接続します。<br>3. オプション、チェックアウトの場合：サードパーティのコマースシステムのチェックアウト APIを呼び出す[&#x200B; カスタムツール &#x200B;](custom-tools/create-server.md)を作成し、[&#x200B; カスタムツールの買い物客認証を設定](authentication/aco-merchant.md)および[AI エージェントを設定](authentication/aco-agent.md)します。 [!DNL Adobe Commerce Optimizer]のカスタムツールが計画されています。 |
+| [!DNL Adobe Commerce Optimizer] | &#x200B;1. [前提条件](prerequisites.md).<br>2を完了します。 [買い物客MCP サーバー](connect.md)に接続します。<br>3. オプション、チェックアウトの場合：サードパーティのコマースシステムのチェックアウト APIを呼び出す[ カスタムツール ](custom-tools/create-server.md)を作成し、[ カスタムツールの買い物客認証を設定](authentication/aco-merchant.md)および[AI エージェントを設定](authentication/aco-agent.md)します。 [!DNL Adobe Commerce Optimizer]のカスタムツールが計画されています。 |
 
 [!DNL Adobe Commerce]上のクラウドインフラストラクチャまたはオンプレミスおよび[!DNL Adobe Commerce as a Cloud Service]で、ビジネス固有の機能を使用するためのカスタムツールを[作成](custom-tools/create-server.md)することもできます。
 
 ## 関連ドキュメント {#related}
 
-- [&#x200B; [!DNL Adobe Brand Concierge] とCommerceの連携](/help/comm-bc-integration/overview.md)
+- [ [!DNL Adobe Brand Concierge] とCommerceの連携](/help/comm-bc-integration/overview.md)
 - [Commerce サービスの設定](/help/information-center/implementation-guides/set-up-commerce-services.md)
 - [ストアフロント](/help/information-center/storefronts/overview.md)
