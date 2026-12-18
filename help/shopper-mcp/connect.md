@@ -4,9 +4,9 @@ description: 環境の特定、必要なヘッダーの設定、セッション�
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: f6aecbdb07afd8915c004d0988a60c9dc91227b4
+source-git-commit: 857146011e06d8c810072e2811dbf4a3a79c82c7
 workflow-type: tm+mt
-source-wordcount: '710'
+source-wordcount: '823'
 ht-degree: 1%
 ---
 
@@ -17,7 +17,7 @@ MCP クライアントを、環境に割り当てられたShopper MCP Server エ
 ## 始める前に {#before-you-begin}
 
 - デプロイメントが[前提条件](prerequisites.md)を満たしていることを確認します。
-- 買い物かご、注文、アカウントのツールの場合は、[買い物客の認証を設定します](authentication.md)。 [!DNL Adobe Commerce Optimizer]に、[&#x200B; カスタムツールに買い物客の認証を設定](authentication/aco-merchant.md)。
+- 買い物かご、注文、アカウントのツールの場合は、[買い物客の認証を設定します](authentication.md)。 [!DNL Adobe Commerce Optimizer]に、[ カスタムツールに買い物客の認証を設定](authentication/aco-merchant.md)。
 - HTTP POSTおよびJSON-RPC 2.0をサポートするMCP クライアントを使用します。
 - 非実稼動環境で開始します。
 
@@ -42,6 +42,31 @@ MCP クライアントを、環境に割り当てられたShopper MCP Server エ
 | [!DNL Adobe Commerce as a Cloud Service] （`<cell-id>`はあなたの地域（`na1`など） | `https://<cell-id>[-sandbox].api.commerce.adobe.com/<tenant-id>/storefront/mcp` |
 | [!DNL Adobe Commerce Optimizer] （本番） | `https://commerce-storefront.adobe.io/mcp` |
 | [!DNL Adobe Commerce Optimizer] （サンドボックス） | `https://commerce-storefront-sandbox.adobe.io/mcp` |
+
+### 地域と環境別のエンドポイント {#endpoints}
+
+[!DNL Adobe Commerce as a Cloud Service]および[!DNL Adobe Commerce Optimizer]は、買い物客の認証に次のMCP レジストリおよびMCP Auth Server エンドポイントを使用しています。 Shopper MCP Server エンドポイントについては、このステップの表を参照してください。
+
+| サービス | 本番 | サンドボックス |
+| --- | --- | --- |
+| MCP Registry GraphQL API | `https://<region>1.api.commerce.adobe.com/mcp-registry/api/graphql`。`<region>`は、お住まいの地域の2文字コードです。 地域](#registry-endpoints)別[MCP レジストリエンドポイントを参照してください。 | `https://na1-sandbox.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| MCP Auth Server コールバック | `https://commerce-merchandising-mcp-auth-server.adobe.io/oauth2/callback` | `https://commerce-merchandising-mcp-auth-server-sandbox.adobe.io/oauth2/callback` |
+
+サンドボックス環境は北米（NA）でのみ利用できるため、すべての地域で北米サンドボックスエンドポイントが使用されます。
+
+#### 地域別のMCP レジストリエンドポイント {#registry-endpoints}
+
+テナントの地域に実稼動エンドポイントを使用します。
+
+| 地域 | 実稼動MCP Registry GraphQL API |
+| --- | --- |
+| 北米（NA） | `https://na1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| 欧州連合（EU） | `https://eu1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| 英国（英国） | `https://uk1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| シンガポール （SG） | `https://sg1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| オーストラリア （AU） | `https://au1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| インド （IN） | `https://in1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| 日本（JP） | `https://jp1.api.commerce.adobe.com/mcp-registry/api/graphql` |
 
 ## 手順3：ヘッダー値の収集 {#headers}
 
@@ -111,7 +136,7 @@ X-Store-View-Code: <store-view-code>
 - [!DNL Product Recommendations]が有効になっている場合、`product_recommendations`は結果を返します。
 - カートツールとチェックアウトツールは、実稼動以外の環境でのみテストされます。
 
-チェックが失敗した場合は、[&#x200B; トラブルシューティング &#x200B;](troubleshooting.md)を参照してください。
+チェックが失敗した場合は、[ トラブルシューティング ](troubleshooting.md)を参照してください。
 
 ## オプション：カスタムドメインを経由する {#custom-domain}
 
@@ -121,5 +146,5 @@ CDN プロバイダーおよび[!DNL Adobe Commerce]担当者とセットアッ�
 
 ## 次のステップ {#next-steps}
 
-- [&#x200B; ツール参照](tools-reference.md)を確認してください。
-- ビジネス固有の機能に対応する[&#x200B; カスタムツール &#x200B;](custom-tools/create-server.md)を作成します。
+- [ ツール参照](tools-reference.md)を確認してください。
+- ビジネス固有の機能に対応する[ カスタムツール ](custom-tools/create-server.md)を作成します。

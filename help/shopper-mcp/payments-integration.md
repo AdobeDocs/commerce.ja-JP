@@ -4,9 +4,9 @@ description: 支払いフロー、実装するコンポーネント、コード�
 role: Admin, Developer
 feature: Storefront, Integration, Payments
 recommendations: noCatalog
-source-git-commit: 8aa7320ff8a7c2c626f7e842ed21c2fd7caf0574
+source-git-commit: 857146011e06d8c810072e2811dbf4a3a79c82c7
 workflow-type: tm+mt
-source-wordcount: '411'
+source-wordcount: '438'
 ht-degree: 0%
 ---
 
@@ -16,7 +16,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->チェックアウトおよび支払いツールは[早期アクセス &#x200B;](early-access.md)にあります。 Shopper MCP Server経由の[!DNL Google Pay]は、クラウドインフラストラクチャまたはオンプレミス上の[!DNL Adobe Commerce]と[!DNL Adobe Commerce as a Cloud Service]で利用できます。
+>チェックアウトおよび支払いツールは[早期アクセス ](early-access.md)にあります。 [!DNL Google Pay] ～ Shopper MCP Serverは、[!DNL Adobe Commerce]のクラウドインフラストラクチャまたはオンプレミスで利用でき、[!DNL Adobe Commerce as a Cloud Service]は、北米（NA）、欧州連合（EU）、英国（英国）、シンガポール（SG）、オーストラリア（AU）でのみ利用できます。 インド（IN）と日本（JP）ではまだ利用できません。
 
 ## 前提条件 {#prerequisites}
 
@@ -35,7 +35,7 @@ ht-degree: 0%
 | `set_payment_method` | [!DNL Google Pay]をカートの支払い方法として設定します |
 | `place_order` | 注文を設定します。 Commerceは、支払いを認証またはキャプチャします |
 
-各ツールについて詳しくは、[&#x200B; ツールのリファレンス &#x200B;](tools-reference.md#checkout)を参照してください。
+各ツールについて詳しくは、[ ツールのリファレンス ](tools-reference.md#checkout)を参照してください。
 
 ## 導入すること {#implement}
 
@@ -48,7 +48,7 @@ ht-degree: 0%
 
 ## 支払いフロー {#payment-flow}
 
-1. カートの配送先住所、請求先住所、配送方法を設定します。 ゲストチェックアウト [&#128279;](tools-reference.md#guest-checkout)の通話注文を参照してください。
+1. カートの配送先住所、請求先住所、配送方法を設定します。 ゲストチェックアウト ](tools-reference.md#guest-checkout)の[通話注文を参照してください。
 1. [!DNL Google Pay] リクエストを作成します：`get_payment_configuration`を呼び出してから[!DNL PayPal] `GetGooglePayConfig`を呼び出し、カートの合計を`get_cart`から最終価格（`totalPriceStatus: FINAL`）にします。
 1. 買い物客の[!DNL Google Pay] トークン （`paymentMethodData`）を収集します。 Webでは、`isReadyToPay`が成功した場合にのみ[!DNL Google Pay] ボタンを表示します。
 1. `create_payment_order`に電話してください。
@@ -68,7 +68,7 @@ ht-degree: 0%
 
 ## テスト {#testing}
 
-- [!DNL PayPal] サンドボックスを使用します。 [!DNL Google Pay]が`TEST` モードで実行されています。 [&#x200B; サンドボックステスト &#x200B;](/help/payment-services/sandbox.md)を参照してください。
+- [!DNL PayPal] サンドボックスを使用します。 [!DNL Google Pay]が`TEST` モードで実行されています。 [ サンドボックステスト ](/help/payment-services/sandbox.md)を参照してください。
 - [!DNL PayPal]の[!DNL Google Pay]のテストカード（Visa `4566 2015 6284 9481`など）を使用します。
 - ブラウザーは`http://localhost`にローカルテストを許可しています。
 

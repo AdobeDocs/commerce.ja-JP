@@ -4,9 +4,9 @@ description: どの買い物客MCP サーバー機能が早期アクセス中か
 role: Admin, Developer, Leader
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: f23549f512134e441113cd8ac96480d5cc1cada4
+source-git-commit: 3b5861fd4ff44655e8ecf53de50bbe61aaa146ec
 workflow-type: tm+mt
-source-wordcount: '233'
+source-wordcount: '298'
 ht-degree: 0%
 ---
 
@@ -18,8 +18,14 @@ ht-degree: 0%
 
 | 能力 | この記事の内容 | サポートされているデプロイメント |
 | --- | --- | --- |
-| [&#x200B; チェックアウトと支払い](tools-reference.md#checkout) | 配送、請求、支払い方法の選択、注文の配置、ゲスト注文の検索など、ゲストチェックアウトツール。 [!DNL Google Pay]の[&#x200B; セットアップ  [!DNL Google Pay]](payments-integration.md)を参照してください。 | クラウド インフラストラクチャまたはオンプレミス上の[!DNL Adobe Commerce]、[!DNL Adobe Commerce as a Cloud Service] |
-| [&#x200B; カスタムツール &#x200B;](custom-tools/create-server.md) | [!DNL Adobe App Builder]上に構築され、Shopper MCP Serverに登録された独自のツール。 カスタムツールを使用して、企業固有の機能を追加したり、サードパーティの検索サービスなどの他のプロバイダーからAPIを取り込んだりできます。 | クラウド インフラストラクチャまたはオンプレミスの[!DNL Adobe Commerce]、[!DNL Adobe Commerce as a Cloud Service]。 [!DNL Adobe Commerce Optimizer]のカスタムツールのサポートが計画されています。 |
+| [ チェックアウトと支払い](tools-reference.md#checkout) | 配送、請求、支払い方法の選択、注文の配置、ゲスト注文の検索など、ゲストチェックアウトツール。 [!DNL Google Pay]の[ セットアップ  [!DNL Google Pay]](payments-integration.md)を参照してください。 | クラウド インフラストラクチャまたはオンプレミス上の[!DNL Adobe Commerce]、[!DNL Adobe Commerce as a Cloud Service] |
+| [ カスタムツール ](custom-tools/create-server.md) | [!DNL Adobe App Builder]上に構築され、Shopper MCP Serverに登録された独自のツール。 カスタムツールを使用して、企業固有の機能を追加したり、サードパーティの検索サービスなどの他のプロバイダーからAPIを取り込んだりできます。 | クラウド インフラストラクチャまたはオンプレミスの[!DNL Adobe Commerce]、[!DNL Adobe Commerce as a Cloud Service]。 [!DNL Adobe Commerce Optimizer]のカスタムツールのサポートが計画されています。 |
+
+## 地域の可用性 {#regions}
+
+チェックアウトおよび支払いツールは、北米（NA）、欧州連合（EU）、英国（UK）、シンガポール（SG）、オーストラリア（AU）でのみ早期アクセスが可能です。 インド（IN）と日本（JP）では、早期アクセスを含め、まだ利用できません。
+
+カスタムツールは、[ サポートされているデプロイメント ](#capabilities)について、Shopper MCP Serverが利用可能なすべての地域で早期アクセスできます。 [地域の利用状況](overview.md#regions)を参照してください。
 
 ## 早期アクセスを申請 {#request}
 
