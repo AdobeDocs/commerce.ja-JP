@@ -4,9 +4,9 @@ description: OAuth 2.0認証サーバーとクライアントをMCP レジスト
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: 22fcfefc59f343a04e289023495023c6b877f90f
+source-git-commit: 857146011e06d8c810072e2811dbf4a3a79c82c7
 workflow-type: tm+mt
-source-wordcount: '2542'
+source-wordcount: '2548'
 ht-degree: 0%
 ---
 
@@ -72,11 +72,7 @@ ht-degree: 0%
 
 ### 環境別のエンドポイント {#endpoints}
 
-| サービス | 本番 | サンドボックス |
-| --- | --- | --- |
-| 買い物客MCP サーバー（エージェント） | `https://commerce-storefront.adobe.io/mcp` | `https://commerce-storefront-sandbox.adobe.io/mcp` |
-| MCP Registry GraphQL API | EU: `https://eu1.api.commerce.adobe.com/mcp-registry/api/graphql`<br>NA: `https://na1.api.commerce.adobe.com/mcp-registry/api/graphql` | `https://na1-sandbox.api.commerce.adobe.com/mcp-registry/api/graphql` |
-| MCP Auth Server コールバック | `https://commerce-merchandising-mcp-auth-server.adobe.io/oauth2/callback` | `https://commerce-merchandising-mcp-auth-server-sandbox.adobe.io/oauth2/callback` |
+各地域と環境のShopper MCP Server、MCP Registry、およびMCP Auth Server エンドポイントについては、[地域と環境別のエンドポイント &#x200B;](../connect.md#endpoints)を参照してください。
 
 >[!TIP]
 >

@@ -4,9 +4,9 @@ description: 支払いフロー、実装するコンポーネント、コード�
 role: Admin, Developer
 feature: Storefront, Integration, Payments
 recommendations: noCatalog
-source-git-commit: 8aa7320ff8a7c2c626f7e842ed21c2fd7caf0574
+source-git-commit: 857146011e06d8c810072e2811dbf4a3a79c82c7
 workflow-type: tm+mt
-source-wordcount: '411'
+source-wordcount: '438'
 ht-degree: 0%
 ---
 
@@ -16,7 +16,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->チェックアウトおよび支払いツールは[早期アクセス &#x200B;](early-access.md)にあります。 Shopper MCP Server経由の[!DNL Google Pay]は、クラウドインフラストラクチャまたはオンプレミス上の[!DNL Adobe Commerce]と[!DNL Adobe Commerce as a Cloud Service]で利用できます。
+>チェックアウトおよび支払いツールは[早期アクセス &#x200B;](early-access.md)にあります。 [!DNL Google Pay] ～ Shopper MCP Serverは、[!DNL Adobe Commerce]のクラウドインフラストラクチャまたはオンプレミスで利用でき、[!DNL Adobe Commerce as a Cloud Service]は、北米（NA）、欧州連合（EU）、英国（英国）、シンガポール（SG）、オーストラリア（AU）でのみ利用できます。 インド（IN）と日本（JP）ではまだ利用できません。
 
 ## 前提条件 {#prerequisites}
 

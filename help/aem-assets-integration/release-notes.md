@@ -16,9 +16,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: b02fb8e31f4a25cff9e52f64a64812f30d6858b8
+source-git-commit: 9c8173bb695ca408e0a128ab7315b837cf026fa5
 workflow-type: tm+mt
-source-wordcount: '2009'
+source-wordcount: '2059'
 ht-degree: 0%
 ---
 # AEM Assets統合のリリースノート
@@ -48,6 +48,14 @@ _2025年2月11日_
 ![新しい問題](../assets/new.svg)これで、マーチャントは商品とカテゴリの画像を同期できます。
 
 +++
+
+## v1.4.13
+
+_2026年12月14日_
+
+[!BADGE Adobe Commerce バージョン 2.4.6以降のリリースを]{type=Informative tooltip="サポート対象"} サポートしています。
+
+![修正済みの問題](../assets/fix.svg)<!-- Issue ACAP-1368 -->画像に画像の役割が割り当てられていない場合、[!DNL AEM Assets]から画像を削除しても[!DNL Catalog Service]から画像が削除されない問題を修正しました。 これらの削除が[!DNL Catalog Service]に同期されるようになったため、画像がストアフロントに表示されなくなりました。
 
 ## v1.4.12
 

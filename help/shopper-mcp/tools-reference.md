@@ -4,9 +4,9 @@ description: Shopper MCP Serverが提供する製品の検出、カート管理�
 role: Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: f67470cdd954f660eb4cb0b6e591aff2a88206dc
+source-git-commit: afadc9ce864a922e23ec7931137ee6442e2d87e5
 workflow-type: tm+mt
-source-wordcount: '966'
+source-wordcount: '997'
 ht-degree: 0%
 ---
 
@@ -48,7 +48,7 @@ MCP レジストリにOAuth 2.0 クライアントを持つテナントの場合
 
 ## チェックアウトと決済 {#checkout}
 
-チェックアウトおよび支払いツールは[早期アクセス &#x200B;](early-access.md)にあります。
+チェックアウトおよび支払いツールは、北米（NA）、欧州連合（EU）、英国（英国）、シンガポール（SG）、オーストラリア（AU）でのみ[早期アクセス &#x200B;](early-access.md)で利用できます。 インド（IN）と日本（JP）ではまだ利用できません。 [地域の利用状況](early-access.md#regions)を参照してください。
 
 | ツール | 目的 | 依存関係またはメモ |
 | --- | --- | --- |

@@ -4,9 +4,9 @@ description: MCP レジストリを使用してAI エージェントをオンボ
 role: Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: f23549f512134e441113cd8ac96480d5cc1cada4
+source-git-commit: 857146011e06d8c810072e2811dbf4a3a79c82c7
 workflow-type: tm+mt
-source-wordcount: '1085'
+source-wordcount: '1091'
 ht-degree: 0%
 ---
 
@@ -23,7 +23,7 @@ ht-degree: 0%
 - シークレット マネージャーなどのシークレット（エージェント API キー）を保存する場所があります。
 - マーチャントには、テナント ID （`X-Environment-Id`）とビューID （`X-View-Id`）があります。
 
-買い物客のMCP サーバーとMCP レジストリ URLについては、[環境ごとのエンドポイント &#x200B;](aco-merchant.md#endpoints)を参照してください。
+Shopper MCP ServerとMCP Registry URLについては、[地域と環境によるエンドポイント &#x200B;](../connect.md#get-endpoint)と[&#x200B; エンドポイントの取得](../connect.md#endpoints)を参照してください。
 
 ## 手順1：担当者の登録 {#register-agent}
 

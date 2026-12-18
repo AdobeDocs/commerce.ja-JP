@@ -4,9 +4,9 @@ description: 環境の特定、必要なヘッダーの設定、セッション�
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: f6aecbdb07afd8915c004d0988a60c9dc91227b4
+source-git-commit: 857146011e06d8c810072e2811dbf4a3a79c82c7
 workflow-type: tm+mt
-source-wordcount: '710'
+source-wordcount: '823'
 ht-degree: 1%
 ---
 
@@ -42,6 +42,31 @@ MCP クライアントを、環境に割り当てられたShopper MCP Server エ
 | [!DNL Adobe Commerce as a Cloud Service] （`<cell-id>`はあなたの地域（`na1`など） | `https://<cell-id>[-sandbox].api.commerce.adobe.com/<tenant-id>/storefront/mcp` |
 | [!DNL Adobe Commerce Optimizer] （本番） | `https://commerce-storefront.adobe.io/mcp` |
 | [!DNL Adobe Commerce Optimizer] （サンドボックス） | `https://commerce-storefront-sandbox.adobe.io/mcp` |
+
+### 地域と環境別のエンドポイント {#endpoints}
+
+[!DNL Adobe Commerce as a Cloud Service]および[!DNL Adobe Commerce Optimizer]は、買い物客の認証に次のMCP レジストリおよびMCP Auth Server エンドポイントを使用しています。 Shopper MCP Server エンドポイントについては、このステップの表を参照してください。
+
+| サービス | 本番 | サンドボックス |
+| --- | --- | --- |
+| MCP Registry GraphQL API | `https://<region>1.api.commerce.adobe.com/mcp-registry/api/graphql`。`<region>`は、お住まいの地域の2文字コードです。 地域[&#128279;](#registry-endpoints)別MCP レジストリエンドポイントを参照してください。 | `https://na1-sandbox.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| MCP Auth Server コールバック | `https://commerce-merchandising-mcp-auth-server.adobe.io/oauth2/callback` | `https://commerce-merchandising-mcp-auth-server-sandbox.adobe.io/oauth2/callback` |
+
+サンドボックス環境は北米（NA）でのみ利用できるため、すべての地域で北米サンドボックスエンドポイントが使用されます。
+
+#### 地域別のMCP レジストリエンドポイント {#registry-endpoints}
+
+テナントの地域に実稼動エンドポイントを使用します。
+
+| 地域 | 実稼動MCP Registry GraphQL API |
+| --- | --- |
+| 北米（NA） | `https://na1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| 欧州連合（EU） | `https://eu1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| 英国（英国） | `https://uk1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| シンガポール （SG） | `https://sg1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| オーストラリア （AU） | `https://au1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| インド （IN） | `https://in1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| 日本（JP） | `https://jp1.api.commerce.adobe.com/mcp-registry/api/graphql` |
 
 ## 手順3：ヘッダー値の収集 {#headers}
 

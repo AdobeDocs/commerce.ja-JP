@@ -4,9 +4,9 @@ description: 買い物客がAI エージェントから[!DNL Adobe Commerce] ア
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: 0a91b6c66de4d395b5fcda90166e63c2570c9304
+source-git-commit: 857146011e06d8c810072e2811dbf4a3a79c82c7
 workflow-type: tm+mt
-source-wordcount: '1581'
+source-wordcount: '1591'
 ht-degree: 3%
 ---
 
@@ -177,7 +177,7 @@ OAuth 2.0 クライアントは、買い物客のアクセスを要求するア�
 
 買い物客のMCPを無効にするには、**[!UICONTROL Deactivate]**&#x200B;をクリックします。  非アクティブ化しても、ストアはレジストリから削除されません。
 
-Commerce Services Connector環境は、実稼動キーを実稼動に公開し、サンドボックスキーをサンドボックスに公開するというレジストリを決定します。
+Commerce Services Connector環境は、実稼動キーを実稼動に公開し、サンドボックスキーをサンドボックスに公開するというレジストリを決定します。 レジストリエンドポイントについては、地域と環境ごとの[&#x200B; エンドポイント &#x200B;](connect.md#endpoints)を参照してください。
 
 ## 手順5：設定の確認 {#verify}
 

@@ -6,7 +6,7 @@ feature: Storefront, Integration
 recommendations: noCatalog
 product_v2:
   - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
-    internal-label: Commerce on Prem
+    internal-label: Commerce
   - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
     internal-label: Commerce on Cloud
   - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
@@ -26,10 +26,10 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1e9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 62592cc7a81ed0c52f9b675f069a1401e60645d6
+source-git-commit: 006b1c7eca1622f6e8eb4695a8df175de262fa99
 workflow-type: tm+mt
-source-wordcount: '660'
-ht-degree: 1%
+source-wordcount: '725'
+ht-degree: 0%
 ---
 
 # 買い物客MCP サーバーの概要
@@ -77,9 +77,11 @@ MCP クライアントは、HTTP経由でJSON-RPC 2.0 リクエストをター�
 
 | 展開 | サポートされている地域 | その他の地域 |
 | --- | --- | --- |
-| [!DNL Adobe Commerce as a Cloud Service] | 北米（NA）および欧州連合（EU） | 近日リリース予定 |
-| [!DNL Adobe Commerce Optimizer] | 北米（NA）および欧州連合（EU） | 近日リリース予定 |
+| [!DNL Adobe Commerce as a Cloud Service] | 北米（NA）、欧州連合（EU）、オーストラリア（AU）、英国（UK）、シンガポール（SG）、インド（IN）、日本（JP） | 近日リリース予定 |
+| [!DNL Adobe Commerce Optimizer] | 北米（NA）、欧州連合（EU）、オーストラリア（AU）、英国（UK）、シンガポール（SG）、インド（IN）、日本（JP） | 近日リリース予定 |
 | クラウド インフラストラクチャまたはオンプレミス上の[!DNL Adobe Commerce] | 北米（NA） | すべての地域が北米に路線 |
+
+チェックアウトおよび支払いツールは、北米（NA）、欧州連合（EU）、英国（UK）、シンガポール（SG）、オーストラリア（AU）でのみ早期アクセスが可能です。 インド（IN）と日本（JP）では、早期アクセスを含め、まだ利用できません。 [早期アクセス &#x200B;](early-access.md#regions)を参照してください。
 
 ## 基本を学ぶ {#get-started}
 
