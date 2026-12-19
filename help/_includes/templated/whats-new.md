@@ -1,7 +1,7 @@
 ---
-source-git-commit: dd51bb9384213fd08647a71c660884ca186cdd05
+source-git-commit: fb52e7d90d83554e3ab9877acf26ca6e3f21f4d5
 workflow-type: tm+mt
-source-wordcount: '2224'
+source-wordcount: '2247'
 ht-degree: 1%
 ---
 # 新しいテンプレート
@@ -12,6 +12,10 @@ ht-degree: 1%
 
 | 説明 | タイプ | 日付/ソース |
 | --- | --- | --- |
+| Adobe Commerce as a Cloud ServiceとAdobe Commerce Optimizerのリージョン範囲を拡大し、インドと日本における支払いツールの可用性を明確にすることで、[Shopper MCP Serverのリージョンの可用性](https://experienceleague.adobe.com/ja/docs/commerce/shopper-mcp/overview)を更新しました。 | メジャーアップデート | [2026年12月18日](https://github.com/AdobeDocs/commerce.en/commit/8be5db4b3c2455ae7bb186e9e83a2e6989d82998) |
+| Adobe Commerce as a Cloud Serviceのサンドボックス [&#x200B; リリースノート &#x200B;](https://experienceleague.adobe.com/ja/docs/commerce/cloud-service/release-notes)を追加しました。 | メジャーアップデート、リリースノート | [2026年12月18日](https://github.com/AdobeDocs/commerce.en/commit/03b3d6f4dc185482a65437f5078fc58d39373244) |
+| [SaaS Data Export Extension バージョン 103.6.4](https://experienceleague.adobe.com/ja/docs/commerce/saas-data-export/release-notes)のリリースノートを追加しました。 | リリースノート | [2026年12月17日](https://github.com/AdobeDocs/commerce.en/commit/8b4beba16184251337d789e60b7e933d12ab928b) |
+| 移行評価をリクエストする[手順を追加しました](https://experienceleague.adobe.com/ja/docs/commerce/cloud-service/migration/migration-tools/assessment#request-a-migration-assessment)。 | メジャーアップデート | [2026年12月16日](https://github.com/AdobeDocs/commerce.en/commit/61db28e1e19bd64a4061496b6be91d3f696d6a94) |
 | [SaaS Data Export Extension バージョン 103.6.3](https://experienceleague.adobe.com/ja/docs/commerce/saas-data-export/release-notes)のリリースノートを追加しました。 | リリースノート | [2026年12月10日](https://github.com/AdobeDocs/commerce.en/commit/9101b80cc6682915e61667dc4602f5dc3ac490e7) |
 | 最新の[&#x200B; ソースログコード.md](https://github.com/magento/commerce-data-export/blob/main/dev/tests/log-codes.md)から[&#x200B; データ書き出しログコード参照](https://experienceleague.adobe.com/ja/docs/commerce/saas-data-export/troubleshooting/log-codes-reference)を更新しました。 | テクニカル | [2026年12月9日](https://github.com/AdobeDocs/commerce.en/commit/9030e9d4f2be4246489824065a6c6dbfa0531529) |
 | [SaaS Data Export Extension バージョン 103.6.2](https://experienceleague.adobe.com/ja/docs/commerce/saas-data-export/release-notes)のリリースノートを追加しました。 | リリースノート | [2026年12月8日](https://github.com/AdobeDocs/commerce.en/commit/a3d0ae177889f670ae2d062661e76caf8d5c934a) |
@@ -55,5 +59,3 @@ ht-degree: 1%
 | <br/>Payment Services 2.17.0 ドキュメントは、オプションの[PayPal Express レビューページ &#x200B;](https://experienceleague.adobe.com/ja/docs/commerce/payment-services/payments-checkout/payments-options#paypal-express-review-page)および[overcapture](https://experienceleague.adobe.com/ja/docs/commerce/payment-services/payments-checkout/manage/over-capture)のガイダンスを追加します。これには、設定、適格性、請求書ワークフローなどが含まれます。 | メジャーアップデート | [2026年10月23日](https://github.com/AdobeDocs/commerce.en/commit/d2bcc58f34af50f26d4a4f082e5b3fc30089ab58) |
 | お客様とパートナーがCommerce製品を検討し、実装アーキテクチャを比較し、移行と統合を計画するための新しい出発点である[Adobe Commerce インフォメーションセンター](https://experienceleague.adobe.com/ja/docs/commerce/information-center/overview)を追加しました。 ストアフロント、支払い、Commerceサービス、AEM Assets、Adobe Commerce Optimizer、サンドボックス環境、Adobe Experience Platform向けのロールベースのナビゲーションと実装ガイドと、詳細な製品ドキュメントへのリンクを提供しています。 | メジャーアップデート、新しいトピック | [2026年10月21日](https://github.com/AdobeDocs/commerce.en/commit/fcb3c575a9af82ee75408fba4b4fe7cee5dbffa4) |
 | Adobe Managed Servicesを含めるように、Adobe Commerce as a Cloud Serviceの[共有責任](https://experienceleague.adobe.com/ja/docs/commerce/cloud-service/security/shared-responsibility) テーブルを更新しました。 | メジャーアップデート | [2026年10月21日](https://github.com/AdobeDocs/commerce.en/commit/56bb1f5c9723842386af60afe5611c85213f4aeb) |
-| マーチャンダイジングルールのドキュメントを更新して、[&#x200B; マーチャンダイジングルールの概要](https://experienceleague.adobe.com/ja/docs/commerce/optimizer/merchandising/rules/overview)、[&#x200B; ルールの作成と管理](https://experienceleague.adobe.com/ja/docs/commerce/optimizer/merchandising/rules/add)および[&#x200B; リリースノート &#x200B;](https://experienceleague.adobe.com/ja/docs/commerce/optimizer/release-notes)の「すべての製品リストのルールタイプ」の名前を「デフォルトの検索ルール」に変更し、「管理ルールのタイプ」メニューの「名前を変更」オプションと一致させました。 | フィードバック | [2026年10月16日](https://github.com/AdobeDocs/commerce.en/commit/b5c9b1b4ead9f355cd7438d3a8f1b90ac08b12d1) |
-| [&#x200B; マーチャンダイジングルールの作成と管理](https://experienceleague.adobe.com/ja/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking-boost)の[!UICONTROL Intelligent Ranking Boost]の文書化されたデフォルト値と範囲値を修正しました。デフォルトは`50` （以前は`5`として文書化）で、最大範囲は`1000` （以前は`100`として文書化）です。 | テクニカル | [2026年10月14日](https://github.com/AdobeDocs/commerce.en/commit/07fb011b0303ebca11dd3e0948d264c72bd2422e) |

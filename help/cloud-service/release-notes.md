@@ -61,9 +61,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 6ccccc38ed86267d53fd616c7d6642d349f196bb
+source-git-commit: b0a506bd392994328eb77988beb49add93df482c
 workflow-type: tm+mt
-source-wordcount: '11742'
+source-wordcount: '12686'
 ht-degree: 0%
 ---
 # リリースノート
@@ -82,7 +82,145 @@ ht-degree: 0%
 
 詳しくは、[Adobe Unified ExperienceのCommerce管理者](https://experienceleague.adobe.com/ja/docs/commerce-admin/start/admin/admin-unified-experience)を参照してください。
 
-## 2026年12月 – リリース #2 {#latest}
+## 2027年1月 – リリース #1 {#latest}
+
+[!BADGE &#x200B; サンドボックス &#x200B;]{type=Caution tooltip="リストされている項目は、現在サンドボックス環境でのみ使用できます。 Adobeでは、サンドボックス環境で新しいリリースを最初に使用できるようになりました。これにより、本番環境でリリースを利用できるようになる前に、今後の変更をテストする時間を確保できます。"}
+
+<!-- [!BADGE Production]{type=Neutral tooltip="The items listed are currently available in Production environments."} -->
+
+2027年1月5日にサンドボックス環境に対して以下の項目がリリースされました。
+
+>[!BEGINSHADEBOX]
+
+
+### プライベートカタログビュー用に独自の公開キーを追加します
+
+新しい&#x200B;**[!UICONTROL Public Access Keys]** ページでは、独自の公開鍵を追加してカタログビューに割り当てることができるため、Commerce以外で生成および管理するRSA キーペアを使用して、[&#x200B; プライベートカタログビュー](https://experienceleague.adobe.com/ja/docs/commerce/optimizer/setup/restricted-access-keys)にアクセスできます。<!-- COMOPT-2946 -->
+
+### ウィッシュリストで在庫切れ商品を許可する
+
+新しい&#x200B;**[!UICONTROL Allow Out-of-Stock Products in Wish Lists]**&#x200B;設定により、買い物客は、ストアフロントの他の場所で在庫切れの商品を表示することなく、在庫切れの商品をウィッシュリストに保存できます。<!-- ACCS-2409 -->
+
+この設定を有効にするには、[!UICONTROL Stores] > [!UICONTROL Settings] > [!UICONTROL Configuration] > [!UICONTROL Customers] > [!UICONTROL Wish List] > [!UICONTROL General Options]に移動し、**[!UICONTROL Allow Out-of-Stock Products in Wish Lists]**&#x200B;を&#x200B;**はい**&#x200B;に設定します。
+
+### ストアフロントから選択した注文項目をキャンセルする
+
+新しい`cancelOrderItems` GraphQLの突然変異により、ログインしたお客様は、自分の注文で選択した商品をキャンセルできます：<!-- ACCS-2447 -->
+
+この変更には、ストアの[注文キャンセル &#x200B;](https://experienceleague.adobe.com/ja/docs/commerce-admin/stores-sales/shopper-tools/cancel-allow)を有効にする必要があります。
+
+### 未払い請求書の作成と外部支払いの記録
+
+支払いをキャプチャせずに&#x200B;**保留中**&#x200B;の状態で請求書を作成し、Commerce外で支払いを受け取った後に支払いを記録できるようになりました。<!-- ACCS-2227 -->
+
+* 未払い請求書を作成するには、`POST /V1/order/:orderId/invoice`要求で`deferred_payment`を`true`に設定します。 この設定は`capture: true`を上書きします。
+
+  ```json
+  {
+    "capture": true,
+    "arguments": {
+      "extension_attributes": {
+        "deferred_payment": true
+      }
+    }
+  }
+  ```
+
+* お支払いを受け取ったら、金額なしで`POST /V1/invoices/:invoiceId/capture` リクエストを送信します。 Commerceは、請求金額の全額の支払いを記録し、支払いプロバイダーに連絡することなく、請求書、注文、支払いの合計を更新します。
+
+### 注文イベントでの管理者ユーザーの特定
+
+イベントサブスクリプションに、変更を加えた管理者ユーザーのユーザー名とメールアドレスを含めることができるようになりました。 `context_admin_user.get_username`と`context_admin_user.get_email`を[&#x200B; コンテキストフィールド &#x200B;](https://developer.adobe.com/commerce/extensibility/events/context-fields)のソースとして使用します（例：`observer.sales_order_save_after`と`observer.sales_order_status_history_save_after` サブスクリプション）。<!-- ACCS-1889 -->
+
+### GraphQLを使用した注文編集チェーンの取得
+
+`customer.order_chains` GraphQL クエリは、顧客の注文編集チェーンを返します。 チェーンはオリジナルの注文であり、そのチェーンから編集されるすべての注文です。<!-- ACCS-2226 -->
+
+`OrderChain`には次が含まれています：
+
+* `anchor_number`、`order_count`および`order_numbers`は、元の注文を識別し、チェーン内の注文を一覧表示します。
+* `items`は、注文、請求書、発送、返金の数量を含め、チェーン内のすべての注文に対して行項目を統合します。<!-- ACCS-2248 -->
+* `current_order_number`と`current_order`はチェーン内の最新の注文を返し、`original_order`は元の注文を返し、`orders`はチェーン内のすべての注文を最初に返します。<!-- ACCS-2318 -->
+* `totals`は、チェーン内のすべての注文の集計販売合計を返します。<!-- ACCS-2226 -->
+
+B2B企業ユーザーの場合、`order_chains`と`chain_totals`は、`customer.orders` クエリと同じ企業注文表示ルールに従います。<!-- ACCS-2318, ACCS-2362 -->
+
+>[!IMPORTANT]
+>
+>この機能はデフォルトで無効になっています。 有効にするには、Adobe Commerce カスタマーサクセスマネージャーにお問い合わせいただくか、サポートチケットを作成してください。
+
+### RESTを使用して他の返品理由を保存する
+
+`POST /V1/returns`および`PUT /V1/returns/:id`のREST エンドポイントは、返品項目に対して`reason_other`を受け入れて返すようになりました。 このフィールドには、アイテムの理由が&#x200B;**その他**&#x200B;の場合の返り値を説明するテキストが格納されます。<!-- ACCS-2348 -->
+
+### AI エージェントから適切なサインインページに顧客を送信する
+
+[!DNL Commerce Shopper MCP Server]には、各ストアビューのログイン URLが送信されるようになりました。そのため、AI エージェントは、買い物客をアカウントが存在するweb サイトのサインインページに送信します。 [&#x200B; ストアフロント設定の設定](/help/shopper-mcp/authentication.md#storefront-settings)を参照してください。<!-- AGENTCOM-2780 -->
+
+### チェックボックスおよび複数選択バンドルオプションのユーザー定義の数量を設定
+
+[!DNL Commerce Admin]で、**[!UICONTROL Checkbox]**&#x200B;および&#x200B;**[!UICONTROL Multiple Select]** バンドルオプションの選択範囲に&#x200B;**[!UICONTROL User Defined]**&#x200B;を選択できるようになりました。 買い物客は、GraphQLの`addProductsToCart`個の変異を持つバンドルをカートに追加したときに、選択した各商品の数量を設定できます。<!-- ACCS-2500 -->
+
+>[!IMPORTANT]
+>
+>この機能はデフォルトで無効になっています。 有効にするには、Adobe Commerce カスタマーサクセスマネージャーにお問い合わせいただくか、サポートチケットを作成してください。
+
+### 管理者グリッドにクレジットメモのカスタム属性を表示する
+
+[!DNL Admin UI SDK]個のアプリで、[&#x200B; クレジットメモのカスタム属性グリッド列](https://developer.adobe.com/commerce/extensibility/admin-ui-sdk/extension-points/v2/credit-memo/custom-attribute-grid-columns)を使用して、クレジットメモのカスタム属性をクレジットメモのグリッドに表示できるようになりました。<!-- ACCS-2157 -->
+
+これらの列をフィルタリングするには、クレジットメモのカスタム属性フィルタリングが必要です。これはデフォルトでは無効になっています。 有効にするには、Adobe Commerce カスタマーサクセスマネージャーにお問い合わせいただくか、サポートチケットを作成してください。
+
+### ニュースレター購読イベント
+
+`observer.newsletter_subscriber_save_after` イベントを購読して、ニュースレター購読者の変更を受信できるようになりました。 イベントペイロードには、`subscriber_id`、`store_id`、`customer_id`、`subscriber_email`、`subscriber_status`および`change_status_at`が含まれます。<!-- ACCS-2186 -->
+
+パスワードやトークンなどのイベントペイロードの機密値は、[&#x200B; マスク &#x200B;](https://developer.adobe.com/commerce/extensibility/events/module-development#mask-sensitive-data-in-event-payloads)です。これは、クラウドインフラストラクチャおよびオンプレミスの[!DNL Adobe Commerce]と同じです。
+
+### 管理者注文のカート通貨の切り替え
+
+新しい`PUT /V1/carts/:cartId/currency`管理者REST エンドポイントは、管理者&#x200B;**[!UICONTROL Create New Order]** ページの通貨セレクターなど、そのストアで許可されている別の通貨にカートを切り替えます。<!-- ACCS-2316 -->
+
+```json
+{
+  "currencyCode": "EUR"
+}
+```
+
+### 注文項目カスタム属性の更新
+
+新しい`POST /V1/orders/items/:itemId/customAttributes` REST エンドポイントは、既存の注文項目のカスタム属性を追加、更新、または削除します。<!-- ACCS-2304 -->
+
+* `customAttributes`配列の属性を送信します。 属性は`attribute_code`によって照合され、リクエストに含まれていない属性は保持されます。
+* 空の値を送信して属性を削除します。
+
+### 機能強化とバグ修正
+
+このリリースには、次の選択した機能強化、最適化、およびバグ修正が含まれています。
+
+* `ProductReview` GraphQLの種類に`product_sku`、`product_name`、`product_url_key`が含まれるようになりました。<!-- ACCS-2291 -->
+
+* ストアの再入荷または価格通知が無効になっている場合、`subscribeProductAlertStock`および`subscribeProductAlertPrice` GraphQLの突然変異でエラーが返されるようになりました。<!-- ACCS-2450 -->
+
+* 多数の注文またはアイテムを返す`customer.orders`や`guestOrder`などのGraphQL注文クエリのパフォーマンスを向上しました。<!-- ACCS-2531 -->
+
+* 特殊文字を含むweb サイト、ストア、ストアビュー名を保存する際の問題を修正しました。<!-- ACCS-2558 -->
+
+* どのweb サイトにも製品が割り当てられていない場合に、REST APIを介して製品をカートに追加できなくなります。
+
+* ストアのルートカテゴリを変更するとエラーが返される問題を修正しました。<!-- PR #2196 (no ticket) -->
+
+* 多くのオプションと選択を含むバンドル製品の保存に失敗する問題を修正しました。<!-- ACCS-2553 -->
+
+* 設定可能な製品を削除すると、非表示のアイテムや誤った数量や合計を含むカートが残り、チェックアウトがブロックされる問題を修正しました。<!-- ACCS-2585, AC-20513 -->
+
+* 交渉可能な引用符で囲まれた商品の削除を改善しました。<!-- ACCS-2585, AC-20514 -->
+
+{{accs-release}}
+
+>[!ENDSHADEBOX]
+
+## 2026年12月 – リリース #2
 
 <!-- [!BADGE Sandbox]{type=Caution tooltip="The items listed are currently only available in Sandbox environments. Adobe makes new releases available in Sandbox environments first to provide time to test upcoming changes before the release is available on Production environments."} -->
 
