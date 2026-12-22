@@ -25,9 +25,9 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 3968a572a628342334fe760526e81ab089b86904
+source-git-commit: f8b9f3f5798a3d5068b9f0e8ca3df78d7f677893
 workflow-type: tm+mt
-source-wordcount: '1960'
+source-wordcount: '2030'
 ht-degree: 0%
 ---
 # リリースノート
@@ -37,7 +37,19 @@ ht-degree: 0%
 * [[!DNL Adobe Commerce Optimizer Studio]](overview.md#quick-tour)の新機能と機能強化。
 * ストアフロントカタログデータ取得[&#128279;](https://developer.adobe.com/commerce/services/reference/graphql/)用の[&#x200B; データ取り込みREST API](https://developer.adobe.com/commerce/services/reference/rest/)およびGraphQL APIを更新しました。
 
-  {{aco-api-updates-and-dropins}}
+{{aco-api-updates-and-dropins}}
+
+## 2026年12月
+
+>[!BEGINSHADEBOX]
+
+_2026年12月22日_
+
+![新規](../assets/new.svg) **製品属性データタイプのクエリ** - CCDM用カタログサービス GraphQL APIに`ProductViewAttribute` タイプの`dataType` （`String`）フィールドが含まれるようになりました。そのため、ストアフロントのコンシューマーは、属性の保存されたデータタイプを識別し、その値を解析してフォーマットする方法を選択できます。 タイプは属性値から推測されません。 型メタデータが見つからないか不明な場合、フィールドは`UNKNOWN_DATA_TYPE`を返します。そのため、コードにフォールバックを含めます。<!--DATA-7208-->
+
+{{aco-release}}
+
+>[!ENDSHADEBOX]
 
 ## 2026年11月
 

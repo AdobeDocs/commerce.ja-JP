@@ -37,9 +37,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 012ab087be50faf10a24cae58a9adc4b46ef7a08
 workflow-type: tm+mt
-source-wordcount: '646'
+source-wordcount: '703'
 ht-degree: 0%
 ---
 
@@ -51,11 +51,11 @@ ht-degree: 0%
 
 **問題：** **[!UICONTROL Data Feed Sync Status]** ページは同期に成功したことを報告していますが、商品、価格などが[!DNL Adobe Commerce Optimizer]に期待どおりに表示されません。
 
-**原因：** フィードの状態が成功した場合は、データが取り込みエンドポイントによって受け入れられたことを意味します。つまり、[!DNL Adobe Commerce Optimizer]を通じたデータの伝達が完了したことを意味しません。 取り込み後、伝播に数分かかる場合があります。
+**原因：**&#x200B;正常なフィード状態とは、取り込みエンドポイントでデータが受け入れられたことを意味します。つまり、[!DNL Adobe Commerce Optimizer]へのデータの反映が完了したことを意味しません。 キャッシュされていないクエリは、通常、3分以内に更新を反映します。 ストアフロントまたはCDN キャッシュを通じて提供される変更は、表示に最大20分かかる場合があります。
 
 **解決策：**
 
-- 数分待って、[!DNL Adobe Commerce Optimizer] ビューを更新します。
+- 反映とストアフロントまたはCDN キャッシュの更新には最大20分かかります。その後、[!DNL Adobe Commerce Optimizer] ビューを再読み込みします。 キャッシュされていないクエリは、通常、3分以内に更新されます。 20分経過してもデータが見つからない場合は、以下のチェックを続行し、解決しない場合はサポートチケットを開きます。
 - [!DNL Adobe Commerce]で設定されたテナント IDが、確認中の[!DNL Commerce Optimizer]環境と一致することを確認してください。
 - [!DNL Commerce Optimizer]で正しい[&#x200B; カタログ ソース &#x200B;](../../optimizer/setup/catalog-sources.md) （ストア ビューのコード）または価格表が選択されていることを確認します。
 
