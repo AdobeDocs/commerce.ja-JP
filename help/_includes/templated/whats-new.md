@@ -1,7 +1,7 @@
 ---
-source-git-commit: fb52e7d90d83554e3ab9877acf26ca6e3f21f4d5
+source-git-commit: 7724a77cc15b3b82d7d904cb9535f1f6d1792ec4
 workflow-type: tm+mt
-source-wordcount: '2247'
+source-wordcount: '2074'
 ht-degree: 1%
 ---
 # 新しいテンプレート
@@ -56,6 +56,3 @@ ht-degree: 1%
 | 統合シェルの新しいCommerce管理UIについて説明するために、[&#x200B; リリースノート &#x200B;](https://experienceleague.adobe.com/ja/docs/commerce/cloud-service/release-notes) セクションを追加しました。 | メジャーアップデート | [2026年10月28日](https://github.com/AdobeDocs/commerce.en/commit/deeb39e389025bc472e7a8e1502ad846b8844fa0) |
 | Adobe Commerce as a Cloud Serviceの実稼動[&#x200B; リリースノート &#x200B;](https://experienceleague.adobe.com/ja/docs/commerce/cloud-service/release-notes)を追加しました。 | リリースノート | [2026年10月28日](https://github.com/AdobeDocs/commerce.en/commit/602e3adbbe2e238c46b249ec9dd057a46e2b6456) |
 | 最新の[&#x200B; ソースログコード.md](https://github.com/magento/commerce-data-export/blob/main/dev/tests/log-codes.md)から[&#x200B; データ書き出しログコード参照](https://experienceleague.adobe.com/ja/docs/commerce/saas-data-export/logs-troubleshooting/log-codes-reference)を更新しました。 | テクニカル | [2026年10月26日](https://github.com/AdobeDocs/commerce.en/commit/fd4ea4603999043844c786da3ab1e84fb8d4d4aa) |
-| <br/>Payment Services 2.17.0 ドキュメントは、オプションの[PayPal Express レビューページ &#x200B;](https://experienceleague.adobe.com/ja/docs/commerce/payment-services/payments-checkout/payments-options#paypal-express-review-page)および[overcapture](https://experienceleague.adobe.com/ja/docs/commerce/payment-services/payments-checkout/manage/over-capture)のガイダンスを追加します。これには、設定、適格性、請求書ワークフローなどが含まれます。 | メジャーアップデート | [2026年10月23日](https://github.com/AdobeDocs/commerce.en/commit/d2bcc58f34af50f26d4a4f082e5b3fc30089ab58) |
-| お客様とパートナーがCommerce製品を検討し、実装アーキテクチャを比較し、移行と統合を計画するための新しい出発点である[Adobe Commerce インフォメーションセンター](https://experienceleague.adobe.com/ja/docs/commerce/information-center/overview)を追加しました。 ストアフロント、支払い、Commerceサービス、AEM Assets、Adobe Commerce Optimizer、サンドボックス環境、Adobe Experience Platform向けのロールベースのナビゲーションと実装ガイドと、詳細な製品ドキュメントへのリンクを提供しています。 | メジャーアップデート、新しいトピック | [2026年10月21日](https://github.com/AdobeDocs/commerce.en/commit/fcb3c575a9af82ee75408fba4b4fe7cee5dbffa4) |
-| Adobe Managed Servicesを含めるように、Adobe Commerce as a Cloud Serviceの[共有責任](https://experienceleague.adobe.com/ja/docs/commerce/cloud-service/security/shared-responsibility) テーブルを更新しました。 | メジャーアップデート | [2026年10月21日](https://github.com/AdobeDocs/commerce.en/commit/56bb1f5c9723842386af60afe5611c85213f4aeb) |
